@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-11-28T09:57:29.213Z",
+  "updatedAt": "2026-11-28T18:05:46.370Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "De 1º a 6/12, Festival Internacional Cinema e Transcendência traz 20 filmes ao CCBB Brasília e explora o amor como ato revolucionário",
+      "url": "https://www.visitebrasilia.com.br/noticias/de-1-a-6-12-festival-internacional-cinema-e-transcendencia-traz-20-filmes-ao-ccbb-brasilia-e-explora-o-amor-como-ato-revolucionario",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-11-28T16:31:51.000Z"
+    },
     {
       "title": "Senado Cultural abre ao público em 10 de dezembro com exposição gratuita em Brasília",
       "url": "https://www.visitebrasilia.com.br/noticias/senado-cultural-abre-ao-publico-em-10-de-dezembro-com-exposicao-gratuita-em-brasilia",
@@ -24,20 +31,6 @@
       "publishedAt": "2026-11-27T18:43:26.000Z"
     },
     {
-      "title": "Decolar anuncia maior desconto do ano na Black Friday com ofertas de até 70% viagens",
-      "url": "https://www.visitebrasilia.com.br/noticias/decolar-anuncia-maior-desconto-do-ano-na-black-friday-com-ofertas-de-ate-70-viagens",
-      "tipo": "oferta",
-      "urgente": false,
-      "publishedAt": "2026-11-27T17:13:45.000Z"
-    },
-    {
-      "title": "Lula chama FHC de ‘morto-vivo’ durante evento no Rio de Janeiro",
-      "url": "https://noticias.r7.com/brasilia/lula-chama-fhc-de-morto-vivo-durante-evento-no-rio-de-janeiro-27112026/",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-11-27T23:37:28.695Z"
-    },
-    {
       "title": "Balanço Geral DF / 27/11/2026",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/brasilia-tem-tributo-a-pink-floyd-festival-de-musica-e-atracoes-culturais-neste-fim-de-semana-27112026/",
       "tipo": "evento",
@@ -45,25 +38,74 @@
       "publishedAt": "2026-11-27T20:37:28.000Z"
     },
     {
-      "title": "Férias escolares exigem atenção à rotina e ao tempo de tela das crianças",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/ferias-escolares-exigem-atencao-dos-pais-a-rotina-e-ao-tempo-de-tela-das-criancas-27112026/",
-      "tipo": "noticia",
+      "title": "Confira os eventos programados para este fim de semana no Distrito Federal",
+      "url": "https://noticias.r7.com/brasilia/mari-fernandez-arnaldo-antunes-e-gaby-amarantos-confira-os-eventos-do-fim-de-semana-no-df-27112026/",
+      "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-11-27T13:40:48.000Z"
+      "publishedAt": "2026-11-27T18:15:07.302Z"
     },
     {
-      "title": "Primeira parcela do 13º salário começa a ser paga nesta sexta",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/primeira-parcela-do-decimo-terceiro-salario-comeca-a-ser-paga-nesta-sexta-27112026/",
+      "title": "Elvira Barney lança livro de memórias e revisita 65 anos de história de Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/elvira-barney-lanca-livro-de-memorias-e-revisita-65-anos-de-historia-de-brasilia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-27T13:22:29.000Z"
+      "publishedAt": "2026-11-28T17:15:17.000Z"
     },
     {
-      "title": "Polícia investiga morte de jovem baleado em casa",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/policia-investiga-morte-de-jovem-baleado-em-casa-em-aguas-lindas-de-goias-27112026/",
+      "title": "Lula defende indicação de Trabuco para Fazenda: ‘Ninguém é unanimidade’",
+      "url": "https://noticias.r7.com/brasilia/lula-defende-indicacao-de-trabuco-como-novo-ministro-da-fazenda-ninguem-e-unanimidade-28112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-27T13:30:50.000Z"
+      "publishedAt": "2026-11-28T16:38:11.439Z"
+    },
+    {
+      "title": "‘Efeito Trabuco’ anima mercado, mas tem desafio de fazer do otimismo confiança duradoura",
+      "url": "https://noticias.r7.com/brasilia/efeito-trabuco-anima-mercado-mas-tem-desafio-de-fazer-do-otimismo-confianca-duradoura-28112026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T05:00:01.000Z"
+    },
+    {
+      "title": "Gilmar Mendes diz esperar sucesso de Trabuco e destaca equilíbrio entre contas e área social",
+      "url": "https://noticias.r7.com/brasilia/gilmar-mendes-diz-esperar-sucesso-de-trabuco-e-destaca-equilibrio-entre-contas-e-area-social-28112026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T16:19:24.733Z"
+    },
+    {
+      "title": "Hugo & Guilherme comandam o Réveillon Deboxe Imperium, que promete transformar o Mané Garrincha em uma arena de experiências",
+      "url": "https://www.visitebrasilia.com.br/noticias/hugo-guilherme-comandam-o-reveillon-deboxe-imperium-que-promete-transformar-o-mane-garrincha-em-uma-arena-de-experiencias",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T17:05:17.000Z"
+    },
+    {
+      "title": "Caminhos Cruzados, Tributo a Tom Jobim e Newton Mendonça no Clube do Choro",
+      "url": "https://www.visitebrasilia.com.br/noticias/caminhos-cruzados-tributo-a-tom-jobim-e-newton-mendonca-no-clube-do-choro",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T16:50:43.000Z"
+    },
+    {
+      "title": "16ª Mostra de Cinema e Direitos Humanos chega a Brasília com filmes e debates sobre o protagonismo das pessoas idosas",
+      "url": "https://www.visitebrasilia.com.br/noticias/16-mostra-de-cinema-e-direitos-humanos-chega-a-brasilia-com-filmes-e-debates-sobre-o-protagonismo-das-pessoas-idosas",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T16:46:26.000Z"
+    },
+    {
+      "title": "Clube de Leitura do CCBB Brasília recebe Itamar Vieira Junior em dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-de-leitura-do-ccbb-brasilia-recebe-itamar-vieira-junior-em-dezembro",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T16:22:57.000Z"
+    },
+    {
+      "title": "Sorriso Maroto leva roda de pagode com palco 360º a Brasília em dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/sorriso-maroto-leva-roda-de-pagode-com-palco-360-a-brasilia-em-dezembro",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T16:19:04.000Z"
     },
     {
       "title": "ABAV Nacional amplia ações de sustentabilidade, articulação internacional e associativismo.",
@@ -71,34 +113,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-11-28T00:30:19.000Z"
-    },
-    {
-      "title": "Mãe de menino que morreu em shopping do DF desabafa: \"Busco respostas\"",
-      "url": "https://www.metropoles.com/distrito-federal/mae-de-menino-que-morreu-em-shopping-do-df-desabafa-busco-respostas",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T01:24:00.000Z"
-    },
-    {
-      "title": "Mulher fica ferida durante incêndio em apartamento em Samambaia",
-      "url": "https://www.metropoles.com/distrito-federal/mulher-fica-ferida-apos-incendio-atingir-apartamento-em-samambaia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-27T20:56:00.000Z"
-    },
-    {
-      "title": "Distrito Federal prorroga período para renovação de matrículas na rede pública de ensino até quarta-feira (2)",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/df-prorroga-renovacao-de-matriculas-na-rede-publica-ate-2-de-dezembro-27112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-27T14:36:36.000Z"
-    },
-    {
-      "title": "Confira os eventos programados para este fim de semana no Distrito Federal",
-      "url": "https://noticias.r7.com/brasilia/mari-fernandez-arnaldo-antunes-e-gaby-amarantos-confira-os-eventos-do-fim-de-semana-no-df-27112026/",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2026-11-27T18:15:07.302Z"
     },
     {
       "title": "Copa Truck Be8 BeVant estreia em Brasília com Iveco na frente em sexta-feira de treinos livres",
@@ -115,32 +129,18 @@
       "publishedAt": "2026-11-27T19:00:54.000Z"
     },
     {
-      "title": "Yakinikuya Japanese BBQ aposta em experiência à mesa para confraternizações de fim de ano",
-      "url": "https://www.visitebrasilia.com.br/noticias/yakinikuya-japanese-bbq-aposta-em-experiencia-a-mesa-para-confraternizacoes-de-fim-de-ano",
+      "title": "Lula se desculpa por chamar FHC de morto-vivo: ‘Gafe muito ruim’",
+      "url": "https://noticias.r7.com/brasilia/lula-se-desculpa-por-chamar-fhc-de-morto-vivo-gafe-muito-ruim-28112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-27T17:18:56.000Z"
+      "publishedAt": "2026-11-28T16:17:34.976Z"
     },
     {
-      "title": "Art do Oriente celebra 28 anos em Brasília e homenageia arquitetos e designers de interiores premiados.",
-      "url": "https://www.visitebrasilia.com.br/noticias/art-do-oriente-celebra-28-anos-em-brasilia-com-almoco-especial-em-homenagem-a-arquitetos-e-designers-de-interiores-premiados",
+      "title": "Supremo analisa proposta para impedir leis que ameacem equilíbrio fiscal",
+      "url": "https://noticias.r7.com/brasilia/supremo-analisa-proposta-para-impedir-leis-que-ameacem-equilibrio-fiscal-28112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-27T17:17:39.000Z"
-    },
-    {
-      "title": "Natal no Pontão Lago Sul tem Fábrica de Brinquedos do Papai Noel",
-      "url": "https://www.visitebrasilia.com.br/noticias/pontao-lago-sul-apresenta-natal-2026-com-a-magica-fabrica-de-brinquedos-do-papai-noel-onde-os-sonhos-ganham-forma",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-27T17:04:23.000Z"
-    },
-    {
-      "title": "Gurumê ParkShopping desenha encontros de fim de ano sob medida em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/gurume-parkshopping-desenha-encontros-de-fim-de-ano-sob-medida-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-27T17:00:27.000Z"
+      "publishedAt": "2026-11-28T16:10:51.266Z"
     }
   ]
 }
