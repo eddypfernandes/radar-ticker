@@ -1,48 +1,76 @@
 {
-  "updatedAt": "2026-11-28T18:05:46.370Z",
+  "updatedAt": "2026-11-28T23:54:00.659Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "De 1º a 6/12, Festival Internacional Cinema e Transcendência traz 20 filmes ao CCBB Brasília e explora o amor como ato revolucionário",
-      "url": "https://www.visitebrasilia.com.br/noticias/de-1-a-6-12-festival-internacional-cinema-e-transcendencia-traz-20-filmes-ao-ccbb-brasilia-e-explora-o-amor-como-ato-revolucionario",
-      "tipo": "evento",
+      "title": "Polícia prende homem suspeito de matar amiga a pedradas no Distrito Federal",
+      "url": "https://noticias.r7.com/brasilia/policia-prende-homem-suspeito-de-matar-amiga-a-pedradas-no-distrito-federal-28112026/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-28T16:31:51.000Z"
+      "publishedAt": "2026-11-28T19:28:33.496Z"
     },
     {
-      "title": "Senado Cultural abre ao público em 10 de dezembro com exposição gratuita em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/senado-cultural-abre-ao-publico-em-10-de-dezembro-com-exposicao-gratuita-em-brasilia",
-      "tipo": "evento",
+      "title": "Lei do DF prevê proteção e apoio a profissionais de saúde vítimas de violência",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/lei-do-df-preve-protecao-e-apoio-a-profissionais-de-saude-vitimas-de-violencia-28112026/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-27T21:06:33.000Z"
+      "publishedAt": "2026-11-28T19:09:35.000Z"
     },
     {
-      "title": "Exposição no Itaú Cultural investiga as relações entre criação artística contemporânea e inteligência artificial",
-      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-no-itau-cultural-investiga-as-relacoes-entre-criacao-artistica-contemporanea-e-inteligencia-artificial",
-      "tipo": "evento",
+      "title": "Semana Nacional de Ciência e Tecnologia destaca trabalho de pesquisadoras em Brasília",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/semana-nacional-de-ciencia-e-tecnologia-destaca-trabalho-de-pesquisadoras-em-brasilia-28112026/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-27T19:50:50.000Z"
+      "publishedAt": "2026-11-28T19:03:30.000Z"
     },
     {
-      "title": "Partage Lago Sul anuncia primeira Black Friday com até 70% de desconto em mix com lojas inéditas",
-      "url": "https://www.visitebrasilia.com.br/noticias/partage-lago-sul-anuncia-primeira-black-friday-com-ate-70-de-desconto-em-mix-com-lojas-ineditas",
-      "tipo": "oferta",
+      "title": "Comissão da CLDF aprova projeto que permite táxis em aplicativos e uso de picapes",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/comissao-da-cldf-aprova-projeto-que-permite-taxis-em-aplicativos-e-uso-de-picapes-28112026/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-27T18:43:26.000Z"
+      "publishedAt": "2026-11-28T18:58:55.000Z"
     },
     {
-      "title": "Balanço Geral DF / 27/11/2026",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/brasilia-tem-tributo-a-pink-floyd-festival-de-musica-e-atracoes-culturais-neste-fim-de-semana-27112026/",
-      "tipo": "evento",
+      "title": "Corrida e caminhada Inclusão a Toda Prova reúne quase 11 mil inscritos em Brasília",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/corrida-e-caminhada-inclusao-a-toda-prova-reune-quase-11-mil-inscritos-em-brasilia-28112026/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-27T20:37:28.000Z"
+      "publishedAt": "2026-11-28T18:53:06.000Z"
     },
     {
-      "title": "Confira os eventos programados para este fim de semana no Distrito Federal",
-      "url": "https://noticias.r7.com/brasilia/mari-fernandez-arnaldo-antunes-e-gaby-amarantos-confira-os-eventos-do-fim-de-semana-no-df-27112026/",
-      "tipo": "atualidade",
+      "title": "Nove etapas, nove poles: Nic Giaffone mantém invencibilidade na Elite e se aproxima do título em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/nove-etapas-nove-poles-nic-giaffone-mantem-invencibilidade-na-elite-e-se-aproxima-do-titulo-em-brasilia",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-27T18:15:07.302Z"
+      "publishedAt": "2026-11-28T22:18:24.000Z"
+    },
+    {
+      "title": "Memórias de Afonso Arinos dão o tom de noite literária na Biblioteca do Senado",
+      "url": "https://www.visitebrasilia.com.br/noticias/memorias-de-afonso-arinos-dao-o-tom-de-noite-literaria-na-biblioteca-do-senado",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T20:17:21.000Z"
+    },
+    {
+      "title": "DF registra mais de 23 mil infrações por álcool ao volante ou recusa ao bafômetro",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/df-registra-mais-de-23-mil-infracoes-por-alcool-ao-volante-ou-recusa-ao-bafometro-28112026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T18:49:13.000Z"
+    },
+    {
+      "title": "Cacá Bueno conquista a pole position da estreia da NASCAR Brasil em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/caca-bueno-conquista-a-pole-position-da-estreia-da-nascar-brasil-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T20:16:23.000Z"
+    },
+    {
+      "title": "Programa Antes que Aconteça é divulgado no Autódromo de Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/programa-antes-que-aconteca-e-divulgado-no-autodromo-de-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T19:46:05.000Z"
     },
     {
       "title": "Elvira Barney lança livro de memórias e revisita 65 anos de história de Brasília",
@@ -52,28 +80,7 @@
       "publishedAt": "2026-11-28T17:15:17.000Z"
     },
     {
-      "title": "Lula defende indicação de Trabuco para Fazenda: ‘Ninguém é unanimidade’",
-      "url": "https://noticias.r7.com/brasilia/lula-defende-indicacao-de-trabuco-como-novo-ministro-da-fazenda-ninguem-e-unanimidade-28112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T16:38:11.439Z"
-    },
-    {
-      "title": "‘Efeito Trabuco’ anima mercado, mas tem desafio de fazer do otimismo confiança duradoura",
-      "url": "https://noticias.r7.com/brasilia/efeito-trabuco-anima-mercado-mas-tem-desafio-de-fazer-do-otimismo-confianca-duradoura-28112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T05:00:01.000Z"
-    },
-    {
-      "title": "Gilmar Mendes diz esperar sucesso de Trabuco e destaca equilíbrio entre contas e área social",
-      "url": "https://noticias.r7.com/brasilia/gilmar-mendes-diz-esperar-sucesso-de-trabuco-e-destaca-equilibrio-entre-contas-e-area-social-28112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T16:19:24.733Z"
-    },
-    {
-      "title": "Hugo & Guilherme comandam o Réveillon Deboxe Imperium, que promete transformar o Mané Garrincha em uma arena de experiências",
+      "title": "Hugo & Guilherme comandam o Réveillon Deboxe Imperium no Mané Garrincha, em Brasília",
       "url": "https://www.visitebrasilia.com.br/noticias/hugo-guilherme-comandam-o-reveillon-deboxe-imperium-que-promete-transformar-o-mane-garrincha-em-uma-arena-de-experiencias",
       "tipo": "noticia",
       "urgente": false,
@@ -87,7 +94,7 @@
       "publishedAt": "2026-11-28T16:50:43.000Z"
     },
     {
-      "title": "16ª Mostra de Cinema e Direitos Humanos chega a Brasília com filmes e debates sobre o protagonismo das pessoas idosas",
+      "title": "Brasília recebe a 16ª Mostra de Cinema e Direitos Humanos com foco no protagonismo das pessoas idosas",
       "url": "https://www.visitebrasilia.com.br/noticias/16-mostra-de-cinema-e-direitos-humanos-chega-a-brasilia-com-filmes-e-debates-sobre-o-protagonismo-das-pessoas-idosas",
       "tipo": "noticia",
       "urgente": false,
@@ -122,25 +129,18 @@
       "publishedAt": "2026-11-28T00:25:37.000Z"
     },
     {
-      "title": "Confraternização de fim de ano reúne Tai Chi, dança circular, música e bem-estar na Asa Norte",
-      "url": "https://www.visitebrasilia.com.br/noticias/confraternizacao-de-fim-de-ano-reune-tai-chi-danca-circular-musica-e-bem-estar-na-asa-norte",
+      "title": "Lula defende indicação de Trabuco para Fazenda: ‘Ninguém é unanimidade’",
+      "url": "https://noticias.r7.com/brasilia/lula-defende-indicacao-de-trabuco-como-novo-ministro-da-fazenda-ninguem-e-unanimidade-28112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-27T19:00:54.000Z"
+      "publishedAt": "2026-11-28T16:38:11.439Z"
     },
     {
-      "title": "Lula se desculpa por chamar FHC de morto-vivo: ‘Gafe muito ruim’",
-      "url": "https://noticias.r7.com/brasilia/lula-se-desculpa-por-chamar-fhc-de-morto-vivo-gafe-muito-ruim-28112026/",
+      "title": "‘Efeito Trabuco’ anima mercado, mas tem desafio de fazer do otimismo confiança duradoura",
+      "url": "https://noticias.r7.com/brasilia/efeito-trabuco-anima-mercado-mas-tem-desafio-de-fazer-do-otimismo-confianca-duradoura-28112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-28T16:17:34.976Z"
-    },
-    {
-      "title": "Supremo analisa proposta para impedir leis que ameacem equilíbrio fiscal",
-      "url": "https://noticias.r7.com/brasilia/supremo-analisa-proposta-para-impedir-leis-que-ameacem-equilibrio-fiscal-28112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T16:10:51.266Z"
+      "publishedAt": "2026-11-28T05:00:01.000Z"
     }
   ]
 }
