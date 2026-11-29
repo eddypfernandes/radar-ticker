@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:26:18.963Z",
+  "updatedAt": "2026-11-29T15:48:34.691Z",
   "validityHours": 24,
   "items": [
     {
@@ -10,11 +10,11 @@
       "publishedAt": "2026-11-28T16:36:22.000Z"
     },
     {
-      "title": "Polícia prende homem suspeito de matar amiga a pedradas no Distrito Federal",
-      "url": "https://noticias.r7.com/brasilia/policia-prende-homem-suspeito-de-matar-amiga-a-pedradas-no-distrito-federal-28112026/",
+      "title": "Do preparo do solo à colheita: veja como milho e feijão são cultivados no DF",
+      "url": "https://noticias.r7.com/brasilia/agro-record/video/do-preparo-do-solo-a-colheita-veja-como-milho-e-feijao-sao-cultivados-no-df-29112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-28T19:28:33.496Z"
+      "publishedAt": "2026-11-29T15:00:02.000Z"
     },
     {
       "title": "Lei do DF prevê proteção e apoio a profissionais de saúde vítimas de violência",
@@ -31,20 +31,6 @@
       "publishedAt": "2026-11-28T19:03:30.000Z"
     },
     {
-      "title": "Comissão da CLDF aprova projeto que permite táxis em aplicativos e uso de picapes",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/comissao-da-cldf-aprova-projeto-que-permite-taxis-em-aplicativos-e-uso-de-picapes-28112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T18:58:55.000Z"
-    },
-    {
-      "title": "Corrida e caminhada Inclusão a Toda Prova reúne quase 11 mil inscritos em Brasília",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/corrida-e-caminhada-inclusao-a-toda-prova-reune-quase-11-mil-inscritos-em-brasilia-28112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T18:53:06.000Z"
-    },
-    {
       "title": "Raphael Abbate conquista Troféu Shopee Pole Position em Brasília",
       "url": "https://www.visitebrasilia.com.br/noticias/raphael-abbate-conquista-trofeu-shopee-pole-position-em-brasilia",
       "tipo": "noticia",
@@ -59,13 +45,6 @@
       "publishedAt": "2026-11-28T22:18:24.000Z"
     },
     {
-      "title": "DF registra mais de 23 mil infrações por álcool ao volante ou recusa ao bafômetro",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/df-registra-mais-de-23-mil-infracoes-por-alcool-ao-volante-ou-recusa-ao-bafometro-28112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T18:49:13.000Z"
-    },
-    {
       "title": "Memórias de Afonso Arinos dão o tom de noite literária na Biblioteca do Senado",
       "url": "https://www.visitebrasilia.com.br/noticias/memorias-de-afonso-arinos-dao-o-tom-de-noite-literaria-na-biblioteca-do-senado",
       "tipo": "noticia",
@@ -78,6 +57,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-11-28T20:16:23.000Z"
+    },
+    {
+      "title": "Aprenda a fazer carne de sol cremosa com queijo coalho e banana-da-terra",
+      "url": "https://noticias.r7.com/brasilia/agro-record/video/aprenda-a-fazer-carne-de-sol-cremosa-com-queijo-coalho-e-banana-da-terra-29112026/",
+      "tipo": "dica",
+      "urgente": false,
+      "publishedAt": "2026-11-29T15:00:02.000Z"
     },
     {
       "title": "Programa Antes que Aconteça é divulgado no Autódromo de Brasília",
@@ -141,6 +127,20 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-11-28T16:19:24.733Z"
+    },
+    {
+      "title": "Lula se desculpa por chamar FHC de morto-vivo: ‘Gafe muito ruim’",
+      "url": "https://noticias.r7.com/brasilia/lula-se-desculpa-por-chamar-fhc-de-morto-vivo-gafe-muito-ruim-28112026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-28T16:17:34.976Z"
+    },
+    {
+      "title": "Presidente do PT diz que partido não aceitará anistia para quem planejou golpe de Estado",
+      "url": "https://noticias.r7.com/brasilia/presidente-do-pt-diz-que-partido-nao-aceitara-anistia-para-quem-planejou-golpe-de-estado-29112026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T15:46:04.460Z"
     }
   ]
 }
