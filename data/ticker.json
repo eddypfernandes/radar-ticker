@@ -1,13 +1,41 @@
 {
-  "updatedAt": "2026-11-29T15:48:34.691Z",
+  "updatedAt": "2026-11-29T22:34:15.576Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Arena Mané Garrincha recebe evento gratuito de bem-estar e empreendedorismo neste domingo (29)",
-      "url": "https://www.visitebrasilia.com.br/noticias/cidade-da-autoestima-feminina-reune-empresas-influenciadoras-e-profissionais-em-uma-grande-experiencia-de-valorizacao-da-mulher-em-brasilia",
+      "title": "Café Som Viola celebra os 70 anos do Núcleo Bandeirante e encerra programação de 2026",
+      "url": "https://www.visitebrasilia.com.br/noticias/cafe-som-viola-celebra-os-70-anos-do-nucleo-bandeirante-e-encerra-programacao-de-2026",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-11-28T16:36:22.000Z"
+      "publishedAt": "2026-11-29T17:08:14.000Z"
+    },
+    {
+      "title": "Veteranos do rock no DF e em Goiás, Linkin Live, Suite Pee e Wormz são os destaques do VEXORA Festival",
+      "url": "https://www.visitebrasilia.com.br/noticias/veteranos-do-rock-no-df-e-em-goias-linkin-live-suite-pee-e-wormz-sao-os-destaques-do-vexora-festival",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-11-29T17:06:30.000Z"
+    },
+    {
+      "title": "Festival na Infinu (506 Sul) encerra daqui a um mês o calendário do rock no DF (26/12)",
+      "url": "https://www.visitebrasilia.com.br/noticias/festival-na-infinu-506-sul-encerra-daqui-a-um-mes-o-calendario-do-rock-no-df-26-12",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-11-29T16:42:11.000Z"
+    },
+    {
+      "title": "Joana Duah leva o show \"Estradar\" ao Clube do Choro em 3 de dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/joana-duah-leva-o-show-estradar-ao-clube-do-choro-em-3-de-dezembro",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-11-29T20:16:21.000Z"
+    },
+    {
+      "title": "Há 47 anos, banda de Sobradinho promove inclusão pela música no DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/ha-47-anos-uma-banda-formada-em-sobradinho-transforma-geracoes-pela-musica-e-faz-da-educacao-um-instrumento-de-inclusao-no-distrito-federal",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T16:28:11.000Z"
     },
     {
       "title": "Do preparo do solo à colheita: veja como milho e feijão são cultivados no DF",
@@ -17,18 +45,74 @@
       "publishedAt": "2026-11-29T15:00:02.000Z"
     },
     {
-      "title": "Lei do DF prevê proteção e apoio a profissionais de saúde vítimas de violência",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/lei-do-df-preve-protecao-e-apoio-a-profissionais-de-saude-vitimas-de-violencia-28112026/",
+      "title": "Após áudio vazado de Valdemar, Edinho Silva diz que PT não aceitará anistia pelo 8/1",
+      "url": "https://noticias.r7.com/brasilia/presidente-do-pt-diz-que-partido-nao-aceitara-anistia-para-quem-planejou-golpe-de-estado-29112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-28T19:09:35.000Z"
+      "publishedAt": "2026-11-29T15:54:54.215Z"
     },
     {
-      "title": "Semana Nacional de Ciência e Tecnologia destaca trabalho de pesquisadoras em Brasília",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/semana-nacional-de-ciencia-e-tecnologia-destaca-trabalho-de-pesquisadoras-em-brasilia-28112026/",
+      "title": "Ajuste fiscal: Padilha prevê aumento de R$ 20 bi na Saúde em 2027",
+      "url": "https://noticias.r7.com/brasilia/padilha-diz-que-ajuste-fiscal-nao-corta-recursos-da-saude-e-preve-aumento-de-r-20-bi-em-2027-29112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-28T19:03:30.000Z"
+      "publishedAt": "2026-11-29T13:38:36.043Z"
+    },
+    {
+      "title": "Valdemar diz que encontrará Lula para pedir indulto a Bolsonaro; ouça",
+      "url": "https://noticias.r7.com/brasilia/em-audio-vazado-valdemar-diz-que-se-reunira-com-lula-para-negociar-indulto-a-bolsonaro-ouca-29112026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T00:55:51.911Z"
+    },
+    {
+      "title": "Entenda como serão mudanças no rotativo do cartão de crédito",
+      "url": "https://noticias.r7.com/brasilia/entenda-as-mudancas-no-rotativo-do-cartao-de-credito-29112026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T14:19:52.494Z"
+    },
+    {
+      "title": "Companhia portuguesa estreia em Brasília com O Amor É Fodido",
+      "url": "https://www.visitebrasilia.com.br/noticias/companhia-portuguesa-estreia-em-brasilia-com-o-amor-e-fodido",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T21:48:42.000Z"
+    },
+    {
+      "title": "Uma noite para celebrar quem faz a cultura de Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/uma-noite-para-celebrar-quem-faz-a-cultura-de-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T19:02:39.000Z"
+    },
+    {
+      "title": "Christmas Camp da Joyful Village une diversão, autonomia e inglês nas férias de dezembro em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/christmas-camp-da-joyful-village-une-diversao-autonomia-e-ingles-nas-ferias-de-dezembro-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T17:10:11.000Z"
+    },
+    {
+      "title": "Mercado Sul de Taguatinga recebe clássicos de Shakespeare com entrada gratuita",
+      "url": "https://www.visitebrasilia.com.br/noticias/shakespeare-na-periferia-projeto-gratuito-levara-rei-lear-hamlet-e-macbeth-ao-mercado-sul-de-taguatinga-em-dezembro",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T16:40:21.000Z"
+    },
+    {
+      "title": "Bê Tambasco e Bernardo Cardoso vencem Corrida Híbrida em Brasília e são campeões da Platinum Cup",
+      "url": "https://www.visitebrasilia.com.br/noticias/be-tambasco-e-bernardo-cardoso-vencem-corrida-hibrida-em-brasilia-e-sao-campeoes-da-platinum-cup",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T15:24:43.000Z"
+    },
+    {
+      "title": "NASCAR Brasil: Cacá Bueno vence a primeira corrida da Grande Final em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/nascar-brasil-caca-bueno-vence-a-primeira-corrida-da-grande-final-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T14:25:51.000Z"
     },
     {
       "title": "Raphael Abbate conquista Troféu Shopee Pole Position em Brasília",
@@ -38,109 +122,25 @@
       "publishedAt": "2026-11-29T02:45:52.000Z"
     },
     {
-      "title": "Nove etapas, nove poles: Nic Giaffone mantém invencibilidade na Elite e se aproxima do título em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/nove-etapas-nove-poles-nic-giaffone-mantem-invencibilidade-na-elite-e-se-aproxima-do-titulo-em-brasilia",
+      "title": "Abin: 100% das fronteiras brasileiras estão dominadas pelo crime organizado",
+      "url": "https://noticias.r7.com/brasilia/100-das-fronteiras-brasileiras-estao-dominadas-pelo-crime-organizado-aponta-abin-29112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-28T22:18:24.000Z"
+      "publishedAt": "2026-11-29T05:00:00.000Z"
     },
     {
-      "title": "Memórias de Afonso Arinos dão o tom de noite literária na Biblioteca do Senado",
-      "url": "https://www.visitebrasilia.com.br/noticias/memorias-de-afonso-arinos-dao-o-tom-de-noite-literaria-na-biblioteca-do-senado",
+      "title": "Crise de inadimplência no agro deve contribuir para enfraquecimento do PIB em 2027",
+      "url": "https://noticias.r7.com/brasilia/crise-de-inadimplencia-no-agro-deve-contribuir-para-enfraquecimento-do-pib-em-2027-29112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-28T20:17:21.000Z"
+      "publishedAt": "2026-11-29T14:05:48.464Z"
     },
     {
-      "title": "Cacá Bueno conquista a pole position da estreia da NASCAR Brasil em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/caca-bueno-conquista-a-pole-position-da-estreia-da-nascar-brasil-em-brasilia",
+      "title": "Amazonas pede ao Supremo que Pará adote medidas emergenciais contra queimadas",
+      "url": "https://noticias.r7.com/brasilia/amazonas-pede-no-stf-que-para-adote-medidas-emergenciais-contra-queimadas-29112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-28T20:16:23.000Z"
-    },
-    {
-      "title": "Aprenda a fazer carne de sol cremosa com queijo coalho e banana-da-terra",
-      "url": "https://noticias.r7.com/brasilia/agro-record/video/aprenda-a-fazer-carne-de-sol-cremosa-com-queijo-coalho-e-banana-da-terra-29112026/",
-      "tipo": "dica",
-      "urgente": false,
-      "publishedAt": "2026-11-29T15:00:02.000Z"
-    },
-    {
-      "title": "Programa Antes que Aconteça é divulgado no Autódromo de Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/programa-antes-que-aconteca-e-divulgado-no-autodromo-de-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T19:46:05.000Z"
-    },
-    {
-      "title": "Elvira Barney lança livro de memórias e revisita 65 anos de história de Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/elvira-barney-lanca-livro-de-memorias-e-revisita-65-anos-de-historia-de-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T17:15:17.000Z"
-    },
-    {
-      "title": "Hugo & Guilherme comandam o Réveillon Deboxe Imperium no Mané Garrincha, em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/hugo-guilherme-comandam-o-reveillon-deboxe-imperium-que-promete-transformar-o-mane-garrincha-em-uma-arena-de-experiencias",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T17:05:17.000Z"
-    },
-    {
-      "title": "Caminhos Cruzados, Tributo a Tom Jobim e Newton Mendonça no Clube do Choro",
-      "url": "https://www.visitebrasilia.com.br/noticias/caminhos-cruzados-tributo-a-tom-jobim-e-newton-mendonca-no-clube-do-choro",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T16:50:43.000Z"
-    },
-    {
-      "title": "Brasília recebe a 16ª Mostra de Cinema e Direitos Humanos com foco no protagonismo das pessoas idosas",
-      "url": "https://www.visitebrasilia.com.br/noticias/16-mostra-de-cinema-e-direitos-humanos-chega-a-brasilia-com-filmes-e-debates-sobre-o-protagonismo-das-pessoas-idosas",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T16:46:26.000Z"
-    },
-    {
-      "title": "Clube de Leitura do CCBB Brasília recebe Itamar Vieira Junior em dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/clube-de-leitura-do-ccbb-brasilia-recebe-itamar-vieira-junior-em-dezembro",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T16:22:57.000Z"
-    },
-    {
-      "title": "Sorriso Maroto leva roda de pagode com palco 360º a Brasília em dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/sorriso-maroto-leva-roda-de-pagode-com-palco-360-a-brasilia-em-dezembro",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T16:19:04.000Z"
-    },
-    {
-      "title": "Lula defende indicação de Trabuco para Fazenda: ‘Ninguém é unanimidade’",
-      "url": "https://noticias.r7.com/brasilia/lula-defende-indicacao-de-trabuco-como-novo-ministro-da-fazenda-ninguem-e-unanimidade-28112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T16:38:11.439Z"
-    },
-    {
-      "title": "Gilmar Mendes diz esperar sucesso de Trabuco e destaca equilíbrio entre contas e área social",
-      "url": "https://noticias.r7.com/brasilia/gilmar-mendes-diz-esperar-sucesso-de-trabuco-e-destaca-equilibrio-entre-contas-e-area-social-28112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T16:19:24.733Z"
-    },
-    {
-      "title": "Lula se desculpa por chamar FHC de morto-vivo: ‘Gafe muito ruim’",
-      "url": "https://noticias.r7.com/brasilia/lula-se-desculpa-por-chamar-fhc-de-morto-vivo-gafe-muito-ruim-28112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-28T16:17:34.976Z"
-    },
-    {
-      "title": "Presidente do PT diz que partido não aceitará anistia para quem planejou golpe de Estado",
-      "url": "https://noticias.r7.com/brasilia/presidente-do-pt-diz-que-partido-nao-aceitara-anistia-para-quem-planejou-golpe-de-estado-29112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-29T15:46:04.460Z"
+      "publishedAt": "2026-11-29T13:58:51.864Z"
     }
   ]
 }
