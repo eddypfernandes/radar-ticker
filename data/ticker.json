@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:34:15.576Z",
+  "updatedAt": "2026-11-30T04:01:49.017Z",
   "validityHours": 24,
   "items": [
     {
@@ -24,18 +24,18 @@
       "publishedAt": "2026-11-29T16:42:11.000Z"
     },
     {
+      "title": "Festival Internacional Cinema e Transcendência apresenta 20 filmes no CCBB Brasília, de 1º a 6 de dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/de-1-a-6-12-festival-internacional-cinema-e-transcendencia-traz-20-filmes-ao-ccbb-brasilia-e-explora-o-amor-como-ato-revolucionario",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-11-29T22:31:51.000Z"
+    },
+    {
       "title": "Joana Duah leva o show \"Estradar\" ao Clube do Choro em 3 de dezembro",
       "url": "https://www.visitebrasilia.com.br/noticias/joana-duah-leva-o-show-estradar-ao-clube-do-choro-em-3-de-dezembro",
       "tipo": "evento",
       "urgente": false,
       "publishedAt": "2026-11-29T20:16:21.000Z"
-    },
-    {
-      "title": "Há 47 anos, banda de Sobradinho promove inclusão pela música no DF",
-      "url": "https://www.visitebrasilia.com.br/noticias/ha-47-anos-uma-banda-formada-em-sobradinho-transforma-geracoes-pela-musica-e-faz-da-educacao-um-instrumento-de-inclusao-no-distrito-federal",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-29T16:28:11.000Z"
     },
     {
       "title": "Do preparo do solo à colheita: veja como milho e feijão são cultivados no DF",
@@ -59,67 +59,11 @@
       "publishedAt": "2026-11-29T13:38:36.043Z"
     },
     {
-      "title": "Valdemar diz que encontrará Lula para pedir indulto a Bolsonaro; ouça",
-      "url": "https://noticias.r7.com/brasilia/em-audio-vazado-valdemar-diz-que-se-reunira-com-lula-para-negociar-indulto-a-bolsonaro-ouca-29112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-29T00:55:51.911Z"
-    },
-    {
       "title": "Entenda como serão mudanças no rotativo do cartão de crédito",
       "url": "https://noticias.r7.com/brasilia/entenda-as-mudancas-no-rotativo-do-cartao-de-credito-29112026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-11-29T14:19:52.494Z"
-    },
-    {
-      "title": "Companhia portuguesa estreia em Brasília com O Amor É Fodido",
-      "url": "https://www.visitebrasilia.com.br/noticias/companhia-portuguesa-estreia-em-brasilia-com-o-amor-e-fodido",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-29T21:48:42.000Z"
-    },
-    {
-      "title": "Uma noite para celebrar quem faz a cultura de Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/uma-noite-para-celebrar-quem-faz-a-cultura-de-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-29T19:02:39.000Z"
-    },
-    {
-      "title": "Christmas Camp da Joyful Village une diversão, autonomia e inglês nas férias de dezembro em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/christmas-camp-da-joyful-village-une-diversao-autonomia-e-ingles-nas-ferias-de-dezembro-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-29T17:10:11.000Z"
-    },
-    {
-      "title": "Mercado Sul de Taguatinga recebe clássicos de Shakespeare com entrada gratuita",
-      "url": "https://www.visitebrasilia.com.br/noticias/shakespeare-na-periferia-projeto-gratuito-levara-rei-lear-hamlet-e-macbeth-ao-mercado-sul-de-taguatinga-em-dezembro",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-29T16:40:21.000Z"
-    },
-    {
-      "title": "Bê Tambasco e Bernardo Cardoso vencem Corrida Híbrida em Brasília e são campeões da Platinum Cup",
-      "url": "https://www.visitebrasilia.com.br/noticias/be-tambasco-e-bernardo-cardoso-vencem-corrida-hibrida-em-brasilia-e-sao-campeoes-da-platinum-cup",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-29T15:24:43.000Z"
-    },
-    {
-      "title": "NASCAR Brasil: Cacá Bueno vence a primeira corrida da Grande Final em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/nascar-brasil-caca-bueno-vence-a-primeira-corrida-da-grande-final-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-29T14:25:51.000Z"
-    },
-    {
-      "title": "Raphael Abbate conquista Troféu Shopee Pole Position em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/raphael-abbate-conquista-trofeu-shopee-pole-position-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-29T02:45:52.000Z"
     },
     {
       "title": "Abin: 100% das fronteiras brasileiras estão dominadas pelo crime organizado",
@@ -129,18 +73,74 @@
       "publishedAt": "2026-11-29T05:00:00.000Z"
     },
     {
-      "title": "Crise de inadimplência no agro deve contribuir para enfraquecimento do PIB em 2027",
-      "url": "https://noticias.r7.com/brasilia/crise-de-inadimplencia-no-agro-deve-contribuir-para-enfraquecimento-do-pib-em-2027-29112026/",
+      "title": "Mega-Sena: três apostas do DF batem na trave e levam R$ 40 mil",
+      "url": "https://www.metropoles.com/distrito-federal/mega-sena-tres-apostas-do-df-batem-na-trave-e-levam-r-40-mil",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-29T14:05:48.464Z"
+      "publishedAt": "2026-11-29T15:43:00.000Z"
     },
     {
-      "title": "Amazonas pede ao Supremo que Pará adote medidas emergenciais contra queimadas",
-      "url": "https://noticias.r7.com/brasilia/amazonas-pede-no-stf-que-para-adote-medidas-emergenciais-contra-queimadas-29112026/",
+      "title": "Mulher é levada ao hospital após ser esfaqueada pelo companheiro",
+      "url": "https://www.metropoles.com/distrito-federal/mulher-e-levada-ao-hospital-apos-ser-esfaqueada-pelo-companheiro",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-29T13:58:51.864Z"
+      "publishedAt": "2026-11-29T18:08:00.000Z"
+    },
+    {
+      "title": "Há 47 anos, banda de Sobradinho promove inclusão pela música no DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/ha-47-anos-uma-banda-formada-em-sobradinho-transforma-geracoes-pela-musica-e-faz-da-educacao-um-instrumento-de-inclusao-no-distrito-federal",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T16:28:11.000Z"
+    },
+    {
+      "title": "D+ Motorsport fecha ano de crescimento na Copa Truck com pódios para Scherer e Kelemen em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/d-motorsport-fecha-ano-de-crescimento-na-copa-truck-com-podios-para-scherer-e-kelemen-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-30T02:19:23.000Z"
+    },
+    {
+      "title": "Danilo Dirani e Pedro Perdoncini vencem em Brasília; Raphael Abbate é vice-campeão",
+      "url": "https://www.visitebrasilia.com.br/noticias/danilo-dirani-e-pedro-perdoncini-vencem-em-brasilia-raphael-abbate-e-vice-campeao",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-30T01:12:39.000Z"
+    },
+    {
+      "title": "Jorge Martelli avalia sua temporada de 2026 na NASCAR Brasil",
+      "url": "https://www.visitebrasilia.com.br/noticias/jorge-martelli-faz-balanco-da-temporada-na-nascar-brasil",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T23:58:48.000Z"
+    },
+    {
+      "title": "Nic Giaffone vive domingo perfeito em Brasília com duas vitórias e título da Super Truck Elite",
+      "url": "https://www.visitebrasilia.com.br/noticias/nic-giaffone-vive-domingo-perfeito-em-brasilia-com-duas-vitorias-e-titulo-da-super-truck-elite",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T23:11:34.000Z"
+    },
+    {
+      "title": "Arthur Gama conquista o título da NASCAR Brasil Series em 2026",
+      "url": "https://www.visitebrasilia.com.br/noticias/arthur-gama-e-o-grande-campeao-da-temporada-2026-da-nascar-brasil-series",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T22:55:24.000Z"
+    },
+    {
+      "title": "Companhia portuguesa estreia em Brasília com O Amor É Fodido",
+      "url": "https://www.visitebrasilia.com.br/noticias/companhia-portuguesa-estreia-em-brasilia-com-o-amor-e-fodido",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T21:48:42.000Z"
+    },
+    {
+      "title": "Diogo Moscato encerra a temporada 2026 entre os seis melhores da categoria Elite da Copa Truck",
+      "url": "https://www.visitebrasilia.com.br/noticias/diogo-moscato-fecha-em-top-6-da-elite-na-copa-truck-2026",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-29T20:01:41.000Z"
     }
   ]
 }
