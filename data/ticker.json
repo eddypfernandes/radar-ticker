@@ -1,76 +1,83 @@
 {
-  "updatedAt": "2026-11-30T15:59:37.789Z",
+  "updatedAt": "2026-12-01T06:42:04.864Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Café Som Viola celebra os 70 anos do Núcleo Bandeirante e encerra programação de 2026",
-      "url": "https://www.visitebrasilia.com.br/noticias/cafe-som-viola-celebra-os-70-anos-do-nucleo-bandeirante-e-encerra-programacao-de-2026",
+      "title": "Além da Pele apresenta o espetáculo Memórias no encerramento do Janelas da Inclusão",
+      "url": "https://www.visitebrasilia.com.br/noticias/alem-da-pele-apresenta-o-espetaculo-memorias-no-encerramento-do-janelas-da-inclusao",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-11-29T17:08:14.000Z"
+      "publishedAt": "2026-11-30T23:46:27.000Z"
     },
     {
-      "title": "Veteranos do rock no DF e em Goiás, Linkin Live, Suite Pee e Wormz são os destaques do VEXORA Festival",
-      "url": "https://www.visitebrasilia.com.br/noticias/veteranos-do-rock-no-df-e-em-goias-linkin-live-suite-pee-e-wormz-sao-os-destaques-do-vexora-festival",
+      "title": "Hop Capital Beer reúne axé, samba, feijoada e rock na programação do fim de semana em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/hop-capital-beer-reune-axe-samba-feijoada-e-rock-na-programacao-do-fim-de-semana-em-brasilia",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-11-29T17:06:30.000Z"
+      "publishedAt": "2026-11-30T23:15:44.000Z"
     },
     {
-      "title": "Clube do Choro de Brasília apresenta show beneficente com NEBO",
-      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-apresenta-show-beneficente-com-nebo",
+      "title": "Quando a arte faz check-in: Meliá Brasil 21 recebe exposição inédita da Cerrado Cultural",
+      "url": "https://www.visitebrasilia.com.br/noticias/quando-a-arte-faz-check-in-melia-brasil-21-recebe-exposicao-inedita-da-cerrado-cultural",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-11-30T12:56:24.000Z"
+      "publishedAt": "2026-11-30T17:26:03.000Z"
     },
     {
-      "title": "Festival Internacional Cinema e Transcendência apresenta 20 filmes no CCBB Brasília, de 1º a 6 de dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/de-1-a-6-12-festival-internacional-cinema-e-transcendencia-traz-20-filmes-ao-ccbb-brasilia-e-explora-o-amor-como-ato-revolucionario",
+      "title": "Clube do Choro de Brasília apresenta o espetáculo “Caminhos Cruzados”",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-apresenta-o-espetaculo-caminhos-cruzados",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-11-29T22:31:51.000Z"
+      "publishedAt": "2026-11-30T16:58:25.000Z"
     },
     {
-      "title": "Joana Duah leva o show \"Estradar\" ao Clube do Choro em 3 de dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/joana-duah-leva-o-show-estradar-ao-clube-do-choro-em-3-de-dezembro",
+      "title": "VEXORA Festival estreia em Brasília com dez horas de programação e tributos a grandes nomes do rock e metal",
+      "url": "https://www.visitebrasilia.com.br/noticias/vexora-festival-estreia-em-brasilia-com-dez-horas-de-programacao-e-tributos-a-grandes-nomes-do-rock-e-metal",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-11-29T20:16:21.000Z"
+      "publishedAt": "2026-11-30T16:20:15.000Z"
     },
     {
-      "title": "Corrida pela inclusão de pessoas com deficiência reúne mais de 13 mil em Brasília",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/corrida-pela-inclusao-de-pessoas-com-deficiencia-reune-mais-de-13-mil-em-brasilia-30112026/",
+      "title": "Balanço Geral DF / 30/11/2026",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/espetaculo-rio-chega-a-10-edicao-com-apresentacoes-no-teatro-nacional-em-brasilia-30112026/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-11-30T17:59:00.000Z"
+    },
+    {
+      "title": "Senado deve reagendar sessões sobre Fundo Constitucional do DF e indicação de políticos a estatais",
+      "url": "https://noticias.r7.com/brasilia/senado-deve-reagendar-debates-sobre-fundo-constitucional-do-df-e-indicacao-de-politicos-a-estatais-30112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-30T13:23:40.000Z"
+      "publishedAt": "2026-11-30T20:00:30.191Z"
     },
     {
-      "title": "Força-tarefa contra a dengue mobiliza mais de 450 profissionais no DF",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/forca-tarefa-contra-a-dengue-mobiliza-mais-de-450-profissionais-no-df-30112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-30T13:20:04.000Z"
-    },
-    {
-      "title": "Dia do Evangélico no DF: veja o que abre e fecha no feriado desta segunda-feira",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/dia-do-evangelico-no-df-veja-o-que-abre-e-fecha-no-feriado-desta-segunda-feira-30112026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-30T13:15:42.000Z"
-    },
-    {
-      "title": "Concurseiros enfrentam desafio de manter rotina de estudos durante festas de fim de ano",
+      "title": "Concurseiros enfrentam desafio de manter rotina de estudos no fim do ano",
       "url": "https://noticias.r7.com/brasilia/df-no-ar/video/concurseiros-enfrentam-desafio-de-manter-rotina-de-estudos-durante-festas-de-fim-de-ano-30112026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-11-30T12:58:40.000Z"
     },
     {
-      "title": "Prazo para justificar ausência no 1º turno termina em 3 de dezembro",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/prazo-para-justificar-ausencia-no-1-turno-termina-em-3-de-dezembro-30112026/",
+      "title": "Aos 69 anos, atleta cego conquista faixa azul no jiu-jítsu",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/aos-69-anos-atleta-cego-conquista-faixa-azul-no-jiu-jitsu-em-brasilia-30112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-30T12:50:26.000Z"
+      "publishedAt": "2026-11-30T12:32:07.000Z"
+    },
+    {
+      "title": "Adolescente é atropelado por moto em faixa de pedestres",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/adolescente-de-16-anos-e-atropelado-por-moto-em-faixa-de-pedestres-em-ceilandia-30112026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-30T12:36:07.000Z"
+    },
+    {
+      "title": "Campeão, Flamengo empata com o Coritiba pelo Brasileirão",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/campeao-flamengo-empata-com-o-coritiba-pelo-brasileirao-15294513.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-11-30T18:12:02.000Z"
     },
     {
       "title": "Bom Dia DF - Edição de 30/11/2026",
@@ -80,67 +87,60 @@
       "publishedAt": "2026-11-30T13:11:17.000Z"
     },
     {
-      "title": "Bora de Bike: 21ª edição reúne famílias e ciclistas no Parque da Cidade, em Brasília",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/bora-de-bike-21-edicao-reune-familias-e-ciclistas-no-parque-da-cidade-em-brasilia-30112026/",
+      "title": "Jovem agredida em festa com garrafada no rosto sofreu \"lesão permanente\"",
+      "url": "https://www.metropoles.com/distrito-federal/entorno/jovem-agredida-em-festa-com-garrafada-no-rosto-sofreu-lesao-permanente",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-30T12:47:31.000Z"
+      "publishedAt": "2026-12-01T05:18:00.000Z"
     },
     {
-      "title": "Mãe de menino de 3 anos que morreu em shopping do DF relata últimos momentos com o filho",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/mae-de-menino-de-3-anos-que-morreu-em-shopping-do-df-relata-ultimos-momentos-com-o-filho-30112026/",
-      "tipo": "noticia",
+      "title": "Vai levar o pet no voo de fim de ano? Confira a vaga na ida e na volta antes de comprar a passagem",
+      "url": "https://www.visitebrasilia.com.br/noticias/vai-levar-o-pet-no-voo-de-fim-de-ano-confira-a-vaga-na-ida-e-na-volta-antes-de-comprar-a-passagem",
+      "tipo": "vaga",
       "urgente": false,
-      "publishedAt": "2026-11-30T12:41:41.000Z"
+      "publishedAt": "2026-12-01T02:55:19.000Z"
     },
     {
-      "title": "O Boticário abre casa de Natal gratuita no Pontão do Lago Sul",
-      "url": "https://www.visitebrasilia.com.br/noticias/natal-em-brasilia-o-boticario-abre-casa-tematica-gratuita-no-pontao-do-lago-sul-com-cartoes-postais-impressos-na-hora-e-brindes",
+      "title": "Escritor da contracultura do rock, Mário Pazcheco lança livro sobre a história do underground no DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/escritor-da-contracultura-do-rock-mario-pazcheco-lanca-livro-sobre-a-historia-do-underground-no-df",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-30T12:48:40.000Z"
+      "publishedAt": "2026-11-30T17:37:45.000Z"
     },
     {
-      "title": "Azeviche e Vânia Bastos celebram encontro de gerações com o single e clipe “Mulher de Areia”",
-      "url": "https://www.visitebrasilia.com.br/noticias/azeviche-e-vania-bastos-celebram-encontro-de-geracoes-com-o-single-e-clipe-mulher-de-areia",
+      "title": "Macaco-prego é achado amarrado em zona rural do DF",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/pm-resgata-macaco-prego-amarrado-na-zona-rural-de-sao-sebastiao-no-df-30112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-30T12:48:21.000Z"
+      "publishedAt": "2026-11-30T12:01:04.000Z"
     },
     {
-      "title": "Mostra de Cinema e Direitos Humanos começa nesta terça (1º) em Brasília com foco no protagonismo das pessoas idosas",
-      "url": "https://www.visitebrasilia.com.br/noticias/nesta-terca-1-de-dezembro-16-mostra-de-cinema-e-direitos-humanos-chega-a-brasilia-com-filmes-e-debates-sobre-o-protagonismo-das-pessoas-idosas",
+      "title": "Prazo para justificar ausência no 1º turno termina quinta-feira",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/prazo-para-justificar-ausencia-no-1-turno-termina-em-3-de-dezembro-30112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-30T12:32:21.000Z"
+      "publishedAt": "2026-11-30T12:50:26.000Z"
     },
     {
-      "title": "Vannucci Racing conclui ciclo vitorioso na Copa Truck com Leandro Totti no pódio em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/vannucci-racing-conclui-ciclo-vitorioso-na-copa-truck-com-leandro-totti-no-podio-em-brasilia",
-      "tipo": "noticia",
+      "title": "Receita Federal paga mais de R$ 600 milhões em restituições da malha fina; saiba como consultar valores",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/receita-federal-paga-mais-de-r-600-milhoes-em-restituicoes-da-malha-fina-30112026/",
+      "tipo": "dica",
       "urgente": false,
-      "publishedAt": "2026-11-30T11:52:43.000Z"
+      "publishedAt": "2026-11-30T15:05:03.000Z"
     },
     {
-      "title": "Bastidores de congresso nacional viram aula aberta e gratuita em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/bastidores-de-congresso-nacional-viram-aula-aberta-e-gratuita-em-brasilia",
+      "title": "Mulher em situação de rua tem dedo da mão amputado após confundir explosivo com vela, no Setor Comercial Sul",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/mulher-fica-ferida-apos-explosao-de-bomba-no-setor-comercial-sul-em-brasilia-30112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-30T10:03:28.000Z"
+      "publishedAt": "2026-11-30T15:32:52.000Z"
     },
     {
-      "title": "D+ Motorsport fecha ano de crescimento na Copa Truck com pódios para Scherer e Kelemen em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/d-motorsport-fecha-ano-de-crescimento-na-copa-truck-com-podios-para-scherer-e-kelemen-em-brasilia",
+      "title": "Policiais militares salvam bebê que se engasgou com batata frita em Ceilândia",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/policiais-militares-salvam-bebe-de-um-ano-engasgado-com-batata-frita-em-ceilandia-df-30112026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-11-30T02:19:23.000Z"
-    },
-    {
-      "title": "Danilo Dirani e Pedro Perdoncini vencem em Brasília; Raphael Abbate é vice-campeão",
-      "url": "https://www.visitebrasilia.com.br/noticias/danilo-dirani-e-pedro-perdoncini-vencem-em-brasilia-raphael-abbate-e-vice-campeao",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-11-30T01:12:39.000Z"
+      "publishedAt": "2026-11-30T16:51:41.000Z"
     }
   ]
 }
