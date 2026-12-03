@@ -1,146 +1,146 @@
 {
-  "updatedAt": "2026-12-02T04:08:07.304Z",
+  "updatedAt": "2026-12-03T04:09:51.409Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Festival Cena Expandida encerra temporada gratuita no Distrito Federal",
-      "url": "https://www.visitebrasilia.com.br/noticias/festival-cena-expandida-encerra-temporada-gratuita-no-distrito-federal",
+      "title": "Moacyr Franco apresenta show gratuito no Museu Nacional da República, em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/moacyr-franco-apresenta-show-gratuito-no-museu-nacional-da-republica-em-brasilia",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-01T17:06:05.000Z"
+      "publishedAt": "2026-12-03T01:11:21.000Z"
     },
     {
-      "title": "Espetáculo imersivo \"Vinicius\" comemora 11 anos em cartaz na capital",
-      "url": "https://www.visitebrasilia.com.br/noticias/espetaculo-imersivo-vinicius-comemora-11-anos-em-cartaz-na-capital",
+      "title": "Victor Angeleas lança disco com pocket show no Eye Patch Panda",
+      "url": "https://www.visitebrasilia.com.br/noticias/victor-angeleas-lanca-disco-com-pocket-show-no-eye-patch-panda",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-01T20:43:19.000Z"
+      "publishedAt": "2026-12-03T01:09:22.000Z"
     },
     {
-      "title": "Parque da Cidade recebe exposição gratuita e imersiva sobre a vida e a obra de Tchaikovsky",
-      "url": "https://www.visitebrasilia.com.br/noticias/parque-da-cidade-recebe-exposicao-gratuita-e-imersiva-sobre-a-vida-e-a-obra-de-tchaikovsky",
+      "title": "Teatro Brasília Shopping recebe o espetáculo infantil \"O Natal das Princesas\" em dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/teatro-brasilia-shopping-recebe-o-espetaculo-infantil-o-natal-das-princesas-em-dezembro",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-01T16:44:38.000Z"
+      "publishedAt": "2026-12-02T19:59:41.000Z"
     },
     {
-      "title": "UnB recebe debate e show gratuito de Fernanda Cabral sobre música em UTIs neonatais",
-      "url": "https://www.visitebrasilia.com.br/noticias/unb-recebe-debate-e-show-gratuito-de-fernanda-cabral-sobre-musica-em-utis-neonatais",
+      "title": "Festival LED Globo estreia em Brasília com programação gratuita nesta sexta-feira (4)",
+      "url": "https://www.visitebrasilia.com.br/noticias/festival-led-globo-estreia-em-brasilia-com-programacao-gratuita-nesta-sexta-feira-4",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-01T15:54:10.000Z"
+      "publishedAt": "2026-12-02T16:42:23.000Z"
     },
     {
-      "title": "Liga nas Escolas entra na reta final e aquece o Carnaval 2027 no DF",
-      "url": "https://www.visitebrasilia.com.br/noticias/liga-nas-escolas-entra-na-reta-final-e-aquece-o-carnaval-2027-no-df",
-      "tipo": "noticia",
+      "title": "Lula deixa para 2027 indicação para vaga no STF",
+      "url": "https://noticias.r7.com/brasilia/lula-deixa-para-2027-indicacao-para-vaga-no-stf-02122026/",
+      "tipo": "vaga",
       "urgente": false,
-      "publishedAt": "2026-12-01T16:45:41.000Z"
+      "publishedAt": "2026-12-02T18:22:22.328Z"
     },
     {
-      "title": "PM reforça policiamento para recuperar a área central de Brasília",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/pm-reforca-policiamento-para-combater-crimes-e-recuperar-area-central-de-brasilia-01122026/",
+      "title": "Greve da BSBus: 2.600 rodoviários param e passageiros são prejudicados",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/greve-da-bsbus-entra-no-segundo-dia-no-df-apos-justica-ordenar-retorno-dos-onibus-02122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T22:13:07.000Z"
+      "publishedAt": "2026-12-02T12:47:00.000Z"
     },
     {
-      "title": "Interpol cria força-tarefa na América do Sul para combater crime organizado",
-      "url": "https://noticias.r7.com/brasilia/interpol-cria-forca-tarefa-na-america-do-sul-para-combater-crime-organizado-01122026/",
+      "title": "Vídeo mostra criança sentada na janela de carro em movimento",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/video-mostra-crianca-sentada-na-janela-de-carro-em-movimento-no-df-02122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T21:38:26.805Z"
+      "publishedAt": "2026-12-02T13:20:10.000Z"
     },
     {
-      "title": "Dados sobre facções no Brasil podem orientar estratégias do Ministério da Segurança Pública",
-      "url": "https://noticias.r7.com/brasilia/dados-sobre-faccoes-no-brasil-podem-orientar-estrategias-do-ministerio-da-seguranca-publica-01122026/",
+      "title": "Senado aprova PEC que dá mais autonomia ao DF na gestão das forças de segurança",
+      "url": "https://noticias.r7.com/brasilia/senado-aprova-pec-que-da-mais-autonomia-ao-df-na-gestao-das-forcas-de-seguranca-03122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "publishedAt": "2026-12-03T00:15:34.252Z"
     },
     {
-      "title": "STF julga Lei da Dosimetria, anistia a partidos, liberdade econômica e emendas",
-      "url": "https://noticias.r7.com/brasilia/stf-julga-nesta-semana-lei-da-dosimetria-anistia-a-partidos-liberdade-economica-emendas-e-tratamentos-medicos-01122026/",
+      "title": "Movimento de passageiros em voos internacionais cresce 7,2%; veja o que planejar para as férias",
+      "url": "https://www.visitebrasilia.com.br/noticias/movimento-de-passageiros-em-voos-internacionais-cresce-7-2-veja-o-que-planejar-para-as-ferias",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T05:00:01.000Z"
+      "publishedAt": "2026-12-03T02:31:31.000Z"
     },
     {
-      "title": "Líder do governo pede análise sobre projeto que flexibiliza indicação para agências",
-      "url": "https://noticias.r7.com/brasilia/lider-do-governo-pede-analise-sobre-projeto-que-flexibiliza-indicacao-para-agencias-01122026/",
+      "title": "Previdência terá ajustes, mas sem mudança na idade mínima, diz ministro",
+      "url": "https://noticias.r7.com/brasilia/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-ministro-02122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T14:26:31.281Z"
+      "publishedAt": "2026-12-02T20:05:22.191Z"
     },
     {
-      "title": "Começa a venda de ingressos para a Copa do Mundo Feminina",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/comeca-a-venda-de-ingressos-para-a-copa-do-mundo-feminina-15297657.ghtml",
+      "title": "Com alta no dólar, ceia de Natal fica mais cara",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/com-alta-no-dolar-ceia-de-natal-fica-mais-cara-15299491.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T17:29:16.000Z"
+      "publishedAt": "2026-12-02T11:20:56.000Z"
     },
     {
-      "title": "Boulevard Shopping recebe harpista e corais nos sábados de dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/boulevard-shopping-recebe-harpista-e-corais-nos-sabados-de-dezembro",
+      "title": "Governo se reúne com CLDF para tratar sobre crise financeira",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/governo-se-reune-com-cldf-para-tratar-sobre-crise-financeira-15299498.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T22:25:05.000Z"
+      "publishedAt": "2026-12-02T11:28:17.000Z"
     },
     {
-      "title": "Kiko Peres se apresenta no Clube do Choro de Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/kiko-peres-se-apresenta-no-clube-do-choro-de-brasilia",
-      "tipo": "noticia",
+      "title": "Brasileirão 2026 termina hoje (02/12)",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/brasileirao-2026-termina-hoje-0212-15300335.ghtml",
+      "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-01T21:10:00.000Z"
+      "publishedAt": "2026-12-02T14:53:14.000Z"
     },
     {
-      "title": "Golden Tulip Brasília Alvorada inaugura academia com vista para os jardins do hotel",
-      "url": "https://www.visitebrasilia.com.br/noticias/golden-tulip-brasilia-alvorada-inaugura-academia-com-vista-para-os-jardins-do-hotel",
+      "title": "Calendário Athos Bulcão 2027 recebe apoio até 9 de dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/calendario-athos-bulcao-2027-recebe-apoio-ate-9-de-dezembro",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T20:44:35.000Z"
+      "publishedAt": "2026-12-03T01:31:58.000Z"
     },
     {
-      "title": "Brasília Kart Series: última corrida do ano vai definir os campeões de 2026",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-kart-series-ultima-corrida-do-ano-vai-definir-os-campeoes-de-2026",
+      "title": "Embrapa Cerrados participa da implantação de farmácia viva em Alto Paraíso de Goiás",
+      "url": "https://www.visitebrasilia.com.br/noticias/embrapa-cerrados-participa-da-implantacao-de-farmacia-viva-em-alto-paraiso-de-goias",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T20:04:22.000Z"
+      "publishedAt": "2026-12-02T22:29:09.000Z"
     },
     {
-      "title": "Oficina gratuita de block print ganha edição especial de Natal no Boulevard Shopping Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/oficina-gratuita-de-block-print-ganha-edicao-especial-de-natal-no-boulevard-shopping-brasilia",
+      "title": "Natal Partage Lago Sul tem gift Le Creuset e sorteio de BMW 320i M Sport",
+      "url": "https://www.visitebrasilia.com.br/noticias/natal-partage-lago-sul-tem-gift-le-creuset-e-sorteio-de-bmw-320i-m-sport",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T19:17:22.000Z"
+      "publishedAt": "2026-12-02T20:40:40.000Z"
     },
     {
-      "title": "Rosa & Rosinha apresentam \"Cabaré das Rosas\" pela primeira vez em Goiânia",
-      "url": "https://www.visitebrasilia.com.br/noticias/rosa-rosinha-apresentam-cabare-das-rosas-pela-primeira-vez-em-goiania",
-      "tipo": "noticia",
+      "title": "\"Eu Quero Ser Uma Locomotiva\" encerra temporada neste domingo (6/12) no CCBB Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/eu-quero-ser-uma-locomotiva-encerra-temporada-neste-domingo-6-12-no-ccbb-brasilia",
+      "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-01T18:57:06.000Z"
+      "publishedAt": "2026-12-02T20:25:44.000Z"
     },
     {
-      "title": "Natal do Cerrado: Pirenópolis abre oficialmente a Casa do Papai Noel para visitação",
-      "url": "https://www.visitebrasilia.com.br/noticias/natal-do-cerrado-pirenopolis-abre-oficialmente-a-casa-do-papai-noel-para-visitacao",
+      "title": "Coalizão pelo Impacto celebra cinco anos em Brasília e apresenta estratégias para ampliar atuação até 2031",
+      "url": "https://www.visitebrasilia.com.br/noticias/coalizao-pelo-impacto-celebra-cinco-anos-em-brasilia-e-apresenta-estrategias-para-ampliar-atuacao-ate-2031",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T18:47:32.000Z"
+      "publishedAt": "2026-12-02T20:23:13.000Z"
     },
     {
-      "title": "G7 Comédia – Dezembro com muitas risadas: “Deu a Louca na I.A.” segue em cartaz",
-      "url": "https://www.visitebrasilia.com.br/noticias/g7-comedia-dezembro-com-muitas-risadas-deu-a-louca-na-i-a-segue-em-cartaz",
+      "title": "Um Natal Fabuloso: experiência imersiva convida crianças e famílias a vivenciarem o Natal",
+      "url": "https://www.visitebrasilia.com.br/noticias/um-natal-fabuloso-experiencia-imersiva-convida-criancas-e-familias-a-vivenciarem-o-natal",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-01T17:33:10.000Z"
+      "publishedAt": "2026-12-02T19:21:59.000Z"
     },
     {
-      "title": "Com palco 360º, Sorriso Maroto apresenta roda de pagode em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/com-palco-360-sorriso-maroto-apresenta-roda-de-pagode-em-brasilia",
-      "tipo": "noticia",
+      "title": "Godofredo celebra 20 anos com festa especial neste sábado, em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/godofredo-celebra-20-anos-com-festa-especial-neste-sabado-em-brasilia",
+      "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-01T17:18:58.000Z"
+      "publishedAt": "2026-12-02T18:49:11.000Z"
     }
   ]
 }
