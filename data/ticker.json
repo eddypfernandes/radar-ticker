@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-04T05:29:07.318Z",
+  "updatedAt": "2026-12-04T14:04:02.071Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Curso de primeiros socorros do CBMDF recebe mais de 300 inscrições",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/curso-de-primeiros-socorros-dos-bombeiros-do-df-recebe-mais-de-300-inscricoes-04122026/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-04T12:33:36.000Z"
+    },
     {
       "title": "O 6º Festival Espetaculim traz circo, teatro e magia com tema natalino",
       "url": "https://www.visitebrasilia.com.br/noticias/o-6-festival-espetaculim-traz-circo-teatro-e-magia-com-tema-natalino",
@@ -38,11 +45,32 @@
       "publishedAt": "2026-12-03T17:49:26.000Z"
     },
     {
-      "title": "Contas de água e esgoto no DF mudam em janeiro, após reforma tributária",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/conta-de-agua-e-esgoto-no-df-muda-em-janeiro-com-a-reforma-tributaria-03122026/",
+      "title": "Espetáculo “A CASA” da Cia “Viva a Vida, Teatro 60+”",
+      "url": "https://www.agendaculturalbrasilia.art.br/espetaculo-a-casa-da-cia-viva-a-vida-teatro-60/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-04T11:58:10.000Z"
+    },
+    {
+      "title": "SaferNet identifica 222 vítimas de deepfakes sexuais em escolas de 11 estados",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/safernet-identifica-222-vitimas-de-deepfakes-sexuais-em-escolas-de-11-estados-04122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T13:24:55.000Z"
+      "publishedAt": "2026-12-04T13:21:08.000Z"
+    },
+    {
+      "title": "PM baleado em van na Asa Sul recebe alta após 25 dias de internação",
+      "url": "https://noticias.r7.com//brasilia/df-no-ar/video/pm-baleado-em-van-na-asa-sul-recebe-alta-apos-25-dias-de-internacao-04122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T13:24:52.000Z"
+    },
+    {
+      "title": "Violência de gênero: CLDF aprova em 1º turno marca rosa em tornozeleiras",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/cldf-aprova-em-1-turno-marca-rosa-em-tornozeleiras-em-casos-de-violencia-contra-a-mulher-04122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T12:28:45.000Z"
     },
     {
       "title": "Sorriso Maroto, Surra de Modão e Ju Marques: confira os eventos do fim de semana no DF",
@@ -52,46 +80,18 @@
       "publishedAt": "2026-12-04T05:00:01.000Z"
     },
     {
-      "title": "Árvores de Brasília começam a entregar seus frutos",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/arvores-de-brasilia-comecam-a-entregar-seus-frutos-15303553.ghtml",
+      "title": "Bom Dia DF - Edição de 04/12/2026",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-04122026-15307291.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T11:50:09.000Z"
+      "publishedAt": "2026-12-04T12:56:35.000Z"
     },
     {
-      "title": "Relator apresentou quatro versões do texto para destravar votação",
-      "url": "https://noticias.r7.com/brasilia/relator-das-big-techs-apresentou-quatro-versoes-do-parecer-para-tentar-destravar-votacao-03122026/",
+      "title": "Ex-soldado pediu isqueiro a colega antes de matar cabo e incendiar quartel",
+      "url": "https://www.metropoles.com/distrito-federal/ex-soldado-pediu-isqueiro-a-colega-antes-de-matar-cabo-e-incendiar-quartel",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T21:53:39.611Z"
-    },
-    {
-      "title": "Congresso promulga PEC da Segurança Pública, e Lula assina criação de ministério",
-      "url": "https://noticias.r7.com/brasilia/congresso-nacional-promulga-pec-da-seguranca-03122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-03T19:00:29.348Z"
-    },
-    {
-      "title": "Fachin arquiva inquérito que investigava Bolsonaro por informações falsas sobre a Covid",
-      "url": "https://noticias.r7.com/brasilia/fachin-arquiva-inquerito-que-investigava-bolsonaro-por-informacoes-falsas-sobre-covid-03122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-03T18:04:31.209Z"
-    },
-    {
-      "title": "Senado aprova PEC do Fundo Constitucional do DF; texto reafirma papel federal de custear segurança pública da capital",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/senado-aprova-pec-do-fundo-constitucional-do-df-texto-reafirma-papel-federal-de-custear-seguranca-publica-da-capital-15303445.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-03T10:48:42.000Z"
-    },
-    {
-      "title": "Bom Dia DF - Edição de 03/12/2026",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-03122026-15304930.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-03T17:45:55.000Z"
+      "publishedAt": "2026-12-04T12:38:00.000Z"
     },
     {
       "title": "Zenga Baque Angola realiza último ensaio aberto do projeto Ecos Ancestrais neste domingo, no Guará",
@@ -108,39 +108,39 @@
       "publishedAt": "2026-12-03T16:05:03.000Z"
     },
     {
-      "title": "Onde confraternizar em Brasília: bares e restaurantes oferecem menus especiais para grupos",
-      "url": "https://www.visitebrasilia.com.br/noticias/onde-confraternizar-em-brasilia-bares-e-restaurantes-oferecem-menus-especiais-para-grupos",
+      "title": "Homem é baleado durante tentativa de assalto a joalheria em Taguatinga (DF)",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/homem-e-baleado-durante-tentativa-de-assalto-a-joalheria-em-taguatinga-df-04122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T18:38:48.000Z"
+      "publishedAt": "2026-12-04T13:52:47.000Z"
     },
     {
-      "title": "Gui Boratto, Bruno Be, Júnior C e Teclas agitam Réveillon de Pirenópolis com festas ao pôr do sol",
-      "url": "https://www.visitebrasilia.com.br/noticias/gui-boratto-bruno-be-junior-c-e-teclas-agitam-reveillon-de-pirenopolis-com-festas-ao-por-do-sol",
+      "title": "Lutador de jiu-jítsu é preso após vídeo registrar agressão à ex-companheira no DF",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/lutador-de-jiu-jitsu-e-preso-apos-video-registrar-agressao-a-ex-companheira-no-df-04122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T18:36:17.000Z"
+      "publishedAt": "2026-12-04T13:40:35.000Z"
     },
     {
-      "title": "Tradicional Réveillon do Iate terá música ao vivo, gastronomia e queima de fogos",
-      "url": "https://www.visitebrasilia.com.br/noticias/tradicional-reveillon-do-iate-tera-musica-ao-vivo-gastronomia-e-queima-de-fogos",
+      "title": "DF confirma 96 casos de mpox em 2026, alta de 35% em relação ao boletim anterior",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/df-confirma-96-casos-de-mpox-em-2026-alta-de-35-em-relacao-ao-boletim-anterior-04122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T18:34:44.000Z"
+      "publishedAt": "2026-12-04T13:36:25.000Z"
     },
     {
-      "title": "Brasis nas Alturas une gastronomia e arquitetura em uma viagem pelos sabores do Brasil",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasis-nas-alturas-une-gastronomia-e-arquitetura-em-uma-viagem-pelos-sabores-do-brasil",
+      "title": "Santuário acolhe 96 cães e gatos no DF e alerta para abandono no fim do ano",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/santuario-acolhe-96-caes-e-gatos-no-df-e-alerta-para-abandono-no-fim-do-ano-04122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T17:50:57.000Z"
+      "publishedAt": "2026-12-04T13:31:31.000Z"
     },
     {
-      "title": "Casa Bri: Madame Brioche entra em nova fase e ganha novo nome",
-      "url": "https://www.visitebrasilia.com.br/noticias/casa-bri-madame-brioche-entra-em-nova-fase-e-ganha-novo-nome",
+      "title": "Defesa Civil do DF orienta moradores a identificar sinais de risco em imóveis",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/defesa-civil-do-df-orienta-moradores-a-identificar-sinais-de-risco-em-imoveis-04122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T17:06:59.000Z"
+      "publishedAt": "2026-12-04T13:04:28.000Z"
     }
   ]
 }
