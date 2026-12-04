@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-04T14:04:02.071Z",
+  "updatedAt": "2026-12-04T22:07:20.713Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Festival Canta Ceilândia retoma sua trajetória e celebra a diversidade cultural do DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/festival-canta-ceilandia-retoma-sua-trajetoria-e-celebra-a-diversidade-cultural-do-df",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-04T14:59:03.000Z"
+    },
     {
       "title": "Curso de primeiros socorros do CBMDF recebe mais de 300 inscrições",
       "url": "https://noticias.r7.com/brasilia/df-record/video/curso-de-primeiros-socorros-dos-bombeiros-do-df-recebe-mais-de-300-inscricoes-04122026/",
@@ -10,46 +17,39 @@
       "publishedAt": "2026-12-04T12:33:36.000Z"
     },
     {
-      "title": "O 6º Festival Espetaculim traz circo, teatro e magia com tema natalino",
-      "url": "https://www.visitebrasilia.com.br/noticias/o-6-festival-espetaculim-traz-circo-teatro-e-magia-com-tema-natalino",
+      "title": "Últimos dias do Festival Internacional Cinema e Transcendência no CCBB Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/ultimos-dias-do-festival-internacional-cinema-e-transcendencia-no-ccbb-brasilia",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-03T20:29:03.000Z"
+      "publishedAt": "2026-12-04T20:06:31.000Z"
     },
     {
-      "title": "Bob Burnquist reúne skate, arte urbana e música em programação gratuita no CCBB Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/bob-burnquist-reune-skate-arte-urbana-e-musica-em-programacao-gratuita-no-ccbb-brasilia",
+      "title": "Espetáculo LIQUIDAÇÃO leva sátira ao hiperconsumo à 80ª edição do Cometa Cenas, na UnB",
+      "url": "https://www.visitebrasilia.com.br/noticias/espetaculo-liquidacao-leva-satira-ao-hiperconsumo-a-80-edicao-do-cometa-cenas-na-unb",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-03T19:42:20.000Z"
+      "publishedAt": "2026-12-04T15:40:47.000Z"
     },
     {
-      "title": "Dia do Bem Viver reúne saúde, cultura e lazer em 12 horas de programação gratuita na Praça do Cidadão, em Ceilândia",
-      "url": "https://www.visitebrasilia.com.br/noticias/dia-do-bem-viver-reune-saude-cultura-e-lazer-em-12-horas-de-programacao-gratuita-na-praca-do-cidadao-em-ceilandia",
+      "title": "Exposição \"Meu Brasil Interior\", de Roxinha Lisboa, chega à Caixa Cultural Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-meu-brasil-interior-de-roxinha-lisboa-chega-a-caixa-cultural-brasilia",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-03T18:32:31.000Z"
+      "publishedAt": "2026-12-04T15:35:44.000Z"
     },
     {
-      "title": "Dos bebês aos avós, programação de dezembro do CCBB Brasília reúne a família em oficinas, histórias, palhaçaria e brincadeiras",
-      "url": "https://www.visitebrasilia.com.br/noticias/dos-bebes-aos-avos-programacao-de-dezembro-do-ccbb-brasilia-reune-a-familia-em-oficinas-historias-palhacaria-e-brincadeiras",
+      "title": "Balanço Geral DF / HÁ 6 MINUTOS",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/a-pequena-sereia-sorriso-maroto-e-joao-bosco-veja-a-programacao-do-fim-de-semana-no-df-04122026/",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-03T17:55:05.000Z"
+      "publishedAt": "2026-12-04T21:59:29.000Z"
     },
     {
-      "title": "Corre Cerrado promove corrida pela biodiversidade do Cerrado com inscrições solidárias em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/corre-cerrado-promove-corrida-pela-biodiversidade-do-cerrado-com-inscricoes-solidarias-em-brasilia",
-      "tipo": "evento",
+      "title": "Abbraccio, Stella Artois e Guaraná Antarctica celebram o fim de ano com pratos tamanho família",
+      "url": "https://www.visitebrasilia.com.br/noticias/restaurante-abbraccio-se-une-a-stella-artois-e-guarana-antarctica-para-celebrar-o-fim-de-ano-com-pratos-tamanho-familia",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T17:49:26.000Z"
-    },
-    {
-      "title": "Espetáculo “A CASA” da Cia “Viva a Vida, Teatro 60+”",
-      "url": "https://www.agendaculturalbrasilia.art.br/espetaculo-a-casa-da-cia-viva-a-vida-teatro-60/",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-04T11:58:10.000Z"
+      "publishedAt": "2026-12-04T19:02:54.000Z"
     },
     {
       "title": "SaferNet identifica 222 vítimas de deepfakes sexuais em escolas de 11 estados",
@@ -73,11 +73,11 @@
       "publishedAt": "2026-12-04T12:28:45.000Z"
     },
     {
-      "title": "Sorriso Maroto, Surra de Modão e Ju Marques: confira os eventos do fim de semana no DF",
-      "url": "https://noticias.r7.com/brasilia/sorriso-maroto-surra-de-modao-e-ju-marques-confira-os-eventos-do-fim-de-semana-no-df-04122026/",
-      "tipo": "atualidade",
+      "title": "Mané Garrincha recebe últimos ajustes para final da Copa do Brasil",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/mane-garrincha-recebe-ultimos-ajustes-para-final-da-copa-do-brasil-15308876.ghtml",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T05:00:01.000Z"
+      "publishedAt": "2026-12-04T18:38:42.000Z"
     },
     {
       "title": "Bom Dia DF - Edição de 04/12/2026",
@@ -87,60 +87,60 @@
       "publishedAt": "2026-12-04T12:56:35.000Z"
     },
     {
-      "title": "Ex-soldado pediu isqueiro a colega antes de matar cabo e incendiar quartel",
-      "url": "https://www.metropoles.com/distrito-federal/ex-soldado-pediu-isqueiro-a-colega-antes-de-matar-cabo-e-incendiar-quartel",
+      "title": "Projeto Ritmos Valorizados encerra circulação cultural no DF com festa gratuita na Feira Modelo de Sobradinho",
+      "url": "https://www.visitebrasilia.com.br/noticias/projeto-ritmos-valorizados-encerra-circulacao-cultural-no-df-com-festa-gratuita-na-feira-modelo-de-sobradinho",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T12:38:00.000Z"
+      "publishedAt": "2026-12-04T18:58:10.000Z"
     },
     {
-      "title": "Zenga Baque Angola realiza último ensaio aberto do projeto Ecos Ancestrais neste domingo, no Guará",
-      "url": "https://www.visitebrasilia.com.br/noticias/zenga-baque-angola-realiza-ultimo-ensaio-aberto-do-projeto-ecos-ancestrais-neste-domingo-no-guara",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2026-12-03T18:34:45.000Z"
-    },
-    {
-      "title": "Feira Turística Lunar aposta no turismo noturno e convida o DF a conhecer Ceilândia",
-      "url": "https://www.visitebrasilia.com.br/noticias/feira-turistica-lunar-aposta-no-turismo-noturno-e-convida-o-df-a-conhecer-ceilandia",
+      "title": "Hospital Regional da Asa Norte oferece avaliação gratuita para prevenção do câncer de pele",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/hospital-regional-da-asa-norte-oferece-avaliacao-gratuita-para-prevencao-do-cancer-de-pele-04122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T16:05:03.000Z"
+      "publishedAt": "2026-12-04T14:32:37.000Z"
     },
     {
-      "title": "Homem é baleado durante tentativa de assalto a joalheria em Taguatinga (DF)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/homem-e-baleado-durante-tentativa-de-assalto-a-joalheria-em-taguatinga-df-04122026/",
+      "title": "Uma tarde para fazer florescer o Setor Comercial Sul",
+      "url": "https://www.visitebrasilia.com.br/noticias/uma-tarde-para-fazer-florescer-o-setor-comercial-sul",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T13:52:47.000Z"
+      "publishedAt": "2026-12-04T20:01:01.000Z"
     },
     {
-      "title": "Lutador de jiu-jítsu é preso após vídeo registrar agressão à ex-companheira no DF",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/lutador-de-jiu-jitsu-e-preso-apos-video-registrar-agressao-a-ex-companheira-no-df-04122026/",
+      "title": "Feira Mística do Quintal encerra temporada de 2026 com oráculos, palestras e bazar em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/feira-mistica-do-quintal-encerra-temporada-de-2026-com-oraculos-palestras-e-bazar-em-brasilia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T13:40:35.000Z"
+      "publishedAt": "2026-12-04T19:00:47.000Z"
     },
     {
-      "title": "DF confirma 96 casos de mpox em 2026, alta de 35% em relação ao boletim anterior",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/df-confirma-96-casos-de-mpox-em-2026-alta-de-35-em-relacao-ao-boletim-anterior-04122026/",
+      "title": "Olinda Bar e Restaurante oferece opções especiais para ceia de Natal saborosa",
+      "url": "https://www.visitebrasilia.com.br/noticias/olinda-bar-e-restaurante-oferece-opcoes-especiais-para-ceia-de-natal-saborosa",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T13:36:25.000Z"
+      "publishedAt": "2026-12-04T18:37:12.000Z"
     },
     {
-      "title": "Santuário acolhe 96 cães e gatos no DF e alerta para abandono no fim do ano",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/santuario-acolhe-96-caes-e-gatos-no-df-e-alerta-para-abandono-no-fim-do-ano-04122026/",
+      "title": "Street Cadeirante Virtual celebra o Dia Internacional das Pessoas com Deficiência com aulas gratuitas de dança on-line",
+      "url": "https://www.visitebrasilia.com.br/noticias/dia-internacional-das-pessoas-com-deficiencia-street-cadeirante-virtual-inicia-ciclo-gratuito-de-aulas-on-line-com-coreografo-eduardo-amorim",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T13:31:31.000Z"
+      "publishedAt": "2026-12-04T17:08:21.000Z"
     },
     {
-      "title": "Defesa Civil do DF orienta moradores a identificar sinais de risco em imóveis",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/defesa-civil-do-df-orienta-moradores-a-identificar-sinais-de-risco-em-imoveis-04122026/",
+      "title": "Fantasia e distopia: Cine Drive-In divulga agenda de filmes de 03 a 09 de dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/fantasia-e-distopia-cine-drive-in-divulga-agenda-de-filmes-de-03-a-09-de-dezembro",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T13:04:28.000Z"
+      "publishedAt": "2026-12-04T16:27:09.000Z"
+    },
+    {
+      "title": "Sábado é dia de feijoada e roda de samba no Clube do Choro de Brasília; confira agenda de dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/sabado-e-dia-de-feijoada-e-roda-de-samba-no-clube-do-choro-de-brasilia-confira-agenda-de-dezembro",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T15:56:44.000Z"
     }
   ]
 }
