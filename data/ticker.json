@@ -1,146 +1,146 @@
 {
-  "updatedAt": "2026-12-03T04:09:51.409Z",
+  "updatedAt": "2026-12-04T05:29:07.318Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Moacyr Franco apresenta show gratuito no Museu Nacional da República, em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/moacyr-franco-apresenta-show-gratuito-no-museu-nacional-da-republica-em-brasilia",
+      "title": "O 6º Festival Espetaculim traz circo, teatro e magia com tema natalino",
+      "url": "https://www.visitebrasilia.com.br/noticias/o-6-festival-espetaculim-traz-circo-teatro-e-magia-com-tema-natalino",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-03T01:11:21.000Z"
+      "publishedAt": "2026-12-03T20:29:03.000Z"
     },
     {
-      "title": "Victor Angeleas lança disco com pocket show no Eye Patch Panda",
-      "url": "https://www.visitebrasilia.com.br/noticias/victor-angeleas-lanca-disco-com-pocket-show-no-eye-patch-panda",
+      "title": "Bob Burnquist reúne skate, arte urbana e música em programação gratuita no CCBB Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/bob-burnquist-reune-skate-arte-urbana-e-musica-em-programacao-gratuita-no-ccbb-brasilia",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-03T01:09:22.000Z"
+      "publishedAt": "2026-12-03T19:42:20.000Z"
     },
     {
-      "title": "Teatro Brasília Shopping recebe o espetáculo infantil \"O Natal das Princesas\" em dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/teatro-brasilia-shopping-recebe-o-espetaculo-infantil-o-natal-das-princesas-em-dezembro",
+      "title": "Dia do Bem Viver reúne saúde, cultura e lazer em 12 horas de programação gratuita na Praça do Cidadão, em Ceilândia",
+      "url": "https://www.visitebrasilia.com.br/noticias/dia-do-bem-viver-reune-saude-cultura-e-lazer-em-12-horas-de-programacao-gratuita-na-praca-do-cidadao-em-ceilandia",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-02T19:59:41.000Z"
+      "publishedAt": "2026-12-03T18:32:31.000Z"
     },
     {
-      "title": "Festival LED Globo estreia em Brasília com programação gratuita nesta sexta-feira (4)",
-      "url": "https://www.visitebrasilia.com.br/noticias/festival-led-globo-estreia-em-brasilia-com-programacao-gratuita-nesta-sexta-feira-4",
+      "title": "Dos bebês aos avós, programação de dezembro do CCBB Brasília reúne a família em oficinas, histórias, palhaçaria e brincadeiras",
+      "url": "https://www.visitebrasilia.com.br/noticias/dos-bebes-aos-avos-programacao-de-dezembro-do-ccbb-brasilia-reune-a-familia-em-oficinas-historias-palhacaria-e-brincadeiras",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-02T16:42:23.000Z"
+      "publishedAt": "2026-12-03T17:55:05.000Z"
     },
     {
-      "title": "Lula deixa para 2027 indicação para vaga no STF",
-      "url": "https://noticias.r7.com/brasilia/lula-deixa-para-2027-indicacao-para-vaga-no-stf-02122026/",
-      "tipo": "vaga",
+      "title": "Corre Cerrado promove corrida pela biodiversidade do Cerrado com inscrições solidárias em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/corre-cerrado-promove-corrida-pela-biodiversidade-do-cerrado-com-inscricoes-solidarias-em-brasilia",
+      "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-02T18:22:22.328Z"
+      "publishedAt": "2026-12-03T17:49:26.000Z"
     },
     {
-      "title": "Greve da BSBus: 2.600 rodoviários param e passageiros são prejudicados",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/greve-da-bsbus-entra-no-segundo-dia-no-df-apos-justica-ordenar-retorno-dos-onibus-02122026/",
+      "title": "Contas de água e esgoto no DF mudam em janeiro, após reforma tributária",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/conta-de-agua-e-esgoto-no-df-muda-em-janeiro-com-a-reforma-tributaria-03122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-02T12:47:00.000Z"
+      "publishedAt": "2026-12-03T13:24:55.000Z"
     },
     {
-      "title": "Vídeo mostra criança sentada na janela de carro em movimento",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/video-mostra-crianca-sentada-na-janela-de-carro-em-movimento-no-df-02122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-02T13:20:10.000Z"
-    },
-    {
-      "title": "Senado aprova PEC que dá mais autonomia ao DF na gestão das forças de segurança",
-      "url": "https://noticias.r7.com/brasilia/senado-aprova-pec-que-da-mais-autonomia-ao-df-na-gestao-das-forcas-de-seguranca-03122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-03T00:15:34.252Z"
-    },
-    {
-      "title": "Movimento de passageiros em voos internacionais cresce 7,2%; veja o que planejar para as férias",
-      "url": "https://www.visitebrasilia.com.br/noticias/movimento-de-passageiros-em-voos-internacionais-cresce-7-2-veja-o-que-planejar-para-as-ferias",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-03T02:31:31.000Z"
-    },
-    {
-      "title": "Previdência terá ajustes, mas sem mudança na idade mínima, diz ministro",
-      "url": "https://noticias.r7.com/brasilia/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-ministro-02122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-02T20:05:22.191Z"
-    },
-    {
-      "title": "Com alta no dólar, ceia de Natal fica mais cara",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/com-alta-no-dolar-ceia-de-natal-fica-mais-cara-15299491.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-02T11:20:56.000Z"
-    },
-    {
-      "title": "Governo se reúne com CLDF para tratar sobre crise financeira",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/governo-se-reune-com-cldf-para-tratar-sobre-crise-financeira-15299498.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-02T11:28:17.000Z"
-    },
-    {
-      "title": "Brasileirão 2026 termina hoje (02/12)",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/brasileirao-2026-termina-hoje-0212-15300335.ghtml",
+      "title": "Sorriso Maroto, Surra de Modão e Ju Marques: confira os eventos do fim de semana no DF",
+      "url": "https://noticias.r7.com/brasilia/sorriso-maroto-surra-de-modao-e-ju-marques-confira-os-eventos-do-fim-de-semana-no-df-04122026/",
       "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-02T14:53:14.000Z"
+      "publishedAt": "2026-12-04T05:00:01.000Z"
     },
     {
-      "title": "Calendário Athos Bulcão 2027 recebe apoio até 9 de dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/calendario-athos-bulcao-2027-recebe-apoio-ate-9-de-dezembro",
+      "title": "Árvores de Brasília começam a entregar seus frutos",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/arvores-de-brasilia-comecam-a-entregar-seus-frutos-15303553.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-03T01:31:58.000Z"
+      "publishedAt": "2026-12-03T11:50:09.000Z"
     },
     {
-      "title": "Embrapa Cerrados participa da implantação de farmácia viva em Alto Paraíso de Goiás",
-      "url": "https://www.visitebrasilia.com.br/noticias/embrapa-cerrados-participa-da-implantacao-de-farmacia-viva-em-alto-paraiso-de-goias",
+      "title": "Relator apresentou quatro versões do texto para destravar votação",
+      "url": "https://noticias.r7.com/brasilia/relator-das-big-techs-apresentou-quatro-versoes-do-parecer-para-tentar-destravar-votacao-03122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-02T22:29:09.000Z"
+      "publishedAt": "2026-12-03T21:53:39.611Z"
     },
     {
-      "title": "Natal Partage Lago Sul tem gift Le Creuset e sorteio de BMW 320i M Sport",
-      "url": "https://www.visitebrasilia.com.br/noticias/natal-partage-lago-sul-tem-gift-le-creuset-e-sorteio-de-bmw-320i-m-sport",
+      "title": "Congresso promulga PEC da Segurança Pública, e Lula assina criação de ministério",
+      "url": "https://noticias.r7.com/brasilia/congresso-nacional-promulga-pec-da-seguranca-03122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-02T20:40:40.000Z"
+      "publishedAt": "2026-12-03T19:00:29.348Z"
     },
     {
-      "title": "\"Eu Quero Ser Uma Locomotiva\" encerra temporada neste domingo (6/12) no CCBB Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/eu-quero-ser-uma-locomotiva-encerra-temporada-neste-domingo-6-12-no-ccbb-brasilia",
+      "title": "Fachin arquiva inquérito que investigava Bolsonaro por informações falsas sobre a Covid",
+      "url": "https://noticias.r7.com/brasilia/fachin-arquiva-inquerito-que-investigava-bolsonaro-por-informacoes-falsas-sobre-covid-03122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-03T18:04:31.209Z"
+    },
+    {
+      "title": "Senado aprova PEC do Fundo Constitucional do DF; texto reafirma papel federal de custear segurança pública da capital",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/senado-aprova-pec-do-fundo-constitucional-do-df-texto-reafirma-papel-federal-de-custear-seguranca-publica-da-capital-15303445.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-03T10:48:42.000Z"
+    },
+    {
+      "title": "Bom Dia DF - Edição de 03/12/2026",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-03122026-15304930.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-03T17:45:55.000Z"
+    },
+    {
+      "title": "Zenga Baque Angola realiza último ensaio aberto do projeto Ecos Ancestrais neste domingo, no Guará",
+      "url": "https://www.visitebrasilia.com.br/noticias/zenga-baque-angola-realiza-ultimo-ensaio-aberto-do-projeto-ecos-ancestrais-neste-domingo-no-guara",
       "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-02T20:25:44.000Z"
+      "publishedAt": "2026-12-03T18:34:45.000Z"
     },
     {
-      "title": "Coalizão pelo Impacto celebra cinco anos em Brasília e apresenta estratégias para ampliar atuação até 2031",
-      "url": "https://www.visitebrasilia.com.br/noticias/coalizao-pelo-impacto-celebra-cinco-anos-em-brasilia-e-apresenta-estrategias-para-ampliar-atuacao-ate-2031",
+      "title": "Feira Turística Lunar aposta no turismo noturno e convida o DF a conhecer Ceilândia",
+      "url": "https://www.visitebrasilia.com.br/noticias/feira-turistica-lunar-aposta-no-turismo-noturno-e-convida-o-df-a-conhecer-ceilandia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-02T20:23:13.000Z"
+      "publishedAt": "2026-12-03T16:05:03.000Z"
     },
     {
-      "title": "Um Natal Fabuloso: experiência imersiva convida crianças e famílias a vivenciarem o Natal",
-      "url": "https://www.visitebrasilia.com.br/noticias/um-natal-fabuloso-experiencia-imersiva-convida-criancas-e-familias-a-vivenciarem-o-natal",
+      "title": "Onde confraternizar em Brasília: bares e restaurantes oferecem menus especiais para grupos",
+      "url": "https://www.visitebrasilia.com.br/noticias/onde-confraternizar-em-brasilia-bares-e-restaurantes-oferecem-menus-especiais-para-grupos",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-02T19:21:59.000Z"
+      "publishedAt": "2026-12-03T18:38:48.000Z"
     },
     {
-      "title": "Godofredo celebra 20 anos com festa especial neste sábado, em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/godofredo-celebra-20-anos-com-festa-especial-neste-sabado-em-brasilia",
-      "tipo": "atualidade",
+      "title": "Gui Boratto, Bruno Be, Júnior C e Teclas agitam Réveillon de Pirenópolis com festas ao pôr do sol",
+      "url": "https://www.visitebrasilia.com.br/noticias/gui-boratto-bruno-be-junior-c-e-teclas-agitam-reveillon-de-pirenopolis-com-festas-ao-por-do-sol",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-02T18:49:11.000Z"
+      "publishedAt": "2026-12-03T18:36:17.000Z"
+    },
+    {
+      "title": "Tradicional Réveillon do Iate terá música ao vivo, gastronomia e queima de fogos",
+      "url": "https://www.visitebrasilia.com.br/noticias/tradicional-reveillon-do-iate-tera-musica-ao-vivo-gastronomia-e-queima-de-fogos",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-03T18:34:44.000Z"
+    },
+    {
+      "title": "Brasis nas Alturas une gastronomia e arquitetura em uma viagem pelos sabores do Brasil",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasis-nas-alturas-une-gastronomia-e-arquitetura-em-uma-viagem-pelos-sabores-do-brasil",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-03T17:50:57.000Z"
+    },
+    {
+      "title": "Casa Bri: Madame Brioche entra em nova fase e ganha novo nome",
+      "url": "https://www.visitebrasilia.com.br/noticias/casa-bri-madame-brioche-entra-em-nova-fase-e-ganha-novo-nome",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-03T17:06:59.000Z"
     }
   ]
 }
