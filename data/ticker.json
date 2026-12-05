@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-04T22:07:20.713Z",
+  "updatedAt": "2026-12-05T03:45:06.928Z",
   "validityHours": 24,
   "items": [
-    {
-      "title": "Festival Canta Ceilândia retoma sua trajetória e celebra a diversidade cultural do DF",
-      "url": "https://www.visitebrasilia.com.br/noticias/festival-canta-ceilandia-retoma-sua-trajetoria-e-celebra-a-diversidade-cultural-do-df",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-04T14:59:03.000Z"
-    },
     {
       "title": "Curso de primeiros socorros do CBMDF recebe mais de 300 inscrições",
       "url": "https://noticias.r7.com/brasilia/df-record/video/curso-de-primeiros-socorros-dos-bombeiros-do-df-recebe-mais-de-300-inscricoes-04122026/",
@@ -22,6 +15,13 @@
       "tipo": "evento",
       "urgente": false,
       "publishedAt": "2026-12-04T20:06:31.000Z"
+    },
+    {
+      "title": "Exposição de Nuno Ramos na Cerrado Cultural celebra encontros e memórias de Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/noite-de-abertura-da-individual-de-nuno-ramos-celebra-encontros-memoria-de-brasilia-e-descobertas-na-cerrado-cultural",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-04T17:19:36.000Z"
     },
     {
       "title": "Espetáculo LIQUIDAÇÃO leva sátira ao hiperconsumo à 80ª edição do Cometa Cenas, na UnB",
@@ -38,11 +38,18 @@
       "publishedAt": "2026-12-04T15:35:44.000Z"
     },
     {
-      "title": "Balanço Geral DF / HÁ 6 MINUTOS",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/a-pequena-sereia-sorriso-maroto-e-joao-bosco-veja-a-programacao-do-fim-de-semana-no-df-04122026/",
+      "title": "Cidade Alerta DF / 04/12/2026",
+      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/brasilia-recebe-exposicao-inedita-de-nuno-ramos-com-entrada-gratuita-no-cerrado-cultural-04122026/",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-04T21:59:29.000Z"
+      "publishedAt": "2026-12-04T23:07:50.000Z"
+    },
+    {
+      "title": "Balanço Geral DF / 04/12/2026",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/sorriso-maroto-joao-bosco-e-ju-marques-veja-a-programacao-do-fim-de-semana-no-df-04122026/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-04T22:17:13.000Z"
     },
     {
       "title": "Abbraccio, Stella Artois e Guaraná Antarctica celebram o fim de ano com pratos tamanho família",
@@ -66,13 +73,6 @@
       "publishedAt": "2026-12-04T13:24:52.000Z"
     },
     {
-      "title": "Violência de gênero: CLDF aprova em 1º turno marca rosa em tornozeleiras",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/cldf-aprova-em-1-turno-marca-rosa-em-tornozeleiras-em-casos-de-violencia-contra-a-mulher-04122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T12:28:45.000Z"
-    },
-    {
       "title": "Mané Garrincha recebe últimos ajustes para final da Copa do Brasil",
       "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/mane-garrincha-recebe-ultimos-ajustes-para-final-da-copa-do-brasil-15308876.ghtml",
       "tipo": "noticia",
@@ -87,6 +87,20 @@
       "publishedAt": "2026-12-04T12:56:35.000Z"
     },
     {
+      "title": "Celina diz que SCS terá \"o que há de melhor em projeto urbanístico\"",
+      "url": "https://www.metropoles.com/distrito-federal/celina-diz-que-scs-tera-o-que-ha-de-melhor-em-projeto-urbanistico",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T22:44:00.000Z"
+    },
+    {
+      "title": "Hang ameaça fechar Havan no Maranhão se perder disputa por estátua",
+      "url": "https://www.metropoles.com/colunas/grande-angular/hang-ameaca-fechar-havan-no-maranhao-se-perder-disputa-sobre-estatua",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T23:58:00.000Z"
+    },
+    {
       "title": "Projeto Ritmos Valorizados encerra circulação cultural no DF com festa gratuita na Feira Modelo de Sobradinho",
       "url": "https://www.visitebrasilia.com.br/noticias/projeto-ritmos-valorizados-encerra-circulacao-cultural-no-df-com-festa-gratuita-na-feira-modelo-de-sobradinho",
       "tipo": "noticia",
@@ -94,53 +108,39 @@
       "publishedAt": "2026-12-04T18:58:10.000Z"
     },
     {
-      "title": "Hospital Regional da Asa Norte oferece avaliação gratuita para prevenção do câncer de pele",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/hospital-regional-da-asa-norte-oferece-avaliacao-gratuita-para-prevencao-do-cancer-de-pele-04122026/",
+      "title": "Violência de gênero: CLDF aprova em 1º turno marca rosa em tornozeleiras",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/cldf-aprova-em-1-turno-marca-rosa-em-tornozeleiras-em-casos-de-violencia-contra-a-mulher-04122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T14:32:37.000Z"
+      "publishedAt": "2026-12-04T12:28:45.000Z"
     },
     {
-      "title": "Uma tarde para fazer florescer o Setor Comercial Sul",
-      "url": "https://www.visitebrasilia.com.br/noticias/uma-tarde-para-fazer-florescer-o-setor-comercial-sul",
-      "tipo": "noticia",
+      "title": "Grêmio e Palmeiras disputam final da Copa do Brasil neste domingo em Brasília",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/gremio-e-palmeiras-disputam-final-da-copa-do-brasil-neste-domingo-em-brasilia-04122026/",
+      "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-04T20:01:01.000Z"
+      "publishedAt": "2026-12-04T23:53:15.000Z"
     },
     {
-      "title": "Feira Mística do Quintal encerra temporada de 2026 com oráculos, palestras e bazar em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/feira-mistica-do-quintal-encerra-temporada-de-2026-com-oraculos-palestras-e-bazar-em-brasilia",
+      "title": "Maiori Casa escolhe a Quadra Interiores para apresentar novo conceito de decoração em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/maiori-casa-escolhe-a-quadra-interiores-para-apresentar-novo-conceito-de-decoracao-em-brasilia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T19:00:47.000Z"
+      "publishedAt": "2026-12-05T02:21:39.000Z"
     },
     {
-      "title": "Olinda Bar e Restaurante oferece opções especiais para ceia de Natal saborosa",
-      "url": "https://www.visitebrasilia.com.br/noticias/olinda-bar-e-restaurante-oferece-opcoes-especiais-para-ceia-de-natal-saborosa",
+      "title": "MC Mika percorre quase 800 km em busca de espaço no hip-hop e chega ao grupo dos 16 melhores do Brasil",
+      "url": "https://www.visitebrasilia.com.br/noticias/mc-mika-percorre-quase-800-km-em-busca-de-espaco-no-hip-hop-e-chega-ao-grupo-dos-16-melhores-do-brasil",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T18:37:12.000Z"
+      "publishedAt": "2026-12-05T01:09:13.000Z"
     },
     {
-      "title": "Street Cadeirante Virtual celebra o Dia Internacional das Pessoas com Deficiência com aulas gratuitas de dança on-line",
-      "url": "https://www.visitebrasilia.com.br/noticias/dia-internacional-das-pessoas-com-deficiencia-street-cadeirante-virtual-inicia-ciclo-gratuito-de-aulas-on-line-com-coreografo-eduardo-amorim",
+      "title": "BrazLonge lança “Atemporal”, com clipe sobre um “animal ferido que não para de correr",
+      "url": "https://www.visitebrasilia.com.br/noticias/brazlonge-lanca-atemporal-com-clipe-sobre-um-animal-ferido-que-nao-para-de-correr",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T17:08:21.000Z"
-    },
-    {
-      "title": "Fantasia e distopia: Cine Drive-In divulga agenda de filmes de 03 a 09 de dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/fantasia-e-distopia-cine-drive-in-divulga-agenda-de-filmes-de-03-a-09-de-dezembro",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T16:27:09.000Z"
-    },
-    {
-      "title": "Sábado é dia de feijoada e roda de samba no Clube do Choro de Brasília; confira agenda de dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/sabado-e-dia-de-feijoada-e-roda-de-samba-no-clube-do-choro-de-brasilia-confira-agenda-de-dezembro",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T15:56:44.000Z"
+      "publishedAt": "2026-12-05T00:29:56.000Z"
     }
   ]
 }
