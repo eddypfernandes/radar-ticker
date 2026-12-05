@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-05T03:45:06.928Z",
+  "updatedAt": "2026-12-05T13:04:30.960Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Curso de primeiros socorros do CBMDF recebe mais de 300 inscrições",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/curso-de-primeiros-socorros-dos-bombeiros-do-df-recebe-mais-de-300-inscricoes-04122026/",
+      "title": "Estação da Música recebe banda A.R.D. em show acústico gratuito no Gama",
+      "url": "https://www.visitebrasilia.com.br/noticias/estacao-da-musica-recebe-banda-a-r-d-em-show-acustico-gratuito-no-gama",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-04T12:33:36.000Z"
+      "publishedAt": "2026-12-05T12:26:14.000Z"
     },
     {
       "title": "Últimos dias do Festival Internacional Cinema e Transcendência no CCBB Brasília",
@@ -22,20 +22,6 @@
       "tipo": "evento",
       "urgente": false,
       "publishedAt": "2026-12-04T17:19:36.000Z"
-    },
-    {
-      "title": "Espetáculo LIQUIDAÇÃO leva sátira ao hiperconsumo à 80ª edição do Cometa Cenas, na UnB",
-      "url": "https://www.visitebrasilia.com.br/noticias/espetaculo-liquidacao-leva-satira-ao-hiperconsumo-a-80-edicao-do-cometa-cenas-na-unb",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-04T15:40:47.000Z"
-    },
-    {
-      "title": "Exposição \"Meu Brasil Interior\", de Roxinha Lisboa, chega à Caixa Cultural Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-meu-brasil-interior-de-roxinha-lisboa-chega-a-caixa-cultural-brasilia",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-04T15:35:44.000Z"
     },
     {
       "title": "Cidade Alerta DF / 04/12/2026",
@@ -59,6 +45,13 @@
       "publishedAt": "2026-12-04T19:02:54.000Z"
     },
     {
+      "title": "Projeto Ritmos Valorizados encerra circulação cultural no DF com festa gratuita na Feira Modelo de Sobradinho",
+      "url": "https://www.visitebrasilia.com.br/noticias/projeto-ritmos-valorizados-encerra-circulacao-cultural-no-df-com-festa-gratuita-na-feira-modelo-de-sobradinho",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T18:58:10.000Z"
+    },
+    {
       "title": "SaferNet identifica 222 vítimas de deepfakes sexuais em escolas de 11 estados",
       "url": "https://noticias.r7.com/brasilia/df-no-ar/video/safernet-identifica-222-vitimas-de-deepfakes-sexuais-em-escolas-de-11-estados-04122026/",
       "tipo": "noticia",
@@ -73,6 +66,13 @@
       "publishedAt": "2026-12-04T13:24:52.000Z"
     },
     {
+      "title": "Grêmio e Palmeiras disputam final da Copa do Brasil neste domingo em Brasília",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/gremio-e-palmeiras-disputam-final-da-copa-do-brasil-neste-domingo-em-brasilia-04122026/",
+      "tipo": "atualidade",
+      "urgente": false,
+      "publishedAt": "2026-12-04T23:53:15.000Z"
+    },
+    {
       "title": "Mané Garrincha recebe últimos ajustes para final da Copa do Brasil",
       "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/mane-garrincha-recebe-ultimos-ajustes-para-final-da-copa-do-brasil-15308876.ghtml",
       "tipo": "noticia",
@@ -80,46 +80,11 @@
       "publishedAt": "2026-12-04T18:38:42.000Z"
     },
     {
-      "title": "Bom Dia DF - Edição de 04/12/2026",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-04122026-15307291.ghtml",
+      "title": "​Turismo de negócios dispara no Brasil, rompe marca de R$ 12,4 bi e tem melhor ano da história",
+      "url": "https://www.visitebrasilia.com.br/noticias/turismo-de-negocios-dispara-no-brasil-rompe-marca-de-r-12-4-bi-e-tem-melhor-ano-da-historia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T12:56:35.000Z"
-    },
-    {
-      "title": "Celina diz que SCS terá \"o que há de melhor em projeto urbanístico\"",
-      "url": "https://www.metropoles.com/distrito-federal/celina-diz-que-scs-tera-o-que-ha-de-melhor-em-projeto-urbanistico",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T22:44:00.000Z"
-    },
-    {
-      "title": "Hang ameaça fechar Havan no Maranhão se perder disputa por estátua",
-      "url": "https://www.metropoles.com/colunas/grande-angular/hang-ameaca-fechar-havan-no-maranhao-se-perder-disputa-sobre-estatua",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T23:58:00.000Z"
-    },
-    {
-      "title": "Projeto Ritmos Valorizados encerra circulação cultural no DF com festa gratuita na Feira Modelo de Sobradinho",
-      "url": "https://www.visitebrasilia.com.br/noticias/projeto-ritmos-valorizados-encerra-circulacao-cultural-no-df-com-festa-gratuita-na-feira-modelo-de-sobradinho",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T18:58:10.000Z"
-    },
-    {
-      "title": "Violência de gênero: CLDF aprova em 1º turno marca rosa em tornozeleiras",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/cldf-aprova-em-1-turno-marca-rosa-em-tornozeleiras-em-casos-de-violencia-contra-a-mulher-04122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T12:28:45.000Z"
-    },
-    {
-      "title": "Grêmio e Palmeiras disputam final da Copa do Brasil neste domingo em Brasília",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/gremio-e-palmeiras-disputam-final-da-copa-do-brasil-neste-domingo-em-brasilia-04122026/",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2026-12-04T23:53:15.000Z"
+      "publishedAt": "2026-12-05T10:46:36.000Z"
     },
     {
       "title": "Maiori Casa escolhe a Quadra Interiores para apresentar novo conceito de decoração em Brasília",
@@ -141,6 +106,41 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-05T00:29:56.000Z"
+    },
+    {
+      "title": "Elo adquire naming rights do Estádio Mané Garrincha, que passa a se chamar Arena Elo Mané Garrincha",
+      "url": "https://www.visitebrasilia.com.br/noticias/elo-adquire-naming-rights-do-estadio-mane-garrincha-que-passa-a-se-chamar-arena-elo-mane-garrincha",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T23:26:36.000Z"
+    },
+    {
+      "title": "Uma tarde para fazer florescer o Setor Comercial Sul",
+      "url": "https://www.visitebrasilia.com.br/noticias/uma-tarde-para-fazer-florescer-o-setor-comercial-sul",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T20:01:01.000Z"
+    },
+    {
+      "title": "Feira Mística do Quintal encerra temporada de 2026 com oráculos, palestras e bazar em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/feira-mistica-do-quintal-encerra-temporada-de-2026-com-oraculos-palestras-e-bazar-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T19:00:47.000Z"
+    },
+    {
+      "title": "Olinda Bar e Restaurante oferece opções especiais para ceia de Natal saborosa",
+      "url": "https://www.visitebrasilia.com.br/noticias/olinda-bar-e-restaurante-oferece-opcoes-especiais-para-ceia-de-natal-saborosa",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T18:37:12.000Z"
+    },
+    {
+      "title": "Street Cadeirante Virtual celebra o Dia Internacional das Pessoas com Deficiência com aulas gratuitas de dança on-line",
+      "url": "https://www.visitebrasilia.com.br/noticias/dia-internacional-das-pessoas-com-deficiencia-street-cadeirante-virtual-inicia-ciclo-gratuito-de-aulas-on-line-com-coreografo-eduardo-amorim",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-04T17:08:21.000Z"
     }
   ]
 }
