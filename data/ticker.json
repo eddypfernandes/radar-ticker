@@ -1,27 +1,34 @@
 {
-  "updatedAt": "2026-12-05T13:04:30.960Z",
+  "updatedAt": "2026-12-05T21:25:43.510Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Sorriso Maroto, João Bosco e Ju Marques: veja a programação do fim de semana no DF",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/sorriso-maroto-joao-bosco-e-ju-marques-veja-a-programacao-do-fim-de-semana-no-df-04122026/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-04T22:17:13.000Z"
+    },
+    {
+      "title": "Renata Jambeiro celebra aniversário com show beneficente no Clube do Choro",
+      "url": "https://www.visitebrasilia.com.br/noticias/renata-jambeiro-celebra-aniversario-com-show-beneficente-no-clube-do-choro",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-05T16:20:19.000Z"
+    },
+    {
+      "title": "Exposição \"Eu me maquio pra sofrer\" entra em cartaz no Espaço Cultural Renato Russo",
+      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-eu-me-maquio-pra-sofrer-entra-em-cartaz-no-espaco-cultural-renato-russo",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-05T16:09:40.000Z"
+    },
     {
       "title": "Estação da Música recebe banda A.R.D. em show acústico gratuito no Gama",
       "url": "https://www.visitebrasilia.com.br/noticias/estacao-da-musica-recebe-banda-a-r-d-em-show-acustico-gratuito-no-gama",
       "tipo": "evento",
       "urgente": false,
       "publishedAt": "2026-12-05T12:26:14.000Z"
-    },
-    {
-      "title": "Últimos dias do Festival Internacional Cinema e Transcendência no CCBB Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/ultimos-dias-do-festival-internacional-cinema-e-transcendencia-no-ccbb-brasilia",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-04T20:06:31.000Z"
-    },
-    {
-      "title": "Exposição de Nuno Ramos na Cerrado Cultural celebra encontros e memórias de Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/noite-de-abertura-da-individual-de-nuno-ramos-celebra-encontros-memoria-de-brasilia-e-descobertas-na-cerrado-cultural",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-04T17:19:36.000Z"
     },
     {
       "title": "Cidade Alerta DF / 04/12/2026",
@@ -31,39 +38,53 @@
       "publishedAt": "2026-12-04T23:07:50.000Z"
     },
     {
-      "title": "Balanço Geral DF / 04/12/2026",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/sorriso-maroto-joao-bosco-e-ju-marques-veja-a-programacao-do-fim-de-semana-no-df-04122026/",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-04T22:17:13.000Z"
-    },
-    {
-      "title": "Abbraccio, Stella Artois e Guaraná Antarctica celebram o fim de ano com pratos tamanho família",
-      "url": "https://www.visitebrasilia.com.br/noticias/restaurante-abbraccio-se-une-a-stella-artois-e-guarana-antarctica-para-celebrar-o-fim-de-ano-com-pratos-tamanho-familia",
+      "title": "Detran prevê 1.765 fiscalizações durante festas de fim de ano",
+      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/detran-preve-1765-acoes-de-fiscalizacao-durante-festas-de-fim-de-ano-no-df-04122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T19:02:54.000Z"
+      "publishedAt": "2026-12-04T23:05:11.000Z"
     },
     {
-      "title": "Projeto Ritmos Valorizados encerra circulação cultural no DF com festa gratuita na Feira Modelo de Sobradinho",
-      "url": "https://www.visitebrasilia.com.br/noticias/projeto-ritmos-valorizados-encerra-circulacao-cultural-no-df-com-festa-gratuita-na-feira-modelo-de-sobradinho",
+      "title": "TJDFT e CNJ criam sistema para integrar ouvidorias da Justiça em todo o país",
+      "url": "https://noticias.r7.com/brasilia/tjdft-e-cnj-criam-sistema-para-integrar-ouvidorias-da-justica-em-todo-o-pais-05122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T18:58:10.000Z"
+      "publishedAt": "2026-12-05T20:24:35.315Z"
     },
     {
-      "title": "SaferNet identifica 222 vítimas de deepfakes sexuais em escolas de 11 estados",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/safernet-identifica-222-vitimas-de-deepfakes-sexuais-em-escolas-de-11-estados-04122026/",
+      "title": "Justiça do DF mantém bloqueio de bens de ex-presidente e ex-diretores do BRB",
+      "url": "https://noticias.r7.com/brasilia/justica-do-df-mantem-bloqueio-de-bens-de-ex-presidente-e-ex-diretores-do-brb-05122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T13:21:08.000Z"
+      "publishedAt": "2026-12-05T13:11:48.340Z"
     },
     {
-      "title": "PM baleado em van na Asa Sul recebe alta após 25 dias de internação",
-      "url": "https://noticias.r7.com//brasilia/df-no-ar/video/pm-baleado-em-van-na-asa-sul-recebe-alta-apos-25-dias-de-internacao-04122026/",
+      "title": "Poucas e Boas – Arte e Design celebra 26 anos com peças exclusivas",
+      "url": "https://www.visitebrasilia.com.br/noticias/poucas-e-boas-arte-e-design-celebra-26-anos-com-pecas-exclusivas",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T13:24:52.000Z"
+      "publishedAt": "2026-12-05T17:53:04.000Z"
+    },
+    {
+      "title": "\"Anatomia Corpoética\": Projeto de dança terá apresentações de graça em dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/anatomia-corpoetica-projeto-de-danca-tera-apresentacoes-de-graca-em-dezembro",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-05T17:14:08.000Z"
+    },
+    {
+      "title": "Intérprete de Libras garante comunicação durante o parto",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/interprete-de-libras-garante-comunicacao-durante-o-parto-15311450.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-05T18:29:19.000Z"
+    },
+    {
+      "title": "Morre, aos 57 anos, o jornalista e radialista João Cláudio Silveira",
+      "url": "https://www.metropoles.com/distrito-federal/morre-aos-57-anos-o-jornalista-e-radialista-joao-claudio-silveira",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-05T14:05:00.000Z"
     },
     {
       "title": "Grêmio e Palmeiras disputam final da Copa do Brasil neste domingo em Brasília",
@@ -73,11 +94,11 @@
       "publishedAt": "2026-12-04T23:53:15.000Z"
     },
     {
-      "title": "Mané Garrincha recebe últimos ajustes para final da Copa do Brasil",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/mane-garrincha-recebe-ultimos-ajustes-para-final-da-copa-do-brasil-15308876.ghtml",
+      "title": "Réveillon do Iate 2027 terá música ao vivo, gastronomia e tradicional queima de fogos",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-do-iate-2027-tera-musica-ao-vivo-gastronomia-e-tradicional-queima-de-fogos",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T18:38:42.000Z"
+      "publishedAt": "2026-12-05T14:02:59.000Z"
     },
     {
       "title": "​Turismo de negócios dispara no Brasil, rompe marca de R$ 12,4 bi e tem melhor ano da história",
@@ -115,32 +136,11 @@
       "publishedAt": "2026-12-04T23:26:36.000Z"
     },
     {
-      "title": "Uma tarde para fazer florescer o Setor Comercial Sul",
-      "url": "https://www.visitebrasilia.com.br/noticias/uma-tarde-para-fazer-florescer-o-setor-comercial-sul",
+      "title": "PEC da maioridade penal pode ser votada em dois turnos na Câmara na próxima terça-feira",
+      "url": "https://noticias.r7.com/brasilia/pec-da-maioridade-penal-pode-ser-votada-em-dois-turnos-na-camara-na-proxima-terca-05122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T20:01:01.000Z"
-    },
-    {
-      "title": "Feira Mística do Quintal encerra temporada de 2026 com oráculos, palestras e bazar em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/feira-mistica-do-quintal-encerra-temporada-de-2026-com-oraculos-palestras-e-bazar-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T19:00:47.000Z"
-    },
-    {
-      "title": "Olinda Bar e Restaurante oferece opções especiais para ceia de Natal saborosa",
-      "url": "https://www.visitebrasilia.com.br/noticias/olinda-bar-e-restaurante-oferece-opcoes-especiais-para-ceia-de-natal-saborosa",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T18:37:12.000Z"
-    },
-    {
-      "title": "Street Cadeirante Virtual celebra o Dia Internacional das Pessoas com Deficiência com aulas gratuitas de dança on-line",
-      "url": "https://www.visitebrasilia.com.br/noticias/dia-internacional-das-pessoas-com-deficiencia-street-cadeirante-virtual-inicia-ciclo-gratuito-de-aulas-on-line-com-coreografo-eduardo-amorim",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T17:08:21.000Z"
+      "publishedAt": "2026-12-05T05:00:01.000Z"
     }
   ]
 }
