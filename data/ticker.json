@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-05T21:25:43.510Z",
+  "updatedAt": "2026-12-06T02:37:14.240Z",
   "validityHours": 24,
   "items": [
-    {
-      "title": "Sorriso Maroto, João Bosco e Ju Marques: veja a programação do fim de semana no DF",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/sorriso-maroto-joao-bosco-e-ju-marques-veja-a-programacao-do-fim-de-semana-no-df-04122026/",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-04T22:17:13.000Z"
-    },
     {
       "title": "Renata Jambeiro celebra aniversário com show beneficente no Clube do Choro",
       "url": "https://www.visitebrasilia.com.br/noticias/renata-jambeiro-celebra-aniversario-com-show-beneficente-no-clube-do-choro",
@@ -31,18 +24,11 @@
       "publishedAt": "2026-12-05T12:26:14.000Z"
     },
     {
-      "title": "Cidade Alerta DF / 04/12/2026",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/brasilia-recebe-exposicao-inedita-de-nuno-ramos-com-entrada-gratuita-no-cerrado-cultural-04122026/",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-04T23:07:50.000Z"
-    },
-    {
-      "title": "Detran prevê 1.765 fiscalizações durante festas de fim de ano",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/detran-preve-1765-acoes-de-fiscalizacao-durante-festas-de-fim-de-ano-no-df-04122026/",
+      "title": "Justiça do DF mantém bloqueio de bens de ex-presidente e ex-diretores do BRB",
+      "url": "https://noticias.r7.com/brasilia/justica-do-df-mantem-bloqueio-de-bens-de-ex-presidente-e-ex-diretores-do-brb-05122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T23:05:11.000Z"
+      "publishedAt": "2026-12-05T13:11:48.340Z"
     },
     {
       "title": "TJDFT e CNJ criam sistema para integrar ouvidorias da Justiça em todo o país",
@@ -50,13 +36,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-05T20:24:35.315Z"
-    },
-    {
-      "title": "Justiça do DF mantém bloqueio de bens de ex-presidente e ex-diretores do BRB",
-      "url": "https://noticias.r7.com/brasilia/justica-do-df-mantem-bloqueio-de-bens-de-ex-presidente-e-ex-diretores-do-brb-05122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-05T13:11:48.340Z"
     },
     {
       "title": "Poucas e Boas – Arte e Design celebra 26 anos com peças exclusivas",
@@ -73,25 +52,25 @@
       "publishedAt": "2026-12-05T17:14:08.000Z"
     },
     {
-      "title": "Intérprete de Libras garante comunicação durante o parto",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/interprete-de-libras-garante-comunicacao-durante-o-parto-15311450.ghtml",
+      "title": "Moraes e Nunes Marques divergem sobre anistia a condenados pelo 8 de Janeiro",
+      "url": "https://noticias.r7.com/brasilia/moraes-e-nunes-marques-divergem-sobre-anistia-a-condenados-pelo-8-de-janeiro-05122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-05T18:29:19.000Z"
+      "publishedAt": "2026-12-05T21:33:04.860Z"
     },
     {
-      "title": "Morre, aos 57 anos, o jornalista e radialista João Cláudio Silveira",
-      "url": "https://www.metropoles.com/distrito-federal/morre-aos-57-anos-o-jornalista-e-radialista-joao-claudio-silveira",
+      "title": "Dosimetria: entenda os pontos que Moraes considera constitucionais",
+      "url": "https://noticias.r7.com/brasilia/lei-da-dosimetria-entenda-os-pontos-que-moraes-considera-constitucionais-05122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-05T14:05:00.000Z"
+      "publishedAt": "2026-12-05T17:54:30.329Z"
     },
     {
-      "title": "Grêmio e Palmeiras disputam final da Copa do Brasil neste domingo em Brasília",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/gremio-e-palmeiras-disputam-final-da-copa-do-brasil-neste-domingo-em-brasilia-04122026/",
-      "tipo": "atualidade",
+      "title": "Nikolas deixa de seguir filhos de Bolsonaro em meio a provocações de Eduardo e Carlos",
+      "url": "https://noticias.r7.com/brasilia/nikolas-deixa-de-seguir-filhos-de-bolsonaro-em-meio-a-provocacoes-de-eduardo-e-carlos-05122026/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-04T23:53:15.000Z"
+      "publishedAt": "2026-12-05T21:18:47.135Z"
     },
     {
       "title": "Réveillon do Iate 2027 terá música ao vivo, gastronomia e tradicional queima de fogos",
@@ -108,39 +87,60 @@
       "publishedAt": "2026-12-05T10:46:36.000Z"
     },
     {
-      "title": "Maiori Casa escolhe a Quadra Interiores para apresentar novo conceito de decoração em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/maiori-casa-escolhe-a-quadra-interiores-para-apresentar-novo-conceito-de-decoracao-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-05T02:21:39.000Z"
-    },
-    {
-      "title": "MC Mika percorre quase 800 km em busca de espaço no hip-hop e chega ao grupo dos 16 melhores do Brasil",
-      "url": "https://www.visitebrasilia.com.br/noticias/mc-mika-percorre-quase-800-km-em-busca-de-espaco-no-hip-hop-e-chega-ao-grupo-dos-16-melhores-do-brasil",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-05T01:09:13.000Z"
-    },
-    {
-      "title": "BrazLonge lança “Atemporal”, com clipe sobre um “animal ferido que não para de correr",
-      "url": "https://www.visitebrasilia.com.br/noticias/brazlonge-lanca-atemporal-com-clipe-sobre-um-animal-ferido-que-nao-para-de-correr",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-05T00:29:56.000Z"
-    },
-    {
-      "title": "Elo adquire naming rights do Estádio Mané Garrincha, que passa a se chamar Arena Elo Mané Garrincha",
-      "url": "https://www.visitebrasilia.com.br/noticias/elo-adquire-naming-rights-do-estadio-mane-garrincha-que-passa-a-se-chamar-arena-elo-mane-garrincha",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-04T23:26:36.000Z"
-    },
-    {
-      "title": "PEC da maioridade penal pode ser votada em dois turnos na Câmara na próxima terça-feira",
-      "url": "https://noticias.r7.com/brasilia/pec-da-maioridade-penal-pode-ser-votada-em-dois-turnos-na-camara-na-proxima-terca-05122026/",
+      "title": "Equilíbrio fiscal e autonomia: veja desafios de Trabuco na Fazenda",
+      "url": "https://noticias.r7.com/brasilia/equilibrio-fiscal-autonomia-e-resistencia-politica-veja-cinco-desafios-de-trabuco-na-fazenda-05122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-05T05:00:01.000Z"
+    },
+    {
+      "title": "Wellington César Lima é nomeado ministro interino da Segurança Pública",
+      "url": "https://noticias.r7.com/brasilia/wellington-cesar-lima-e-nomeado-ministro-interino-da-seguranca-publica-05122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-05T15:05:28.816Z"
+    },
+    {
+      "title": "Lula retira câncer de pele do braço direito e faz cirurgia nas pálpebras",
+      "url": "https://noticias.r7.com/brasilia/lula-retira-cancer-de-pele-do-braco-direito-e-faz-cirurgia-nos-olhos-05122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-05T23:08:29.108Z"
+    },
+    {
+      "title": "Bolsonaro recebe alta após 15 dias internado",
+      "url": "https://noticias.r7.com/brasilia/bolsonaro-recebe-alta-apos-15-dias-internado-em-hospital-de-brasilia-05122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-05T23:21:17.648Z"
+    },
+    {
+      "title": "Márcio Tavares lança livro em que revela os desafios da arte contemporânea no Brasil",
+      "url": "https://noticias.r7.com/brasilia/marcio-tavares-lanca-livro-em-que-revela-os-desafios-da-arte-contemporanea-no-brasil-05122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-05T23:34:23.376Z"
+    },
+    {
+      "title": "Alexandre de Moraes pede vista em julgamento sobre escola cívico-militar",
+      "url": "https://noticias.r7.com/brasilia/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar-05122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-05T19:39:39.927Z"
+    },
+    {
+      "title": "‘Levar meu galego para casa’: Michelle diz que Bolsonaro vai deixar hospital neste sábado",
+      "url": "https://noticias.r7.com/brasilia/levar-meu-galego-para-casa-michelle-diz-que-bolsonaro-vai-deixar-hospital-neste-sabado-05122026/",
+      "tipo": "atualidade",
+      "urgente": false,
+      "publishedAt": "2026-12-05T17:42:42.699Z"
+    },
+    {
+      "title": "Intérprete de Libras garante comunicação durante o parto",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/interprete-de-libras-garante-comunicacao-durante-o-parto-15311450.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-05T18:29:19.000Z"
     }
   ]
 }
