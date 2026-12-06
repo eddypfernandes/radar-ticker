@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:37:14.240Z",
+  "updatedAt": "2026-12-06T11:33:55.588Z",
   "validityHours": 24,
   "items": [
     {
@@ -80,20 +80,6 @@
       "publishedAt": "2026-12-05T14:02:59.000Z"
     },
     {
-      "title": "​Turismo de negócios dispara no Brasil, rompe marca de R$ 12,4 bi e tem melhor ano da história",
-      "url": "https://www.visitebrasilia.com.br/noticias/turismo-de-negocios-dispara-no-brasil-rompe-marca-de-r-12-4-bi-e-tem-melhor-ano-da-historia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-05T10:46:36.000Z"
-    },
-    {
-      "title": "Equilíbrio fiscal e autonomia: veja desafios de Trabuco na Fazenda",
-      "url": "https://noticias.r7.com/brasilia/equilibrio-fiscal-autonomia-e-resistencia-politica-veja-cinco-desafios-de-trabuco-na-fazenda-05122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-05T05:00:01.000Z"
-    },
-    {
       "title": "Wellington César Lima é nomeado ministro interino da Segurança Pública",
       "url": "https://noticias.r7.com/brasilia/wellington-cesar-lima-e-nomeado-ministro-interino-da-seguranca-publica-05122026/",
       "tipo": "noticia",
@@ -115,32 +101,46 @@
       "publishedAt": "2026-12-05T23:21:17.648Z"
     },
     {
+      "title": "Orçamento, presídios e facções desafiam Alckmin no novo Ministério da Segurança",
+      "url": "https://noticias.r7.com/brasilia/orcamento-presidios-e-faccoes-desafiam-alckmin-no-novo-ministerio-da-seguranca-06122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-06T05:00:00.000Z"
+    },
+    {
+      "title": "Só uma em cada dez decisões judiciais termina em acordo no Brasil",
+      "url": "https://noticias.r7.com/brasilia/so-uma-em-cada-dez-decisoes-judiciais-termina-em-acordo-no-brasil-06122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-06T05:00:00.000Z"
+    },
+    {
+      "title": "STF acumula julgamentos empatados e processos sem relator com um ministro a menos",
+      "url": "https://noticias.r7.com/brasilia/stf-acumula-julgamentos-empatados-e-processos-sem-relator-com-um-ministro-a-menos-06122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-06T05:00:00.000Z"
+    },
+    {
+      "title": "Cachorro perdido, Mounjaro e sniper: os bastidores das investigações sobre Vorcaro",
+      "url": "https://noticias.r7.com/brasilia/cachorro-perdido-mounjaro-e-sniper-os-bastidores-das-investigacoes-sobre-vorcaro-06122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-06T05:00:00.000Z"
+    },
+    {
+      "title": "Deputado federal José Rocha desaparece durante trilha na Bahia",
+      "url": "https://noticias.r7.com/brasilia/deputado-federal-jose-rocha-desaparece-durante-trilha-na-bahia-06122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-06T01:29:53.469Z"
+    },
+    {
       "title": "Márcio Tavares lança livro em que revela os desafios da arte contemporânea no Brasil",
       "url": "https://noticias.r7.com/brasilia/marcio-tavares-lanca-livro-em-que-revela-os-desafios-da-arte-contemporanea-no-brasil-05122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-05T23:34:23.376Z"
-    },
-    {
-      "title": "Alexandre de Moraes pede vista em julgamento sobre escola cívico-militar",
-      "url": "https://noticias.r7.com/brasilia/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar-05122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-05T19:39:39.927Z"
-    },
-    {
-      "title": "‘Levar meu galego para casa’: Michelle diz que Bolsonaro vai deixar hospital neste sábado",
-      "url": "https://noticias.r7.com/brasilia/levar-meu-galego-para-casa-michelle-diz-que-bolsonaro-vai-deixar-hospital-neste-sabado-05122026/",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2026-12-05T17:42:42.699Z"
-    },
-    {
-      "title": "Intérprete de Libras garante comunicação durante o parto",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/interprete-de-libras-garante-comunicacao-durante-o-parto-15311450.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-05T18:29:19.000Z"
     }
   ]
 }
