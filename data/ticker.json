@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:00:03.123Z",
+  "updatedAt": "2026-12-07T11:22:19.444Z",
   "validityHours": 24,
   "items": [
     {
@@ -52,18 +52,18 @@
       "publishedAt": "2026-12-06T14:14:53.996Z"
     },
     {
-      "title": "Lula sobre ajuste fiscal: não cortaremos de educação, saúde nem benefícios",
-      "url": "https://noticias.r7.com/brasilia/lula-sobre-ajuste-fiscal-nao-cortaremos-de-educacao-saude-nem-beneficios-06122026/",
+      "title": "STF julga monitoramento de conversas entre presos e advogados, consulta a povos indígenas e emendas",
+      "url": "https://noticias.r7.com/brasilia/stf-julga-monitoramento-de-conversas-entre-presos-e-advogados-consulta-a-povos-indigenas-e-emendas-07122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-06T20:52:13.957Z"
+      "publishedAt": "2026-12-07T05:00:01.000Z"
     },
     {
-      "title": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
-      "url": "https://noticias.r7.com/brasilia/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino-06122026/",
+      "title": "Senado começa a definir nesta semana alíquota de imposto que substituirá PIS e Cofins",
+      "url": "https://noticias.r7.com/brasilia/senado-comeca-a-definir-nesta-semana-aliquota-de-imposto-que-substituira-pis-e-cofins-07122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-06T18:46:50.390Z"
+      "publishedAt": "2026-12-07T05:00:00.000Z"
     },
     {
       "title": "Curta brasiliense \"Beija-flor do Amor\" estreia com sessões especiais de apresentação e ações sociais",
@@ -87,46 +87,32 @@
       "publishedAt": "2026-12-06T14:11:18.000Z"
     },
     {
-      "title": "Lula: ‘Fazenda que vá se preparando porque vamos precisar de dinheiro na Segurança Pública’",
-      "url": "https://noticias.r7.com/brasilia/lula-fazenda-que-va-se-preparando-porque-vamos-precisar-de-dinheiro-na-seguranca-publica-06122026/",
+      "title": "Congresso corre para votar Orçamento, ajuste e prioridades do governo antes do recesso",
+      "url": "https://noticias.r7.com/brasilia/congresso-corre-para-votar-orcamento-novo-ajuste-e-prioridades-do-governo-antes-do-recesso-07122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-06T17:26:24.498Z"
+      "publishedAt": "2026-12-07T05:00:00.000Z"
     },
     {
-      "title": "Lula diz que não vai ‘fugir do país’ e que entrega de faixa presidencial é questão de ‘decência’",
-      "url": "https://noticias.r7.com/brasilia/lula-diz-que-nao-vai-fugir-do-pais-e-que-entrega-de-faixa-presidencial-e-questao-de-decencia-06122026/",
+      "title": "Governo decide priorizar combate ao fogo no Polo Tapajós, no oeste do Pará",
+      "url": "https://noticias.r7.com/brasilia/governo-decide-priorizar-combate-ao-fogo-no-polo-tapajos-no-oeste-do-para-06122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-06T16:37:58.470Z"
+      "publishedAt": "2026-12-06T22:35:46.126Z"
     },
     {
-      "title": "Lula chama declaração de Macron sobre carne brasileira de ‘asneira’ e rebate presidente francês",
-      "url": "https://noticias.r7.com/brasilia/lula-chama-declaracao-de-macron-sobre-carne-brasileira-de-asneira-e-rebate-presidente-frances-06122026/",
+      "title": "Lula sobre ajuste fiscal: não cortaremos de educação, saúde nem benefícios",
+      "url": "https://noticias.r7.com/brasilia/lula-sobre-ajuste-fiscal-nao-cortaremos-de-educacao-saude-nem-beneficios-06122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-06T16:13:04.906Z"
+      "publishedAt": "2026-12-06T20:52:13.957Z"
     },
     {
-      "title": "Lula brinca sobre teoria do clone: ‘Um Lula só incomoda muita gente, imagina dois’",
-      "url": "https://noticias.r7.com/brasilia/lula-brinca-sobre-teoria-do-clone-um-lula-so-incomoda-muita-gente-imagina-dois-06122026/",
+      "title": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
+      "url": "https://noticias.r7.com/brasilia/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino-06122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-06T16:38:47.061Z"
-    },
-    {
-      "title": "PT: ‘Maioridade para lei da Dosimetria é retrocesso’",
-      "url": "https://noticias.r7.com/brasilia/pt-maioridade-para-lei-da-dosimetria-e-retrocesso-06122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-06T15:58:21.215Z"
-    },
-    {
-      "title": "Lula diz que procedimento médico removeu 5 manchas do corpo: ‘Estou livre de câncer de pele’",
-      "url": "https://noticias.r7.com/brasilia/lula-diz-que-procedimento-medico-removeu-5-manchas-do-corpo-estou-livre-de-cancer-de-pele-06122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-06T15:54:00.839Z"
+      "publishedAt": "2026-12-06T18:46:50.390Z"
     },
     {
       "title": "Síndrome de fim de ano: Por que é preciso ter mais cuidado com a saúde mental em dezembro?",
@@ -134,6 +120,20 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-06T21:58:45.000Z"
+    },
+    {
+      "title": "Tetraplégico, procurador pode virar 1º desembargador do DF com deficiência .",
+      "url": "https://www.metropoles.com/distrito-federal/tetraplegico-procurador-pode-virar-1o-desembargador-do-df-com-deficiencia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-07T05:38:00.000Z"
+    },
+    {
+      "title": "\"Milagre\": dono de joalheria baleado tem alta após tiro atravessar o corpo .",
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/milagre-dono-de-joalheria-baleado-tem-alta-apos-tiro-atravessar-o-corpo",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-07T10:30:00.000Z"
     },
     {
       "title": "Fuvest 2027: redação aborda Clarice Lispector e mortalidade do ser humano",
