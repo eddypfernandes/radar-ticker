@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:42:23.963Z",
+  "updatedAt": "2026-12-08T11:43:39.606Z",
   "validityHours": 24,
   "items": [
     {
@@ -24,18 +24,11 @@
       "publishedAt": "2026-12-07T16:16:16.000Z"
     },
     {
-      "title": "LH e Banda apresenta espetáculo com grandes clássicos da música no Bangalô da AABB, em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/lh-e-banda-apresenta-espetaculo-com-grandes-classicos-da-musica-no-bangalo-da-aabb-em-brasilia",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-07T15:17:19.000Z"
-    },
-    {
-      "title": "Grandes shoppings do DF terão mudanças no comando de marketing em 2027",
-      "url": "https://www.visitebrasilia.com.br/noticias/grandes-shoppings-do-df-terao-mudancas-no-comando-de-marketing-em-2027",
+      "title": "DF Plaza Shopping lança campanha de Natal com sorteio de carro e pratos com estampa exclusiva",
+      "url": "https://www.visitebrasilia.com.br/noticias/df-plaza-shopping-lanca-campanha-de-natal-com-sorteio-de-carro-e-pratos-com-estampa-exclusiva",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-07T15:24:51.000Z"
+      "publishedAt": "2026-12-08T11:26:57.000Z"
     },
     {
       "title": "PM resgata bebê e criança de 2 anos de carro trancado em Samambaia Sul",
@@ -52,13 +45,6 @@
       "publishedAt": "2026-12-07T13:07:22.000Z"
     },
     {
-      "title": "Projeto prevê mesas escolares adaptadas para alunos autistas da rede pública do DF",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/projeto-preve-mesas-escolares-adaptadas-para-alunos-autistas-da-rede-publica-do-df-07122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-07T11:42:11.000Z"
-    },
-    {
       "title": "Homem morre sob suspeita de provocar incêndio em kitnet de Samambaia",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/homem-morre-sob-suspeita-de-provocar-incendio-em-kitnet-de-samambaia-df-07122026/",
       "tipo": "noticia",
@@ -73,20 +59,6 @@
       "publishedAt": "2026-12-07T12:47:49.000Z"
     },
     {
-      "title": "Bom Dia DF - Edição de 07/12/2026",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-07122026-15313604.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-07T13:07:03.000Z"
-    },
-    {
-      "title": "Hospital Veterinário Público do DF começa nova fase com mudança na administração",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/hospital-veterinario-publico-do-df-comeca-nova-fase-com-mudanca-na-administracao-07122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-07T11:30:48.000Z"
-    },
-    {
       "title": "Prova de vida é feita automaticamente para milhares de beneficiários",
       "url": "https://noticias.r7.com/brasilia/df-record/video/prova-de-vida-do-inss-e-feita-automaticamente-para-milhares-de-beneficiarios-07122026/",
       "tipo": "noticia",
@@ -94,11 +66,53 @@
       "publishedAt": "2026-12-07T11:47:22.000Z"
     },
     {
-      "title": "DER-DF realiza leilão online de 230 veículos no fim de dezembro",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/der-df-realiza-leilao-online-de-230-veiculos-no-fim-de-dezembro-07122026/",
+      "title": "Lollapalooza Brasil 2027 anuncia cinco Sideshows by Flying Fish que vão agitar São Paulo na semana do festival. Geese, Lola Young e ADÉLA estão entre os nomes confirmados",
+      "url": "https://www.visitebrasilia.com.br/noticias/lollapalooza-brasil-2027-anuncia-cinco-sideshows-by-flying-fish-que-vao-agitar-sao-paulo-na-semana-do-festival-geese-lola-young-e-adela-estao-entre-os-nomes-confirmados",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-08T11:28:52.000Z"
+    },
+    {
+      "title": "Bom Dia DF - Edição de 07/12/2026",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-07122026-15313604.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-07T11:34:37.000Z"
+      "publishedAt": "2026-12-07T13:07:03.000Z"
+    },
+    {
+      "title": "Ensaio da Peixaria reúne circo, música, literatura e artes visuais no Espaço Cultural Renato Russo",
+      "url": "https://www.visitebrasilia.com.br/noticias/ensaio-da-peixaria-reune-circo-musica-literatura-e-artes-visuais-no-espaco-cultural-renato-russo",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T11:33:16.000Z"
+    },
+    {
+      "title": "Windsor Plaza Brasilia prepara ceia especial de Natal com buffet completo e atrações para toda a família",
+      "url": "https://www.visitebrasilia.com.br/noticias/windsor-plaza-brasilia-prepara-ceia-especial-de-natal-com-buffet-completo-e-atracoes-para-toda-a-familia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T11:31:27.000Z"
+    },
+    {
+      "title": "Viva Leve Club é lançado em Brasília com proposta de unir bem-estar e conexões entre mulheres",
+      "url": "https://www.visitebrasilia.com.br/noticias/viva-leve-club-e-lancado-em-brasilia-com-proposta-de-unir-bem-estar-e-conexoes-entre-mulheres",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T11:25:43.000Z"
+    },
+    {
+      "title": "\"Outro Lear\", com Humberto Pedrancini, terá sessões gratuitas, 12 e 13 de dezembro, no Mercado Sul",
+      "url": "https://www.visitebrasilia.com.br/noticias/outro-lear-com-humberto-pedrancini-tera-sessoes-gratuitas-12-e-13-de-dezembro-no-mercado-sul",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T11:24:03.000Z"
+    },
+    {
+      "title": "FDCulT leva cultura de povos ciganos e quilombolas à Biblioteca Nacional de Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/fdcult-leva-cultura-de-povos-ciganos-e-quilombolas-a-biblioteca-nacional-de-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T11:21:51.000Z"
     },
     {
       "title": "Planetário de Brasília estreia experiência imersiva e gratuita de exploração espacial nesta terça (8)",
@@ -127,20 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-07T20:22:44.000Z"
-    },
-    {
-      "title": "Brasal Incorporações recebe concentração da Caravana Iluminada de Natal da Coca-Cola no Noroeste",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasal-incorporacoes-recebe-concentracao-da-caravana-iluminada-de-natal-da-coca-cola-no-noroeste",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-07T20:20:15.000Z"
-    },
-    {
-      "title": "Márcio Tavares lança A Arte Sob Ameaça nesta terça-feira (8), na Livraria Platô, em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/marcio-tavares-lanca-a-arte-sob-ameaca-nesta-terca-feira-8-na-livraria-plato-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-07T20:12:28.000Z"
     }
   ]
 }
