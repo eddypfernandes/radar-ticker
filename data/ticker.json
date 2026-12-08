@@ -1,27 +1,20 @@
 {
-  "updatedAt": "2026-12-08T11:43:39.606Z",
+  "updatedAt": "2026-12-08T23:18:34.058Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "\"Ministra Negra no STF – 2023/2026\": exposição reúne arte e memória da campanha pela primeira mulher negra no Supremo.",
-      "url": "https://www.visitebrasilia.com.br/noticias/ministra-negra-no-stf-2023-2026-exposicao-reune-arte-e-memoria-da-campanha-pela-primeira-mulher-negra-no-supremo",
+      "title": "Espetáculo \"O Quebra-Nozes\" será apresentado em Brasília no dia 13 de dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/espetaculo-o-quebra-nozes-sera-apresentado-em-brasilia-no-dia-13-de-dezembro",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-07T20:29:23.000Z"
+      "publishedAt": "2026-12-08T16:50:57.000Z"
     },
     {
-      "title": "Vendas abertas: Brasília recebe show da turnê de despedida de Chitãozinho & Xororó com Jorge & Mateus",
-      "url": "https://www.visitebrasilia.com.br/noticias/vendas-abertas-brasilia-recebe-show-da-turne-de-despedida-de-chitaozinho-xororo-com-jorge-mateus",
-      "tipo": "evento",
+      "title": "SU4V3 P4NT3R4 chega à Casa dos Quatro após temporada gratuita em Samambaia",
+      "url": "https://www.visitebrasilia.com.br/noticias/su4v3-p4nt3r4-chega-a-casa-dos-quatro-apos-temporada-gratuita-em-samambaia",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-07T20:18:30.000Z"
-    },
-    {
-      "title": "Hop Capital Beer reúne rock, axé e programação especial em Brasília nesta semana",
-      "url": "https://www.visitebrasilia.com.br/noticias/hop-capital-beer-reune-rock-axe-e-programacao-especial-em-brasilia-nesta-semana",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-07T16:16:16.000Z"
+      "publishedAt": "2026-12-08T16:53:31.000Z"
     },
     {
       "title": "DF Plaza Shopping lança campanha de Natal com sorteio de carro e pratos com estampa exclusiva",
@@ -31,39 +24,32 @@
       "publishedAt": "2026-12-08T11:26:57.000Z"
     },
     {
-      "title": "PM resgata bebê e criança de 2 anos de carro trancado em Samambaia Sul",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/pm-resgata-bebe-e-crianca-de-2-anos-de-carro-trancado-em-samambaia-sul-df-07122026/",
+      "title": "Homem que ameaçava explodir carro na Esplanada se rende",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/video-homem-que-ameacava-explodir-carro-na-esplanada-dos-ministerios-em-brasilia-se-rende-08122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-07T12:59:37.000Z"
+      "publishedAt": "2026-12-08T16:39:15.000Z"
     },
     {
-      "title": "Primeira etapa do PAS da UnB tem mais de 24 mil inscritos",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/primeira-etapa-do-pas-da-unb-tem-mais-de-24-mil-inscritos-07122026/",
+      "title": "IPTU no Distrito Federal pode ter reajuste de até 20% no próximo ano",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/iptu-no-distrito-federal-pode-ter-reajuste-de-ate-20-no-proximo-ano-08122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-07T13:07:22.000Z"
+      "publishedAt": "2026-12-08T15:44:23.000Z"
     },
     {
-      "title": "Homem morre sob suspeita de provocar incêndio em kitnet de Samambaia",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/homem-morre-sob-suspeita-de-provocar-incendio-em-kitnet-de-samambaia-df-07122026/",
+      "title": "Governo do DF prepara envio de projeto para federalizar ou privatizar BRB nesta semana",
+      "url": "https://noticias.r7.com/brasilia/governo-do-distrito-federal-prepara-envio-de-projeto-para-federalizar-ou-privatizar-brb-nesta-semana-08122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-07T12:42:19.000Z"
+      "publishedAt": "2026-12-08T20:35:10.757Z"
     },
     {
-      "title": "GDF prepara medidas para reduzir falta de médicos na rede pública de saúde",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/gdf-prepara-medidas-para-reduzir-falta-de-medicos-na-rede-publica-de-saude-07122026/",
+      "title": "Mais um hambúrguer, por favor! Foster's Burger inaugura no Guará",
+      "url": "https://www.visitebrasilia.com.br/noticias/mais-um-hamburguer-por-favor-foster-s-burger-inaugura-no-guara",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-07T12:47:49.000Z"
-    },
-    {
-      "title": "Prova de vida é feita automaticamente para milhares de beneficiários",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/prova-de-vida-do-inss-e-feita-automaticamente-para-milhares-de-beneficiarios-07122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-07T11:47:22.000Z"
+      "publishedAt": "2026-12-08T16:48:48.000Z"
     },
     {
       "title": "Lollapalooza Brasil 2027 anuncia cinco Sideshows by Flying Fish que vão agitar São Paulo na semana do festival. Geese, Lola Young e ADÉLA estão entre os nomes confirmados",
@@ -73,11 +59,81 @@
       "publishedAt": "2026-12-08T11:28:52.000Z"
     },
     {
-      "title": "Bom Dia DF - Edição de 07/12/2026",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-07122026-15313604.ghtml",
+      "title": "Comissão da Câmara aprova redução da maioridade penal para 16 anos",
+      "url": "https://noticias.r7.com/brasilia/comissao-da-camara-aprova-reducao-da-maioridade-penal-para-16-anos-08122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-07T13:07:03.000Z"
+      "publishedAt": "2026-12-08T21:41:45.082Z"
+    },
+    {
+      "title": "Cia de Cantores Líricos de Brasília homenageia 270 anos de Mozart em concerto no mês do Natal",
+      "url": "https://www.visitebrasilia.com.br/noticias/cia-de-cantores-liricos-de-brasilia-homenageia-270-anos-de-mozart-em-concerto-no-mes-do-natal",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T20:37:26.000Z"
+    },
+    {
+      "title": "Ministério do Turismo inicia construção do 6º Plano Nacional de Turismo",
+      "url": "https://www.visitebrasilia.com.br/noticias/ministerio-do-turismo-inicia-construcao-do-6-plano-nacional-de-turismo",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T20:35:06.000Z"
+    },
+    {
+      "title": "Pátio Brasil amplia horário de fim de ano e convida clientes a aproveitar campanha de Natal",
+      "url": "https://www.visitebrasilia.com.br/noticias/patio-brasil-amplia-horario-de-fim-de-ano-e-convida-clientes-a-aproveitar-campanha-de-natal",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T19:40:43.000Z"
+    },
+    {
+      "title": "Jovem de Expressão realiza Mosaico de Quebrada com apresentações artísticas gratuitas em Ceilândia",
+      "url": "https://www.visitebrasilia.com.br/noticias/jovem-de-expressao-realiza-mosaico-de-quebrada-com-apresentacoes-artisticas-gratuitas-em-ceilandia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T18:29:08.000Z"
+    },
+    {
+      "title": "Don Romano aposta em ceias sob encomenda para quem busca praticidade nas festas de fim de ano",
+      "url": "https://www.visitebrasilia.com.br/noticias/don-romano-aposta-em-ceias-sob-encomenda-para-quem-busca-praticidade-nas-festas-de-fim-de-ano",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T18:27:09.000Z"
+    },
+    {
+      "title": "Patinho Feio lança Só No Sapatinho, novo projeto de roda de samba à beira do lago",
+      "url": "https://www.visitebrasilia.com.br/noticias/patinho-feio-lanca-so-no-sapatinho-novo-projeto-de-roda-de-samba-a-beira-do-lago",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T16:59:04.000Z"
+    },
+    {
+      "title": "Alta-costura líquida: Nova carta autoral de drinks do Gurumê traduz luz, natureza e gestos orientais em taça",
+      "url": "https://www.visitebrasilia.com.br/noticias/alta-costura-liquida-nova-carta-autoral-de-drinks-do-gurume-traduz-luz-natureza-e-gestos-orientais-em-taca",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T16:55:16.000Z"
+    },
+    {
+      "title": "Magia do Natal toma conta do Manhattan Shopping com atrações especiais em dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/magia-do-natal-toma-conta-do-manhattan-shopping-com-atracoes-especiais-em-dezembro",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T16:51:53.000Z"
+    },
+    {
+      "title": "Antropólogo brasiliense estreia na poesia com Cartografia dos Limiares",
+      "url": "https://www.visitebrasilia.com.br/noticias/antropologo-brasiliense-estreia-na-poesia-com-cartografia-dos-limiares",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T16:47:34.000Z"
+    },
+    {
+      "title": "LEGO® inaugura primeira loja em Brasília com conceito inovador",
+      "url": "https://www.visitebrasilia.com.br/noticias/lego-inaugura-primeira-loja-em-brasilia-com-conceito-inovador",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T16:45:21.000Z"
     },
     {
       "title": "Ensaio da Peixaria reúne circo, música, literatura e artes visuais no Espaço Cultural Renato Russo",
@@ -85,62 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-08T11:33:16.000Z"
-    },
-    {
-      "title": "Windsor Plaza Brasilia prepara ceia especial de Natal com buffet completo e atrações para toda a família",
-      "url": "https://www.visitebrasilia.com.br/noticias/windsor-plaza-brasilia-prepara-ceia-especial-de-natal-com-buffet-completo-e-atracoes-para-toda-a-familia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-08T11:31:27.000Z"
-    },
-    {
-      "title": "Viva Leve Club é lançado em Brasília com proposta de unir bem-estar e conexões entre mulheres",
-      "url": "https://www.visitebrasilia.com.br/noticias/viva-leve-club-e-lancado-em-brasilia-com-proposta-de-unir-bem-estar-e-conexoes-entre-mulheres",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-08T11:25:43.000Z"
-    },
-    {
-      "title": "\"Outro Lear\", com Humberto Pedrancini, terá sessões gratuitas, 12 e 13 de dezembro, no Mercado Sul",
-      "url": "https://www.visitebrasilia.com.br/noticias/outro-lear-com-humberto-pedrancini-tera-sessoes-gratuitas-12-e-13-de-dezembro-no-mercado-sul",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-08T11:24:03.000Z"
-    },
-    {
-      "title": "FDCulT leva cultura de povos ciganos e quilombolas à Biblioteca Nacional de Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/fdcult-leva-cultura-de-povos-ciganos-e-quilombolas-a-biblioteca-nacional-de-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-08T11:21:51.000Z"
-    },
-    {
-      "title": "Planetário de Brasília estreia experiência imersiva e gratuita de exploração espacial nesta terça (8)",
-      "url": "https://www.visitebrasilia.com.br/noticias/planetario-de-brasilia-estreia-experiencia-imersiva-e-gratuita-de-exploracao-espacial-nesta-terca-8",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-07T20:39:57.000Z"
-    },
-    {
-      "title": "Grupo Santé celebra o fim de ano com prato especial que combina frescor e sofisticação",
-      "url": "https://www.visitebrasilia.com.br/noticias/grupo-sante-celebra-o-fim-de-ano-com-prato-especial-que-combina-frescor-e-sofisticacao",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-07T20:26:26.000Z"
-    },
-    {
-      "title": "Misturando terror, comédia e história brasileira, \"GringoZ\" transforma distrito paraense idealizado por Henry Ford em cenário de uma trama inusitada",
-      "url": "https://www.visitebrasilia.com.br/noticias/misturando-terror-comedia-e-historia-brasileira-gringoz-transforma-distrito-paraense-idealizado-por-henry-ford-em-cenario-de-uma-trama-inusitada",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-07T20:24:30.000Z"
-    },
-    {
-      "title": "15K Brasília promete percurso especial entre a Ermida Dom Bosco, a Ponte JK e a Esplanada dos Ministérios",
-      "url": "https://www.visitebrasilia.com.br/noticias/15k-brasilia-promete-percurso-especial-entre-a-ermida-dom-bosco-a-ponte-jk-e-a-esplanada-dos-ministerios",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-07T20:22:44.000Z"
     }
   ]
 }
