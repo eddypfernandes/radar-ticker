@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:18:34.058Z",
+  "updatedAt": "2026-12-09T07:50:34.386Z",
   "validityHours": 24,
   "items": [
     {
@@ -45,11 +45,18 @@
       "publishedAt": "2026-12-08T20:35:10.757Z"
     },
     {
-      "title": "Mais um hambúrguer, por favor! Foster's Burger inaugura no Guará",
-      "url": "https://www.visitebrasilia.com.br/noticias/mais-um-hamburguer-por-favor-foster-s-burger-inaugura-no-guara",
+      "title": "GDF reinaugura Praça Burle Marx e anuncia projeto de revitalização do centro da capital",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/gdf-reinaugura-praca-burle-marx-e-anuncia-projeto-de-revitalizacao-do-centro-da-capital-08122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-08T16:48:48.000Z"
+      "publishedAt": "2026-12-08T23:55:05.000Z"
+    },
+    {
+      "title": "Choque de gestão na saúde do DF provoca articulação entre oposição e governo na CLDF",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/choque-de-gestao-na-saude-do-df-provoca-articulacao-entre-oposicao-e-governo-na-cldf-08122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-08T23:50:31.000Z"
     },
     {
       "title": "Lollapalooza Brasil 2027 anuncia cinco Sideshows by Flying Fish que vão agitar São Paulo na semana do festival. Geese, Lola Young e ADÉLA estão entre os nomes confirmados",
@@ -59,11 +66,11 @@
       "publishedAt": "2026-12-08T11:28:52.000Z"
     },
     {
-      "title": "Comissão da Câmara aprova redução da maioridade penal para 16 anos",
-      "url": "https://noticias.r7.com/brasilia/comissao-da-camara-aprova-reducao-da-maioridade-penal-para-16-anos-08122026/",
+      "title": "Mais um hambúrguer, por favor! Foster's Burger inaugura no Guará",
+      "url": "https://www.visitebrasilia.com.br/noticias/mais-um-hamburguer-por-favor-foster-s-burger-inaugura-no-guara",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-08T21:41:45.082Z"
+      "publishedAt": "2026-12-08T16:48:48.000Z"
     },
     {
       "title": "Cia de Cantores Líricos de Brasília homenageia 270 anos de Mozart em concerto no mês do Natal",
@@ -134,13 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-08T16:45:21.000Z"
-    },
-    {
-      "title": "Ensaio da Peixaria reúne circo, música, literatura e artes visuais no Espaço Cultural Renato Russo",
-      "url": "https://www.visitebrasilia.com.br/noticias/ensaio-da-peixaria-reune-circo-musica-literatura-e-artes-visuais-no-espaco-cultural-renato-russo",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-08T11:33:16.000Z"
     }
   ]
 }
