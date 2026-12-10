@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:12:46.754Z",
+  "updatedAt": "2026-12-10T11:27:57.824Z",
   "validityHours": 24,
   "items": [
     {
@@ -52,25 +52,11 @@
       "publishedAt": "2026-12-09T13:45:51.000Z"
     },
     {
-      "title": "Furto a veículos cresce e DF registra mais de 4.200 casos em 11 meses",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/furto-a-veiculos-cresce-e-distrito-federal-registra-mais-de-4200-casos-em-11-meses-08122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-08T23:29:10.000Z"
-    },
-    {
       "title": "Metrô-DF testa terminal de autoatendimento na Estação Central",
       "url": "https://noticias.r7.com/brasilia/df-record/video/metro-df-testa-terminal-de-autoatendimento-na-estacao-central-09122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-09T13:10:19.000Z"
-    },
-    {
-      "title": "GDF reinaugura Praça Burle Marx e anuncia projeto de revitalização",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/gdf-reinaugura-praca-burle-marx-e-anuncia-projeto-de-revitalizacao-do-centro-da-capital-08122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-08T23:55:05.000Z"
     },
     {
       "title": "GDF envia à CLDF projeto para transferir controle do BRB e prioriza federalização",
@@ -85,6 +71,27 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-09T13:27:32.000Z"
+    },
+    {
+      "title": "Câmara do DF aprova projeto que permite federalização ou privatização do BRB",
+      "url": "https://noticias.r7.com/brasilia/camara-do-df-aprova-projeto-que-permite-federalizacao-ou-privatizacao-do-brb-10122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-10T02:48:21.550Z"
+    },
+    {
+      "title": "Fundador da TV Fronteira visita RECORD Brasília e reforça parceria entre emissoras",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/fundador-da-tv-fronteira-visita-record-brasilia-e-reforca-parceria-entre-emissoras-09122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-09T23:21:11.000Z"
+    },
+    {
+      "title": "Nova rota aérea entre Brasília e Jericoacoara vai impulsionar turismo no Preá, avalia Grupo Carnaúba",
+      "url": "https://www.visitebrasilia.com.br/noticias/nova-rota-aerea-entre-brasilia-e-jericoacoara-vai-impulsionar-turismo-no-prea-avalia-grupo-carnauba",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-10T01:01:57.000Z"
     },
     {
       "title": "Ticiana Werner apresenta menu especial de dezembro por R$ 138",
@@ -134,13 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-09T16:29:01.000Z"
-    },
-    {
-      "title": "Bistrô Maison aposta em experiências gastronômicas para ceia natalina e de réveillon",
-      "url": "https://www.visitebrasilia.com.br/noticias/bistro-maison-aposta-em-experiencias-gastronomicas-para-ceia-natalina-e-de-reveillon",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-09T16:17:23.000Z"
     }
   ]
 }
