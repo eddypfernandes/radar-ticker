@@ -1,146 +1,146 @@
 {
-  "updatedAt": "2026-12-11T04:40:18.535Z",
+  "updatedAt": "2026-12-11T21:47:20.004Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Projeto Forró, Feira e Baião leva programação musical gratuita à Feira Permanente do Núcleo Bandeirante",
-      "url": "https://www.visitebrasilia.com.br/noticias/projeto-forro-feira-e-baiao-leva-programacao-musical-gratuita-a-feira-permanente-do-nucleo-bandeirante",
+      "title": "PNAB-DF fortalece o fomento à cultura no Distrito Federal e avança para a contratação de projetos culturais",
+      "url": "https://www.visitebrasilia.com.br/noticias/pnab-df-fortalece-o-fomento-a-cultura-no-distrito-federal-e-avanca-para-a-contratacao-de-projetos-culturais",
+      "tipo": "vaga",
+      "urgente": false,
+      "publishedAt": "2026-12-11T15:32:35.000Z"
+    },
+    {
+      "title": "Capital Game Show chega à 2ª edição com 20 dias de games, ciência e tecnologia",
+      "url": "https://www.visitebrasilia.com.br/noticias/capital-game-show-chega-a-2-edicao-com-20-dias-de-games-ciencia-e-tecnologia",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-10T20:45:57.000Z"
+      "publishedAt": "2026-12-11T20:16:53.000Z"
     },
     {
-      "title": "Senado Cultural abre ao público com exposição gratuita sobre os 200 anos do Senado",
-      "url": "https://www.visitebrasilia.com.br/noticias/senado-cultural-abre-ao-publico-com-exposicao-gratuita-sobre-os-200-anos-do-senado",
+      "title": "Cine Drive-In mantém programação com fantasia e ação de 10 a 16 de dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/cine-drive-in-mantem-programacao-com-fantasia-e-acao-de-10-a-16-de-dezembro",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-10T17:19:28.000Z"
+      "publishedAt": "2026-12-11T16:29:23.000Z"
     },
     {
-      "title": "Últimos dias: exposição gratuita e acessível convida público a sentir o Cerrado para além do olhar",
-      "url": "https://www.visitebrasilia.com.br/noticias/ultimos-dias-exposicao-gratuita-e-acessivel-convida-publico-a-sentir-o-cerrado-para-alem-do-olhar",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-10T16:34:53.000Z"
-    },
-    {
-      "title": "Com ingressos esgotados para show em Brasília, Vintage Culture anuncia after oficial",
-      "url": "https://www.visitebrasilia.com.br/noticias/com-ingressos-esgotados-para-show-em-brasilia-vintage-culture-anuncia-after-oficial",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-10T16:31:34.000Z"
-    },
-    {
-      "title": "Roxinha Lisboa encanta convidados na abertura de sua exposição na Caixa Cultural Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/roxinha-lisboa-encanta-convidados-na-abertura-de-sua-exposicao-na-caixa-cultural-brasilia",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-10T16:16:18.000Z"
-    },
-    {
-      "title": "Salário mínimo pode chegar a R$ 1.744 em 2027, com reajuste de 7,6%",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/salario-minimo-pode-chegar-a-r-1744-em-2027-com-reajuste-de-76-10122026/",
+      "title": "Bastidores da cultura: iniciativa busca ampliar oportunidades e equidade de gênero em eventos do DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/bastidores-da-cultura-iniciativa-busca-ampliar-oportunidades-e-equidade-de-genero-em-eventos-do-df",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T17:18:28.000Z"
+      "publishedAt": "2026-12-11T17:05:11.000Z"
     },
     {
-      "title": "Lago Norte: suspeito de matar a mãe passa por audiência",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/suspeito-de-matar-a-mae-no-lago-norte-df-passa-por-audiencia-de-custodia-10122026/",
+      "title": "Black Sheep comemora quatro anos com lançamento do Live Cut, projeto de apoio a bandas do DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/black-sheep-comemora-quatro-anos-com-lancamento-do-live-cut-projeto-de-apoio-a-bandas-do-df",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T16:34:33.000Z"
+      "publishedAt": "2026-12-11T15:37:02.000Z"
     },
     {
-      "title": "Homem furta pesos e barras de academia comunitária",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/homem-furta-pesos-e-barras-de-academia-comunitaria-no-riacho-fundo-i-df-10122026/",
+      "title": "Polícia faz perícia em apartamento onde menina de 5 anos caiu do 12º andar no DF",
+      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/policia-faz-pericia-em-apartamento-onde-menina-de-5-anos-caiu-do-12-andar-no-df-10122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T15:23:35.000Z"
+      "publishedAt": "2026-12-10T23:09:20.000Z"
     },
     {
-      "title": "Motorista perde controle de carro e invade oficina",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/motorista-embriagado-perde-controle-de-carro-e-invade-oficina-no-nucleo-bandeirante-df-10122026/",
+      "title": "Polícia identifica cinco suspeitos de atacar pessoas em situação de rua",
+      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/policia-identifica-cinco-suspeitos-de-atacar-pessoas-em-situacao-de-rua-com-ovos-durante-live-no-df-10122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T15:32:39.000Z"
+      "publishedAt": "2026-12-10T23:19:40.000Z"
     },
     {
-      "title": "Após dias, adolescente de 15 anos é encontrado",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/apos-dias-desaparecido-adolescente-de-15-anos-e-encontrado-em-samambaia-df-10122026/",
+      "title": "Polícia prende dois homens e apreende drogas e arma em distribuidora de Luziânia (GO)",
+      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/policia-prende-dois-homens-e-apreende-drogas-e-arma-em-distribuidora-de-luziania-go-10122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T17:36:39.000Z"
+      "publishedAt": "2026-12-10T23:31:14.000Z"
     },
     {
-      "title": "Bom Dia DF - Edição de 10/12/2026",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-10122026-15323123.ghtml",
+      "title": "Deputados distritais e secretários do DF são investigados por corrupção e desvio de recursos públicos",
+      "url": "https://noticias.r7.com/brasilia/deputados-distritais-e-secretarios-do-df-sao-investigados-por-corrupcao-e-desvio-de-recursos-publicos-11122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T12:47:24.000Z"
+      "publishedAt": "2026-12-11T13:06:36.541Z"
     },
     {
-      "title": "Escola de Samba Lobo Guará lança projeto Ocupar para Transformar",
-      "url": "https://www.visitebrasilia.com.br/noticias/escola-de-samba-lobo-guara-lanca-projeto-ocupar-para-transformar-e-site-institucional-no-auditorio-da-administracao-do-guara",
+      "title": "CLDF autoriza GDF a repassar controle acionário do BRB",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/cldf-autoriza-gdf-a-repassar-controle-acionario-do-brb-11122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T16:32:51.000Z"
+      "publishedAt": "2026-12-11T12:51:31.000Z"
     },
     {
-      "title": "Câmara Legislativa aprova projeto que permite federalizar ou privatizar o BRB",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/cldf-aprova-projeto-que-permite-federalizar-ou-privatizar-o-brb-10122026/",
+      "title": "Jovem de Expressão recebe II Seminário Nacional de Letramento Racial em Ceilândia",
+      "url": "https://www.visitebrasilia.com.br/noticias/jovem-de-expressao-recebe-ii-seminario-nacional-de-letramento-racial-em-ceilandia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T13:26:43.000Z"
+      "publishedAt": "2026-12-11T21:40:48.000Z"
     },
     {
-      "title": "Mais de 8,8 mil beneficiários devem fazer a troca do Cartão Gás no Distrito Federal",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/mais-de-88-mil-beneficiarios-devem-fazer-a-troca-do-cartao-gas-no-df-10122026/",
+      "title": "Piselli Brasília celebra o Natal com jantar inspirado nas tradições da gastronomia italiana",
+      "url": "https://www.visitebrasilia.com.br/noticias/piselli-brasilia-celebra-o-natal-com-jantar-inspirado-nas-tradicoes-da-gastronomia-italiana",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T17:15:26.000Z"
+      "publishedAt": "2026-12-11T21:29:46.000Z"
     },
     {
-      "title": "São Sebastião vai testar 20 ecobueiros para reduzir alagamentos",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/sao-sebastiao-vai-testar-20-ecobueiros-para-reduzir-alagamentos-10122026/",
+      "title": "Similião celebra 100 espetáculos com estreia nacional",
+      "url": "https://www.visitebrasilia.com.br/noticias/similiao-celebra-100-espetaculos-com-estreia-nacional",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T13:37:00.000Z"
+      "publishedAt": "2026-12-11T19:53:59.000Z"
     },
     {
-      "title": "Celina Leão anuncia mudanças na saúde para reduzir tempo de espera",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/celina-leao-anuncia-mudancas-na-regulacao-da-saude-para-reduzir-tempo-de-espera-10122026/",
+      "title": "Rafa Laranja anuncia novo momento e aposta no pagode romântico para encarar um novo ciclo da carreira",
+      "url": "https://www.visitebrasilia.com.br/noticias/rafa-laranja-anuncia-novo-momento-e-aposta-no-pagode-romantico-para-encarar-um-novo-ciclo-da-carreira",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T16:31:11.000Z"
+      "publishedAt": "2026-12-11T17:33:43.000Z"
     },
     {
-      "title": "Conjunto Nacional recebe edição da Recorte BsB neste fim de semana",
-      "url": "https://www.visitebrasilia.com.br/noticias/conjunto-nacional-recebe-edicao-da-recorte-bsb-neste-fim-de-semana",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2026-12-10T21:17:36.000Z"
-    },
-    {
-      "title": "Piano Rock embala o Natal do Brasília Shopping neste sábado (12)",
-      "url": "https://www.visitebrasilia.com.br/noticias/piano-rock-embala-o-natal-do-brasilia-shopping-neste-sabado-12",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2026-12-10T21:15:00.000Z"
-    },
-    {
-      "title": "Clube de Criação de Brasília inicia movimento para fortalecer o mercado criativo da capital",
-      "url": "https://www.visitebrasilia.com.br/noticias/clube-de-criacao-de-brasilia-inicia-movimento-para-fortalecer-o-mercado-criativo-da-capital-2",
+      "title": "Corrida Tardezinha estreia em 2027 com circuito que une esporte, música e entretenimento",
+      "url": "https://www.visitebrasilia.com.br/noticias/corrida-tardezinha-estreia-em-2027-com-circuito-que-une-esporte-musica-e-entretenimento",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T21:13:17.000Z"
+      "publishedAt": "2026-12-11T17:28:59.000Z"
     },
     {
-      "title": "CCBB Brasília promove debates e encontros sobre os desafios do cinema brasileiro",
-      "url": "https://www.visitebrasilia.com.br/noticias/ccbb-brasilia-promove-debates-oficina-e-encontros-com-cineastas-para-discutir-os-desafios-da-formacao-de-publico-da-distribuicao-e-da-exibicao-do-cinema-nacional-voce-gosta-dessa-personalidade",
+      "title": "Palhaço Trevolino leva humor, malabares e mágica ao jardim do CCBB Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/palhaco-trevolino-leva-humor-malabares-e-magica-ao-jardim-do-ccbb-brasilia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-10T21:01:10.000Z"
+      "publishedAt": "2026-12-11T15:38:12.000Z"
+    },
+    {
+      "title": "Borelli inaugura unidade no Taguatinga Shopping com distribuição gratuita de gelatos",
+      "url": "https://www.visitebrasilia.com.br/noticias/borelli-inaugura-unidade-no-taguatinga-shopping-com-distribuicao-gratuita-de-gelatos",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-11T15:35:50.000Z"
+    },
+    {
+      "title": "Brasília recebe lançamento da HQ \"Música Popular em Quadrinhos: Hip Hop\" com sessão de autógrafos",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-recebe-lancamento-da-hq-musica-popular-em-quadrinhos-hip-hop-com-sessao-de-autografos",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-11T15:25:00.000Z"
+    },
+    {
+      "title": "Onde comer nas férias: 27 restaurantes para conhecer em nove destinos brasileiros",
+      "url": "https://www.visitebrasilia.com.br/noticias/onde-comer-nas-ferias-27-restaurantes-para-conhecer-em-nove-destinos-brasileiros",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-11T09:50:54.000Z"
+    },
+    {
+      "title": "Entenda o que muda com o pacote fiscal do governo aprovado em 1º turno na Câmara",
+      "url": "https://noticias.r7.com/brasilia/entenda-o-que-muda-com-o-pacote-fiscal-do-governo-aprovado-em-primeiro-turno-na-camara-11122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-11T05:55:25.536Z"
     }
   ]
 }
