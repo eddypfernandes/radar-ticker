@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:47:20.004Z",
+  "updatedAt": "2026-12-12T11:44:57.882Z",
   "validityHours": 24,
   "items": [
     {
@@ -38,27 +38,6 @@
       "publishedAt": "2026-12-11T15:37:02.000Z"
     },
     {
-      "title": "Polícia faz perícia em apartamento onde menina de 5 anos caiu do 12º andar no DF",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/policia-faz-pericia-em-apartamento-onde-menina-de-5-anos-caiu-do-12-andar-no-df-10122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-10T23:09:20.000Z"
-    },
-    {
-      "title": "Polícia identifica cinco suspeitos de atacar pessoas em situação de rua",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/policia-identifica-cinco-suspeitos-de-atacar-pessoas-em-situacao-de-rua-com-ovos-durante-live-no-df-10122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-10T23:19:40.000Z"
-    },
-    {
-      "title": "Polícia prende dois homens e apreende drogas e arma em distribuidora de Luziânia (GO)",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/policia-prende-dois-homens-e-apreende-drogas-e-arma-em-distribuidora-de-luziania-go-10122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-10T23:31:14.000Z"
-    },
-    {
       "title": "Deputados distritais e secretários do DF são investigados por corrupção e desvio de recursos públicos",
       "url": "https://noticias.r7.com/brasilia/deputados-distritais-e-secretarios-do-df-sao-investigados-por-corrupcao-e-desvio-de-recursos-publicos-11122026/",
       "tipo": "noticia",
@@ -71,6 +50,27 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-11T12:51:31.000Z"
+    },
+    {
+      "title": "Fachin marca julgamento sobre fim da escala 6x1 para segunda-feira",
+      "url": "https://noticias.r7.com/brasilia/fachin-marca-julgamento-sobre-fim-da-escala-6x1-para-segunda-feira-14-11122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-11T14:40:19.466Z"
+    },
+    {
+      "title": "Flávio diz que Moraes ordenou quebra de sigilo de suas filhas de 12 e 14 anos: ‘Atrocidade’",
+      "url": "https://noticias.r7.com/brasilia/flavio-diz-que-moraes-ordenou-quebra-de-sigilo-de-suas-filhas-de-12-e-14-anos-atrocidade-11122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-11T14:15:03.194Z"
+    },
+    {
+      "title": "PGR analisa relatórios da PF para decidir se pede investigação de ministros do STF",
+      "url": "https://noticias.r7.com/brasilia/pgr-analisa-relatorios-da-pf-para-decidir-se-pede-investigacao-de-ministros-do-stf-11122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-11T12:08:22.572Z"
     },
     {
       "title": "Jovem de Expressão recebe II Seminário Nacional de Letramento Racial em Ceilândia",
@@ -129,18 +129,18 @@
       "publishedAt": "2026-12-11T15:25:00.000Z"
     },
     {
-      "title": "Onde comer nas férias: 27 restaurantes para conhecer em nove destinos brasileiros",
-      "url": "https://www.visitebrasilia.com.br/noticias/onde-comer-nas-ferias-27-restaurantes-para-conhecer-em-nove-destinos-brasileiros",
+      "title": "Escala 6x1: entenda a polêmica sobre folgas não remuneradas e se isso afeta seu bolso",
+      "url": "https://noticias.r7.com/brasilia/escala-6x1-entenda-a-polemica-sobre-folgas-nao-remuneradas-e-se-isso-afeta-seu-bolso-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T09:50:54.000Z"
+      "publishedAt": "2026-12-12T05:00:01.000Z"
     },
     {
-      "title": "Entenda o que muda com o pacote fiscal do governo aprovado em 1º turno na Câmara",
-      "url": "https://noticias.r7.com/brasilia/entenda-o-que-muda-com-o-pacote-fiscal-do-governo-aprovado-em-primeiro-turno-na-camara-11122026/",
-      "tipo": "noticia",
+      "title": "Lula deve anunciar novos ministros em live neste sábado; saiba quem são os mais cotados",
+      "url": "https://noticias.r7.com/brasilia/lula-deve-anunciar-novos-ministros-em-live-neste-sabado-saiba-quem-sao-os-mais-cotados-12122026/",
+      "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-11T05:55:25.536Z"
+      "publishedAt": "2026-12-12T05:00:01.000Z"
     }
   ]
 }
