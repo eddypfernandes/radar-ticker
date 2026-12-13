@@ -1,146 +1,111 @@
 {
-  "updatedAt": "2026-12-12T11:44:57.882Z",
+  "updatedAt": "2026-12-13T04:04:43.055Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "PNAB-DF fortalece o fomento à cultura no Distrito Federal e avança para a contratação de projetos culturais",
-      "url": "https://www.visitebrasilia.com.br/noticias/pnab-df-fortalece-o-fomento-a-cultura-no-distrito-federal-e-avanca-para-a-contratacao-de-projetos-culturais",
-      "tipo": "vaga",
-      "urgente": false,
-      "publishedAt": "2026-12-11T15:32:35.000Z"
-    },
-    {
-      "title": "Capital Game Show chega à 2ª edição com 20 dias de games, ciência e tecnologia",
-      "url": "https://www.visitebrasilia.com.br/noticias/capital-game-show-chega-a-2-edicao-com-20-dias-de-games-ciencia-e-tecnologia",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-11T20:16:53.000Z"
-    },
-    {
-      "title": "Cine Drive-In mantém programação com fantasia e ação de 10 a 16 de dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/cine-drive-in-mantem-programacao-com-fantasia-e-acao-de-10-a-16-de-dezembro",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-11T16:29:23.000Z"
-    },
-    {
-      "title": "Bastidores da cultura: iniciativa busca ampliar oportunidades e equidade de gênero em eventos do DF",
-      "url": "https://www.visitebrasilia.com.br/noticias/bastidores-da-cultura-iniciativa-busca-ampliar-oportunidades-e-equidade-de-genero-em-eventos-do-df",
+      "title": "Fragmentos de Sonhos do Menino da Lua faz temporada no CCBB Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/fragmentos-de-sonhos-do-menino-da-lua-faz-temporada-no-ccbb-brasilia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T17:05:11.000Z"
+      "publishedAt": "2026-12-12T21:42:31.000Z"
     },
     {
-      "title": "Black Sheep comemora quatro anos com lançamento do Live Cut, projeto de apoio a bandas do DF",
-      "url": "https://www.visitebrasilia.com.br/noticias/black-sheep-comemora-quatro-anos-com-lancamento-do-live-cut-projeto-de-apoio-a-bandas-do-df",
+      "title": "Livraria Leitura abre calendário de comemorações dos 60 anos com campanha de volta às aulas",
+      "url": "https://www.visitebrasilia.com.br/noticias/livraria-leitura-abre-calendario-de-comemoracoes-dos-60-anos-com-campanha-de-volta-as-aulas",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T15:37:02.000Z"
+      "publishedAt": "2026-12-12T17:30:10.000Z"
     },
     {
-      "title": "Deputados distritais e secretários do DF são investigados por corrupção e desvio de recursos públicos",
-      "url": "https://noticias.r7.com/brasilia/deputados-distritais-e-secretarios-do-df-sao-investigados-por-corrupcao-e-desvio-de-recursos-publicos-11122026/",
+      "title": "Gigio Teixeira esgota ingressos do Country Heroes e transforma Clube do Choro em um faroeste de clássicos do country",
+      "url": "https://www.visitebrasilia.com.br/noticias/gigio-teixeira-esgota-ingressos-do-country-heroes-e-transforma-clube-do-choro-em-um-faroeste-de-classicos-do-country",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T13:06:36.541Z"
+      "publishedAt": "2026-12-12T16:40:25.000Z"
     },
     {
-      "title": "CLDF autoriza GDF a repassar controle acionário do BRB",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/cldf-autoriza-gdf-a-repassar-controle-acionario-do-brb-11122026/",
+      "title": "MOU ÍRAS: comédia absurda inspirada no mito das Moiras chega ao Complexo Cultural de Planaltina",
+      "url": "https://www.visitebrasilia.com.br/noticias/mou-iras-comedia-absurda-inspirada-no-mito-das-moiras-chega-ao-complexo-cultural-de-planaltina",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T12:51:31.000Z"
+      "publishedAt": "2026-12-12T15:44:48.000Z"
     },
     {
-      "title": "Fachin marca julgamento sobre fim da escala 6x1 para segunda-feira",
-      "url": "https://noticias.r7.com/brasilia/fachin-marca-julgamento-sobre-fim-da-escala-6x1-para-segunda-feira-14-11122026/",
+      "title": "Saulo Pinheiro apresenta solo de comédia \"Sapiens\" em Taguatinga no dia 20 de dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/saulo-pinheiro-apresenta-solo-de-comedia-sapiens-em-taguatinga-no-dia-20-de-dezembro",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T14:40:19.466Z"
+      "publishedAt": "2026-12-12T15:19:26.000Z"
     },
     {
-      "title": "Flávio diz que Moraes ordenou quebra de sigilo de suas filhas de 12 e 14 anos: ‘Atrocidade’",
-      "url": "https://noticias.r7.com/brasilia/flavio-diz-que-moraes-ordenou-quebra-de-sigilo-de-suas-filhas-de-12-e-14-anos-atrocidade-11122026/",
+      "title": "Lula diz que quer um governo de coalizão e ‘o mais democrático possível’",
+      "url": "https://noticias.r7.com/brasilia/lula-diz-que-quer-um-governo-de-coalizao-e-o-mais-democratico-possivel-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T14:15:03.194Z"
+      "publishedAt": "2026-12-12T23:47:36.603Z"
     },
     {
-      "title": "PGR analisa relatórios da PF para decidir se pede investigação de ministros do STF",
-      "url": "https://noticias.r7.com/brasilia/pgr-analisa-relatorios-da-pf-para-decidir-se-pede-investigacao-de-ministros-do-stf-11122026/",
+      "title": "Ex-presidente José Sarney é internado para tratar infecção urinária",
+      "url": "https://noticias.r7.com/brasilia/ex-presidente-jose-sarney-e-internado-para-tratar-infeccao-urinaria-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T12:08:22.572Z"
+      "publishedAt": "2026-12-12T20:14:32.955Z"
     },
     {
-      "title": "Jovem de Expressão recebe II Seminário Nacional de Letramento Racial em Ceilândia",
-      "url": "https://www.visitebrasilia.com.br/noticias/jovem-de-expressao-recebe-ii-seminario-nacional-de-letramento-racial-em-ceilandia",
+      "title": "Compras de Natal de última hora exigem atenção contra golpes online",
+      "url": "https://noticias.r7.com/brasilia/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T21:40:48.000Z"
+      "publishedAt": "2026-12-12T19:55:43.088Z"
     },
     {
-      "title": "Piselli Brasília celebra o Natal com jantar inspirado nas tradições da gastronomia italiana",
-      "url": "https://www.visitebrasilia.com.br/noticias/piselli-brasilia-celebra-o-natal-com-jantar-inspirado-nas-tradicoes-da-gastronomia-italiana",
+      "title": "Covid-19 já responde por 58% das mortes por síndromes respiratórias no País",
+      "url": "https://noticias.r7.com/brasilia/covid-19-ja-responde-por-58-das-mortes-por-sindromes-respiratorias-no-pais-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T21:29:46.000Z"
+      "publishedAt": "2026-12-12T18:43:04.890Z"
     },
     {
-      "title": "Similião celebra 100 espetáculos com estreia nacional",
-      "url": "https://www.visitebrasilia.com.br/noticias/similiao-celebra-100-espetaculos-com-estreia-nacional",
+      "title": "Posse de Lula terá operação para receber artistas e até 500 mil pessoas em Brasília",
+      "url": "https://noticias.r7.com/brasilia/posse-de-lula-tera-operacao-para-receber-artistas-e-ate-500-mil-pessoas-em-brasilia-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T19:53:59.000Z"
+      "publishedAt": "2026-12-12T17:13:17.790Z"
     },
     {
-      "title": "Rafa Laranja anuncia novo momento e aposta no pagode romântico para encarar um novo ciclo da carreira",
-      "url": "https://www.visitebrasilia.com.br/noticias/rafa-laranja-anuncia-novo-momento-e-aposta-no-pagode-romantico-para-encarar-um-novo-ciclo-da-carreira",
+      "title": "Janones brinca com clones de Lula e sugere deixar um no Alvorada e outro governando",
+      "url": "https://noticias.r7.com/brasilia/janones-brinca-com-clones-de-lula-e-sugere-deixar-um-no-alvorada-e-outro-governando-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T17:33:43.000Z"
+      "publishedAt": "2026-12-12T16:01:02.931Z"
     },
     {
-      "title": "Corrida Tardezinha estreia em 2027 com circuito que une esporte, música e entretenimento",
-      "url": "https://www.visitebrasilia.com.br/noticias/corrida-tardezinha-estreia-em-2027-com-circuito-que-une-esporte-musica-e-entretenimento",
+      "title": "Zeca Pagodinho, Maria Rita e Geraldo Azevedo e Fafá de Belém estão entre atrações da posse de Lula",
+      "url": "https://noticias.r7.com/brasilia/zeca-pagodinho-maria-rita-e-geraldo-azevedo-e-fafa-de-belem-estao-entre-atracoes-da-posse-de-lula-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T17:28:59.000Z"
+      "publishedAt": "2026-12-12T15:50:57.911Z"
     },
     {
-      "title": "Palhaço Trevolino leva humor, malabares e mágica ao jardim do CCBB Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/palhaco-trevolino-leva-humor-malabares-e-magica-ao-jardim-do-ccbb-brasilia",
+      "title": "AGU pede ao STF que mantenha regras sobre dois dias de descanso semanal",
+      "url": "https://noticias.r7.com/brasilia/agu-pede-ao-stf-que-mantenha-regras-sobre-dois-dias-de-descanso-semanal-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T15:38:12.000Z"
+      "publishedAt": "2026-12-12T15:33:30.418Z"
     },
     {
-      "title": "Borelli inaugura unidade no Taguatinga Shopping com distribuição gratuita de gelatos",
-      "url": "https://www.visitebrasilia.com.br/noticias/borelli-inaugura-unidade-no-taguatinga-shopping-com-distribuicao-gratuita-de-gelatos",
+      "title": "Entenda o que muda com o pacote de ajuste fiscal",
+      "url": "https://noticias.r7.com/brasilia/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T15:35:50.000Z"
+      "publishedAt": "2026-12-12T15:04:14.282Z"
     },
     {
-      "title": "Brasília recebe lançamento da HQ \"Música Popular em Quadrinhos: Hip Hop\" com sessão de autógrafos",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-recebe-lancamento-da-hq-musica-popular-em-quadrinhos-hip-hop-com-sessao-de-autografos",
+      "title": "Oito em cada dez pessoas das classes mais pobres usam o celular como ferramenta de trabalho",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/oito-em-cada-dez-pessoas-das-classes-mais-pobres-usam-o-celular-como-ferramenta-de-trabalho-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-11T15:25:00.000Z"
-    },
-    {
-      "title": "Escala 6x1: entenda a polêmica sobre folgas não remuneradas e se isso afeta seu bolso",
-      "url": "https://noticias.r7.com/brasilia/escala-6x1-entenda-a-polemica-sobre-folgas-nao-remuneradas-e-se-isso-afeta-seu-bolso-12122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-12T05:00:01.000Z"
-    },
-    {
-      "title": "Lula deve anunciar novos ministros em live neste sábado; saiba quem são os mais cotados",
-      "url": "https://noticias.r7.com/brasilia/lula-deve-anunciar-novos-ministros-em-live-neste-sabado-saiba-quem-sao-os-mais-cotados-12122026/",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2026-12-12T05:00:01.000Z"
+      "publishedAt": "2026-12-12T18:00:00.000Z"
     }
   ]
 }
