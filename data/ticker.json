@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-12-13T04:04:43.055Z",
+  "updatedAt": "2026-12-13T19:24:26.950Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "6ª Feira Dead Rabbit de Quadrinhos: 19 e 20 de dezembro no Espaço Cultural Renato Russo",
+      "url": "https://www.visitebrasilia.com.br/noticias/6-feira-dead-rabbit-de-quadrinhos-19-e-20-de-dezembro-no-espaco-cultural-renato-russo",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-13T16:46:48.000Z"
+    },
+    {
+      "title": "Brasília Museu Aberto 2026 transforma o Museu Nacional da República em um grande espaço de arte e luz",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-museu-aberto-2026-transforma-o-museu-nacional-da-republica-em-um-grande-espaco-de-arte-e-luz",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-13T16:42:01.000Z"
+    },
+    {
+      "title": "Biblioteca Demonstrativa promove oficina gratuita de iniciação musical para crianças em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/biblioteca-demonstrativa-promove-oficina-gratuita-de-iniciacao-musical-para-criancas-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-13T14:53:22.000Z"
+    },
     {
       "title": "Fragmentos de Sonhos do Menino da Lua faz temporada no CCBB Brasília",
       "url": "https://www.visitebrasilia.com.br/noticias/fragmentos-de-sonhos-do-menino-da-lua-faz-temporada-no-ccbb-brasilia",
@@ -10,102 +31,81 @@
       "publishedAt": "2026-12-12T21:42:31.000Z"
     },
     {
-      "title": "Livraria Leitura abre calendário de comemorações dos 60 anos com campanha de volta às aulas",
-      "url": "https://www.visitebrasilia.com.br/noticias/livraria-leitura-abre-calendario-de-comemoracoes-dos-60-anos-com-campanha-de-volta-as-aulas",
+      "title": "PT define líder na Câmara, e Lula terá de substituir Pimenta e Randolfe",
+      "url": "https://noticias.r7.com/brasilia/pt-define-lider-na-camara-e-lula-tera-de-substituir-pimenta-e-randolfe-13122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-12T17:30:10.000Z"
+      "publishedAt": "2026-12-13T11:03:37.109Z"
     },
     {
-      "title": "Gigio Teixeira esgota ingressos do Country Heroes e transforma Clube do Choro em um faroeste de clássicos do country",
-      "url": "https://www.visitebrasilia.com.br/noticias/gigio-teixeira-esgota-ingressos-do-country-heroes-e-transforma-clube-do-choro-em-um-faroeste-de-classicos-do-country",
+      "title": "Cadeira vazia no STF expõe impasse por representatividade",
+      "url": "https://noticias.r7.com/brasilia/cadeira-vazia-no-stf-expoe-impasse-entre-lula-congresso-e-disputa-por-representatividade-13122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-12T16:40:25.000Z"
+      "publishedAt": "2026-12-13T05:00:00.000Z"
     },
     {
-      "title": "MOU ÍRAS: comédia absurda inspirada no mito das Moiras chega ao Complexo Cultural de Planaltina",
-      "url": "https://www.visitebrasilia.com.br/noticias/mou-iras-comedia-absurda-inspirada-no-mito-das-moiras-chega-ao-complexo-cultural-de-planaltina",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-12T15:44:48.000Z"
-    },
-    {
-      "title": "Saulo Pinheiro apresenta solo de comédia \"Sapiens\" em Taguatinga no dia 20 de dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/saulo-pinheiro-apresenta-solo-de-comedia-sapiens-em-taguatinga-no-dia-20-de-dezembro",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-12T15:19:26.000Z"
-    },
-    {
-      "title": "Lula diz que quer um governo de coalizão e ‘o mais democrático possível’",
-      "url": "https://noticias.r7.com/brasilia/lula-diz-que-quer-um-governo-de-coalizao-e-o-mais-democratico-possivel-12122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-12T23:47:36.603Z"
-    },
-    {
-      "title": "Ex-presidente José Sarney é internado para tratar infecção urinária",
+      "title": "Ajuste fiscal pode render R$ 12,4 bilhões a menos em 2027",
       "url": "https://noticias.r7.com/brasilia/ex-presidente-jose-sarney-e-internado-para-tratar-infeccao-urinaria-12122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-12T20:14:32.955Z"
     },
     {
-      "title": "Compras de Natal de última hora exigem atenção contra golpes online",
-      "url": "https://noticias.r7.com/brasilia/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online-12122026/",
+      "title": "Gilmar Mendes diz que cabe ao plenário decidir sobre afastamento de diretores da PF",
+      "url": "https://noticias.r7.com/brasilia/gilmar-mendes-diz-que-cabe-ao-plenario-do-stf-decidir-sobre-afastamento-de-diretores-da-pf-12122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-12T19:55:43.088Z"
+      "publishedAt": "2026-12-13T00:00:46.253Z"
     },
     {
-      "title": "Covid-19 já responde por 58% das mortes por síndromes respiratórias no País",
-      "url": "https://noticias.r7.com/brasilia/covid-19-ja-responde-por-58-das-mortes-por-sindromes-respiratorias-no-pais-12122026/",
+      "title": "Como será a posse de Lula: data, horários, cerimônia, subida da rampa e shows",
+      "url": "https://noticias.r7.com/brasilia/como-sera-a-posse-de-lula-data-horarios-cerimonia-subida-da-rampa-e-shows-13122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-12T18:43:04.890Z"
+      "publishedAt": "2026-12-13T18:03:41.567Z"
     },
     {
-      "title": "Posse de Lula terá operação para receber artistas e até 500 mil pessoas em Brasília",
-      "url": "https://noticias.r7.com/brasilia/posse-de-lula-tera-operacao-para-receber-artistas-e-ate-500-mil-pessoas-em-brasilia-12122026/",
+      "title": "Nos EUA, Valdemar se reúne com Flávio e Eduardo Bolsonaro para discutir reorganização do PL",
+      "url": "https://noticias.r7.com/brasilia/nos-eua-valdemar-se-reune-com-flavio-e-eduardo-bolsonaro-para-discutir-reorganizacao-do-pl-13122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-12T17:13:17.790Z"
+      "publishedAt": "2026-12-13T17:01:04.209Z"
     },
     {
-      "title": "Janones brinca com clones de Lula e sugere deixar um no Alvorada e outro governando",
-      "url": "https://noticias.r7.com/brasilia/janones-brinca-com-clones-de-lula-e-sugere-deixar-um-no-alvorada-e-outro-governando-12122026/",
+      "title": "Em post nas redes, Lula volta a defender multilateralismo",
+      "url": "https://noticias.r7.com/brasilia/em-post-nas-redes-lula-volta-a-defender-multilateralismo-13122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-12T16:01:02.931Z"
+      "publishedAt": "2026-12-13T16:02:01.654Z"
     },
     {
-      "title": "Zeca Pagodinho, Maria Rita e Geraldo Azevedo e Fafá de Belém estão entre atrações da posse de Lula",
-      "url": "https://noticias.r7.com/brasilia/zeca-pagodinho-maria-rita-e-geraldo-azevedo-e-fafa-de-belem-estao-entre-atracoes-da-posse-de-lula-12122026/",
+      "title": "Lula vai ao G20, nos EUA, e deve se reunir com líderes da China, Canadá e México",
+      "url": "https://noticias.r7.com/brasilia/lula-vai-o-g20-nos-eua-e-deve-se-reunir-com-lideres-da-china-canada-e-mexico-13122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-12T15:50:57.911Z"
+      "publishedAt": "2026-12-13T15:02:08.428Z"
     },
     {
-      "title": "AGU pede ao STF que mantenha regras sobre dois dias de descanso semanal",
-      "url": "https://noticias.r7.com/brasilia/agu-pede-ao-stf-que-mantenha-regras-sobre-dois-dias-de-descanso-semanal-12122026/",
+      "title": "Eisenkot vai propor criação de uma comissão para investigar o ‘massacre’ de 7 de outubro",
+      "url": "https://noticias.r7.com/internacional/eisenkot-vai-propor-criacao-de-uma-comissao-para-investigar-o-massacre-de-7-de-outubro-13122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-12T15:33:30.418Z"
+      "publishedAt": "2026-12-13T17:57:08.361Z"
     },
     {
-      "title": "Entenda o que muda com o pacote de ajuste fiscal",
-      "url": "https://noticias.r7.com/brasilia/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal-12122026/",
+      "title": "Governo lança nova Política das Mulheres nesta semana com foco em sistema único",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/governo-lanca-nova-politica-das-mulheres-nesta-semana-com-foco-em-sistema-unico-13122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-12T15:04:14.282Z"
+      "publishedAt": "2026-12-13T12:00:00.000Z"
     },
     {
-      "title": "Oito em cada dez pessoas das classes mais pobres usam o celular como ferramenta de trabalho",
-      "url": "https://noticias.r7.com/prisma/r7-planalto/oito-em-cada-dez-pessoas-das-classes-mais-pobres-usam-o-celular-como-ferramenta-de-trabalho-12122026/",
+      "title": "Dívidas com juros altos, IPVA e IPTU: veja como organizar as contas para começar o ano sem sufoco",
+      "url": "https://noticias.r7.com/economia/13-salario-veja-como-organizar-as-contas-para-comecar-o-ano-sem-sufoco-13122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-12T18:00:00.000Z"
+      "publishedAt": "2026-12-13T11:42:21.591Z"
     }
   ]
 }
