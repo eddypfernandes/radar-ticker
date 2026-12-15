@@ -1,132 +1,146 @@
 {
-  "updatedAt": "2026-12-14T08:41:55.511Z",
+  "updatedAt": "2026-12-15T06:20:04.159Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Bruno & Marrone celebram 40 anos de carreira com turnê inédita; Grupo R2 assina produção local do show em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/bruno-marrone-celebram-40-anos-de-carreira-com-turne-inedita-grupo-r2-assina-producao-local-do-show-em-brasilia",
+      "title": "Exposição reúne arte e memória da campanha por uma ministra negra no STF",
+      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-reune-arte-e-memoria-da-campanha-por-uma-ministra-negra-no-stf",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-13T19:26:00.000Z"
+      "publishedAt": "2026-12-14T23:17:05.000Z"
     },
     {
-      "title": "Feira Motim leva arte impressa e presentes autorais ao Natal do Casapark",
-      "url": "https://www.visitebrasilia.com.br/noticias/feira-motim-leva-arte-impressa-e-presentes-autorais-ao-natal-do-casapark",
-      "tipo": "noticia",
+      "title": "Clube do Choro recebe Renata Jambeiro nesta terça (15/12) com show inspirado no axé anos 90",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-recebe-renata-jambeiro-nesta-terca-15-12-com-show-inspirado-no-axe-anos-90",
+      "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-13T21:14:03.000Z"
+      "publishedAt": "2026-12-14T19:58:04.000Z"
     },
     {
-      "title": "Skate Sound System celebra 18 anos de trajetória com ocupação cultural no centro de Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/skate-sound-system-celebra-18-anos-de-trajetoria-com-ocupacao-cultural-no-centro-de-brasilia",
-      "tipo": "noticia",
+      "title": "Pabllo Vittar faz show em Brasília",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/pabllo-vittar-faz-show-em-brasilia-15331824.ghtml",
+      "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-13T20:36:41.000Z"
+      "publishedAt": "2026-12-14T09:41:37.000Z"
     },
     {
-      "title": "Seun Kuti e Mayra Andrade se unem em turnê pelo Brasil em 2027",
-      "url": "https://www.visitebrasilia.com.br/noticias/seun-kuti-e-mayra-andrade-se-unem-em-turne-pelo-brasil-em-2027",
+      "title": "Biblioteca Demonstrativa recebe exibição do documentário \"Encruzilhada Sonora\", sobre a cena musical independente do DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/biblioteca-demonstrativa-recebe-exibicao-do-documentario-encruzilhada-sonora-sobre-a-cena-musical-independente-do-df",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-13T19:59:02.000Z"
+      "publishedAt": "2026-12-14T15:28:44.000Z"
     },
     {
-      "title": "6ª Feira Dead Rabbit de Quadrinhos: 19 e 20 de dezembro no Espaço Cultural Renato Russo",
-      "url": "https://www.visitebrasilia.com.br/noticias/6-feira-dead-rabbit-de-quadrinhos-19-e-20-de-dezembro-no-espaco-cultural-renato-russo",
+      "title": "Polícia Civil do DF prende 64 pessoas em operação contra célula do PCC em Brasília",
+      "url": "https://www.r7.com/tudo-do-r7/policia-civil-do-df-prende-64-pessoas-em-operacao-contra-celula-do-pcc-em-brasilia-14122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-13T16:46:48.000Z"
+      "publishedAt": "2026-12-14T14:42:01.094Z"
     },
     {
-      "title": "PT define líder na Câmara, e Lula terá de substituir Pimenta e Randolfe",
-      "url": "https://noticias.r7.com/brasilia/pt-define-lider-na-camara-e-lula-tera-de-substituir-pimenta-e-randolfe-13122026/",
+      "title": "Câmara do DF aprova projeto que cria tornozeleira eletrônica rosa para agressores de mulheres",
+      "url": "https://noticias.r7.com/brasilia/camara-do-df-aprova-projeto-que-cria-tornozeleira-eletronica-rosa-para-agressores-de-mulheres-15122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-13T11:03:37.109Z"
+      "publishedAt": "2026-12-15T01:33:13.340Z"
     },
     {
-      "title": "Orçamento, vetos e supersalários marcam reta final do Congresso antes do recesso",
-      "url": "https://noticias.r7.com/brasilia/orcamento-vetos-e-supersalarios-marcam-reta-final-do-congresso-antes-do-recesso-14122026/",
+      "title": "Plano Piloto é campeão da Copa Brasília de Futsal",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/plano-piloto-e-campeao-da-copa-brasilia-de-futsal-15333456.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-14T05:00:00.000Z"
+      "publishedAt": "2026-12-14T17:19:20.000Z"
     },
     {
-      "title": "Endividamento cresce, mas inadimplência cai ao menor nível; entenda a diferença",
-      "url": "https://noticias.r7.com/brasilia/endividamento-cresce-mas-inadimplencia-cai-ao-menor-nivel-entenda-a-diferenca-14122026/",
+      "title": "Movimento de passageiros em voos internacionais cresce 7,2%; veja o que planejar para as férias",
+      "url": "https://www.visitebrasilia.com.br/noticias/movimento-de-passageiros-em-voos-internacionais-cresce-7-2-veja-o-que-planejar-para-as-ferias-2",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-14T05:00:00.000Z"
+      "publishedAt": "2026-12-15T02:36:38.000Z"
     },
     {
-      "title": "Brasília Museu Aberto 2026 transforma o Museu Nacional da República em um grande espaço de arte e luz",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-museu-aberto-2026-transforma-o-museu-nacional-da-republica-em-um-grande-espaco-de-arte-e-luz",
+      "title": "Kopenhagen do Boulevard Shopping inicia nova fase com investimento, inovação e diversidade",
+      "url": "https://www.visitebrasilia.com.br/noticias/kopenhagen-do-boulevard-shopping-inicia-nova-fase-com-investimento-inovacao-e-diversidade",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-13T16:42:01.000Z"
+      "publishedAt": "2026-12-14T23:13:00.000Z"
     },
     {
-      "title": "Biblioteca Demonstrativa promove oficina gratuita de iniciação musical para crianças em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/biblioteca-demonstrativa-promove-oficina-gratuita-de-iniciacao-musical-para-criancas-em-brasilia",
+      "title": "Moraes e Cármen acompanham Dino, e STF tem 3 a 0 para manter início da jornada 5x2",
+      "url": "https://noticias.r7.com/brasilia/stf-inicia-julgamento-da-escala-5x2-com-votos-de-ministros-15122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-13T14:53:22.000Z"
+      "publishedAt": "2026-12-14T17:47:13.607Z"
     },
     {
-      "title": "Lula desembarca em Miami, nos EUA, para participar do G20",
-      "url": "https://noticias.r7.com/brasilia/lula-desembarca-em-miami-nos-eua-para-participar-do-g20-13122026/",
-      "tipo": "noticia",
+      "title": "Governo pretende enviar hoje ao Congresso projeto contra supersalários, diz Durigan",
+      "url": "https://noticias.r7.com/brasilia/governo-pretende-enviar-hoje-ao-congresso-projeto-contra-supersalarios-diz-durigan-14122026/",
+      "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-13T23:20:48.743Z"
+      "publishedAt": "2026-12-14T15:28:56.043Z"
     },
     {
-      "title": "STF terá semana decisiva sobre escala 5x2 após PGR pedir adiamento e Lula reclamar",
-      "url": "https://noticias.r7.com/brasilia/stf-tera-semana-decisiva-sobre-escala-5x2-e-atuacao-de-policiais-em-gabinetes-14122026/",
-      "tipo": "noticia",
+      "title": "Panetone de chocolate ou frutas: chef ensina receita artesanal para fazer em casa",
+      "url": "https://noticias.r7.com/brasilia/agro-record/video/panetone-de-chocolate-ou-frutas-chef-ensina-receita-artesanal-para-fazer-em-casa-14122026/",
+      "tipo": "dica",
       "urgente": false,
-      "publishedAt": "2026-12-13T20:50:47.092Z"
+      "publishedAt": "2026-12-14T13:54:20.000Z"
     },
     {
-      "title": "Dino defende que início da escala 5x2 seja mantido na próxima quarta-feira",
-      "url": "https://noticias.r7.com/brasilia/dino-defende-que-inicio-da-escala-5x2-seja-mantido-na-proxima-quarta-feira-13122026/",
+      "title": "Clube do Choro de Brasília celebra os sábados de dezembro com Feijoada e Samba",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-celebra-os-sabados-de-dezembro-com-feijoada-e-samba",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-13T21:27:59.136Z"
+      "publishedAt": "2026-12-14T23:00:22.000Z"
     },
     {
-      "title": "PL em Minas apresenta lista com 22 sugestões a Cleitinho",
-      "url": "https://noticias.r7.com/brasilia/pl-em-minas-apresenta-lista-com-22-sugestoes-a-cleitinho-13122026/",
+      "title": "Grupo Tauá celebra 40 anos com cupom de R$ 500 no Tauá Resort Alexânia",
+      "url": "https://www.visitebrasilia.com.br/noticias/grupo-taua-celebra-40-anos-com-cupom-de-r-500-no-taua-resort-alexania",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-13T18:00:00.000Z"
+      "publishedAt": "2026-12-14T19:59:03.000Z"
     },
     {
-      "title": "Como será a posse de Lula: data, horários, cerimônia, subida da rampa e shows",
-      "url": "https://noticias.r7.com/brasilia/como-sera-a-posse-de-lula-data-horarios-cerimonia-subida-da-rampa-e-shows-13122026/",
+      "title": "Dom Francisco celebra Natal e Réveillon com cardápios especiais nas duas unidades",
+      "url": "https://www.visitebrasilia.com.br/noticias/dom-francisco-celebra-natal-e-reveillon-com-cardapios-especiais-nas-duas-unidades",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-13T18:03:41.567Z"
+      "publishedAt": "2026-12-14T19:56:56.000Z"
     },
     {
-      "title": "Nos EUA, Valdemar se reúne com Flávio e Eduardo Bolsonaro para discutir reorganização do PL",
-      "url": "https://noticias.r7.com/brasilia/nos-eua-valdemar-se-reune-com-flavio-e-eduardo-bolsonaro-para-discutir-reorganizacao-do-pl-13122026/",
+      "title": "Gastronomia afetiva e praticidade marcam o fim de ano do Tarumã",
+      "url": "https://www.visitebrasilia.com.br/noticias/gastronomia-afetiva-e-praticidade-marcam-o-fim-de-ano-do-taruma",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-13T17:01:04.209Z"
+      "publishedAt": "2026-12-14T19:53:12.000Z"
     },
     {
-      "title": "O apoio que Kassab quer receber de Motta em 2029",
-      "url": "https://noticias.r7.com/prisma/r7-planalto/o-apoio-que-kassab-quer-receber-de-motta-em-2029-14122026/",
+      "title": "Rodrigo Teaser retorna a Brasília com Tributo ao Rei do Pop em 18 de dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/rodrigo-teaser-retorna-a-brasilia-com-tributo-ao-rei-do-pop-em-18-de-dezembro",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-14T05:00:00.000Z"
+      "publishedAt": "2026-12-14T17:16:59.000Z"
     },
     {
-      "title": "Eisenkot vai propor criação de uma comissão para investigar o ‘massacre’ de 7 de outubro",
-      "url": "https://noticias.r7.com/internacional/eisenkot-vai-propor-criacao-de-uma-comissao-para-investigar-o-massacre-de-7-de-outubro-13122026/",
+      "title": "LATAM inicia venda de passagens para nova rota direta entre Brasília e Jericoacoara",
+      "url": "https://www.visitebrasilia.com.br/noticias/latam-inicia-venda-de-passagens-para-nova-rota-direta-entre-brasilia-e-jericoacoara",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-13T17:57:08.361Z"
+      "publishedAt": "2026-12-14T17:01:30.000Z"
+    },
+    {
+      "title": "Ministério do Turismo assina três acordos de cooperação técnica para fortalecer trilhas, observação de vida silvestre e economia criativa",
+      "url": "https://www.visitebrasilia.com.br/noticias/ministerio-do-turismo-assina-tres-acordos-de-cooperacao-tecnica-para-fortalecer-trilhas-observacao-de-vida-silvestre-e-economia-criativa",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-14T16:57:26.000Z"
+    },
+    {
+      "title": "Das cadernetas à literatura: historiador e poeta Deusdedith Rocha Jr. lança Versos sobre Versos",
+      "url": "https://www.visitebrasilia.com.br/noticias/das-cadernetas-a-literatura-historiador-e-poeta-deusdedith-rocha-jr-lanca-versos-sobre-versos",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-14T16:19:04.000Z"
     }
   ]
 }
