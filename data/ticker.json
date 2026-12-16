@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-16T02:33:14.879Z",
+  "updatedAt": "2026-12-16T14:03:35.721Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Buson libera R$ 100 mil em cupons de desconto para viagens de ônibus durante as férias de verão",
+      "url": "https://www.visitebrasilia.com.br/noticias/buson-libera-r-100-mil-em-cupons-de-desconto-para-viagens-de-onibus-durante-as-ferias-de-verao",
+      "tipo": "oferta",
+      "urgente": false,
+      "publishedAt": "2026-12-16T13:29:39.000Z"
+    },
+    {
+      "title": "Igor Guimarães apresenta novo espetáculo de humor nesta sexta-feira em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/igor-guimaraes-apresenta-novo-espetaculo-de-humor-nesta-sexta-feira-em-brasilia",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-16T13:09:03.000Z"
+    },
     {
       "title": "Milton Guedes volta ao Clube do Choro de Brasília com o show 'Milton Guedes Pra Dançar' neste sábado (19)",
       "url": "https://www.visitebrasilia.com.br/noticias/milton-guedes-volta-ao-clube-do-choro-de-brasilia-com-o-show-milton-guedes-pra-dancar-neste-sabado-19",
@@ -24,6 +38,62 @@
       "publishedAt": "2026-12-15T16:11:07.000Z"
     },
     {
+      "title": "Homem é morto a facadas em posto de combustíveis em Planaltina de Goiás",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/homem-e-morto-a-facadas-em-posto-de-combustiveis-em-planaltina-de-goias-15122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-15T17:41:01.000Z"
+    },
+    {
+      "title": "Árvore cai sobre carro no Gama e moradora estima prejuízo de R$ 7 mil",
+      "url": "https://noticias.r7.com//brasilia/cidade-alerta-df/video/arvore-cai-sobre-carro-no-gama-e-moradora-estima-prejuizo-de-r-7-mil-16122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-16T12:24:46.000Z"
+    },
+    {
+      "title": "Temporal arranca telhados em Vicente Pires e provoca alagamentos no DF",
+      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/temporal-arranca-telhados-em-vicente-pires-e-provoca-alagamentos-no-df-16122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-16T12:14:14.000Z"
+    },
+    {
+      "title": "Moradores denunciam lixão irregular no Recanto das Emas",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/moradores-denunciam-lixao-irregular-e-abandono-de-area-verde-no-recanto-das-emas-df-15122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-15T18:05:09.000Z"
+    },
+    {
+      "title": "Casos de Covid-19 aumentam no Distrito Federal e ultrapassam 5 mil em 2026",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/casos-de-covid-19-aumentam-no-distrito-federal-e-ultrapassam-5-mil-em-2026-16122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-16T13:58:19.000Z"
+    },
+    {
+      "title": "FIA — Festival Integrado de Artes",
+      "url": "https://www.agendaculturalbrasilia.art.br/fia-festival-integrado-de-artes/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-15T15:32:22.000Z"
+    },
+    {
+      "title": "Preços de hortaliças e verduras caem em novembro",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/precos-de-hortalicas-e-verduras-caem-em-novembro-15338606.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-16T11:31:46.000Z"
+    },
+    {
+      "title": "Copa Feminina chega a 1 milhão de ingressos vendidos",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/copa-feminina-chega-a-1-milhao-de-ingressos-vendidos-15336136.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-15T14:59:08.000Z"
+    },
+    {
       "title": "'Deu a Louca na I.A.': grupo G7 faz últimas sessões do espetáculo em Brasília",
       "url": "https://www.visitebrasilia.com.br/noticias/deu-a-louca-na-i-a-grupo-g7-faz-ultimas-sessoes-do-espetaculo-em-brasilia",
       "tipo": "evento",
@@ -38,55 +108,6 @@
       "publishedAt": "2026-12-15T15:43:22.000Z"
     },
     {
-      "title": "Chuva danifica ruas, rompe rede de esgoto e alaga casas no Pôr do Sol (DF)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/chuva-danifica-ruas-rompe-rede-de-esgoto-e-alaga-casas-no-por-do-sol-df-15122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T15:32:00.000Z"
-    },
-    {
-      "title": "Tamanduá-mirim é resgatado no quintal de casa no Guará 2 (DF) e devolvido à natureza",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/tamandua-mirim-e-resgatado-no-quintal-de-casa-no-guara-2-df-e-devolvido-a-natureza-15122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T15:26:37.000Z"
-    },
-    {
-      "title": "Botijão de gás pode ficar até R$ 9 mais caro no DF a partir desta terça-feira",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/botijao-de-gas-pode-ficar-ate-r-9-mais-caro-no-df-a-partir-desta-terca-feira-15122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T15:22:42.000Z"
-    },
-    {
-      "title": "Nota Legal: GDF conclui pagamento de créditos e abre novo prazo para abatimento de impostos",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/nota-legal-gdf-conclui-pagamento-de-creditos-e-abre-novo-prazo-para-abatimento-de-impostos-15122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T15:03:38.000Z"
-    },
-    {
-      "title": "Caso Master: Ibaneis é alvo de busca e apreensão em nova fase da Compliance Zero",
-      "url": "https://noticias.r7.com/brasilia/caso-master-ibaneis-e-alvo-de-busca-e-apreensao-em-nova-fase-de-compliance-zero-15122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T13:53:49.784Z"
-    },
-    {
-      "title": "Copa Feminina chega a 1 milhão de ingressos vendidos",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/copa-feminina-chega-a-1-milhao-de-ingressos-vendidos-15336136.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T14:59:08.000Z"
-    },
-    {
-      "title": "Forte temporal atinge o Distrito Federal e traz prejuízos",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/forte-temporal-atinge-o-distrito-federal-e-traz-prejuizos-15335358.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T11:42:18.000Z"
-    },
-    {
       "title": "Orquestra de Bandolins de Brasília encerra projeto dos 200 anos do instrumento no Brasil com apresentações no DF",
       "url": "https://www.visitebrasilia.com.br/noticias/orquestra-de-bandolins-de-brasilia-encerra-projeto-dos-200-anos-do-instrumento-no-brasil-com-apresentacoes-no-df",
       "tipo": "noticia",
@@ -94,53 +115,32 @@
       "publishedAt": "2026-12-15T15:44:19.000Z"
     },
     {
-      "title": "Clientes jovens impulsionam setores de festivais e hotéis",
-      "url": "https://www.visitebrasilia.com.br/noticias/clientes-jovens-impulsionam-setores-de-festivais-e-hoteis",
+      "title": "Governadora Celina Leão negocia futuro do BRB no Ministério da Fazenda",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/governadora-celina-leao-negocia-futuro-do-brb-no-ministerio-da-fazenda-16122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T02:13:05.000Z"
+      "publishedAt": "2026-12-16T13:51:27.000Z"
     },
     {
-      "title": "Grupo R2 celebra um 2026 de grandes encontros, projetos especiais e expansão nacional",
-      "url": "https://www.visitebrasilia.com.br/noticias/grupo-r2-celebra-um-2026-de-grandes-encontros-projetos-especiais-e-expansao-nacional",
+      "title": "Gás de cozinha pode ficar até R$ 9 mais caro no DF",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/gas-de-cozinha-pode-ficar-ate-r-9-mais-caro-no-df-16122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-15T22:12:05.000Z"
+      "publishedAt": "2026-12-16T13:01:26.000Z"
     },
     {
-      "title": "ONÍRICA aproxima moda, arte e diversidade em experiência imersiva",
-      "url": "https://www.visitebrasilia.com.br/noticias/onirica-aproxima-moda-arte-e-diversidade-em-experiencia-imersiva",
+      "title": "Cinema livre em debate: minicurso gratuito reúne especialistas para discutir curadoria e difusão audiovisual",
+      "url": "https://www.visitebrasilia.com.br/noticias/cinema-livre-em-debate-minicurso-gratuito-reune-especialistas-para-discutir-curadoria-e-difusao-audiovisual",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-15T20:45:53.000Z"
+      "publishedAt": "2026-12-16T13:02:52.000Z"
     },
     {
-      "title": "Férias em Brasília: confira cinco locais para praticar corrida ao ar livre e dicas para começar",
-      "url": "https://www.visitebrasilia.com.br/noticias/ferias-em-brasilia-confira-cinco-locais-para-praticar-corrida-ao-ar-livre-e-dicas-para-comecar",
+      "title": "Caminhos de Luz transforma Brazlândia em destino natalino gratuito até 3 de janeiro",
+      "url": "https://www.visitebrasilia.com.br/noticias/caminhos-de-luz-transforma-brazlandia-em-destino-natalino-gratuito-ate-3-de-janeiro",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-15T20:44:49.000Z"
-    },
-    {
-      "title": "Dandara Ferreira, diretora do documentário \"Anatomia do Caos\", recebe a Medalha de Mérito Oswaldo Cruz do Ministério da Saúde",
-      "url": "https://www.visitebrasilia.com.br/noticias/dandara-ferreira-diretora-do-documentario-anatomia-do-caos-recebe-a-medalha-de-merito-oswaldo-cruz-do-ministerio-da-saude",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T16:08:15.000Z"
-    },
-    {
-      "title": "EXPOMKT Brasília reúne protagonistas da comunicação para celebrar o ano e lançar rede gratuita",
-      "url": "https://www.visitebrasilia.com.br/noticias/expomkt-brasilia-reune-protagonistas-da-comunicacao-para-celebrar-o-ano-e-lancar-rede-gratuita",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T16:03:20.000Z"
-    },
-    {
-      "title": "Cantucci Osteria recebe encomendas para o Natal com cardápio especial de pratos e acompanhamentos",
-      "url": "https://www.visitebrasilia.com.br/noticias/cantucci-osteria-recebe-encomendas-para-o-natal-com-cardapio-especial-de-pratos-e-acompanhamentos",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T16:01:43.000Z"
+      "publishedAt": "2026-12-16T12:57:06.000Z"
     }
   ]
 }
