@@ -1,48 +1,34 @@
 {
-  "updatedAt": "2026-12-16T14:03:35.721Z",
+  "updatedAt": "2026-12-16T22:17:15.850Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Exposição \"Monumentais\" celebra Brasília com nova maquete do Congresso e livro sobre a construção da capital",
+      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-monumentais-celebra-brasilia-com-nova-maquete-do-congresso-e-livro-sobre-a-construcao-da-capital",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-16T20:55:54.000Z"
+    },
+    {
+      "title": "Exposição gratuita sobre Tchaikovsky encerra programação com música clássica ao vivo no Parque da Cidade",
+      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-gratuita-sobre-tchaikovsky-encerra-programacao-com-musica-classica-ao-vivo-no-parque-da-cidade",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-16T18:23:13.000Z"
+    },
+    {
+      "title": "Embratur e Instituto Federal de Brasília firmam parceria para integrar pesquisa e inovação à promoção internacional do Brasil",
+      "url": "https://www.visitebrasilia.com.br/noticias/embratur-e-instituto-federal-de-brasilia-firmam-parceria-para-integrar-pesquisa-e-inovacao-a-promocao-internacional-do-brasil",
+      "tipo": "oferta",
+      "urgente": false,
+      "publishedAt": "2026-12-16T16:32:45.000Z"
+    },
     {
       "title": "Buson libera R$ 100 mil em cupons de desconto para viagens de ônibus durante as férias de verão",
       "url": "https://www.visitebrasilia.com.br/noticias/buson-libera-r-100-mil-em-cupons-de-desconto-para-viagens-de-onibus-durante-as-ferias-de-verao",
       "tipo": "oferta",
       "urgente": false,
       "publishedAt": "2026-12-16T13:29:39.000Z"
-    },
-    {
-      "title": "Igor Guimarães apresenta novo espetáculo de humor nesta sexta-feira em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/igor-guimaraes-apresenta-novo-espetaculo-de-humor-nesta-sexta-feira-em-brasilia",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-16T13:09:03.000Z"
-    },
-    {
-      "title": "Milton Guedes volta ao Clube do Choro de Brasília com o show 'Milton Guedes Pra Dançar' neste sábado (19)",
-      "url": "https://www.visitebrasilia.com.br/noticias/milton-guedes-volta-ao-clube-do-choro-de-brasilia-com-o-show-milton-guedes-pra-dancar-neste-sabado-19",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-15T20:41:41.000Z"
-    },
-    {
-      "title": "Exposição \"Eu me maquio pra sofrer\" entra em cartaz no Espaço Pé Direito",
-      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-eu-me-maquio-pra-sofrer-entra-em-cartaz-no-espaco-pe-direito",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-15T17:05:04.000Z"
-    },
-    {
-      "title": "De clássicos do cinema a Elvis Presley: banda Balada S/A faz show no Clube do Choro",
-      "url": "https://www.visitebrasilia.com.br/noticias/de-classicos-do-cinema-a-elvis-presley-banda-balada-s-a-faz-show-no-clube-do-choro",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-15T16:11:07.000Z"
-    },
-    {
-      "title": "Homem é morto a facadas em posto de combustíveis em Planaltina de Goiás",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/homem-e-morto-a-facadas-em-posto-de-combustiveis-em-planaltina-de-goias-15122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-15T17:41:01.000Z"
     },
     {
       "title": "Árvore cai sobre carro no Gama e moradora estima prejuízo de R$ 7 mil",
@@ -59,88 +45,102 @@
       "publishedAt": "2026-12-16T12:14:14.000Z"
     },
     {
-      "title": "Moradores denunciam lixão irregular no Recanto das Emas",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/moradores-denunciam-lixao-irregular-e-abandono-de-area-verde-no-recanto-das-emas-df-15122026/",
+      "title": "O Boticário celebra conexões e apresenta campanha de Natal em encontro especial em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/o-boticario-celebra-conexoes-e-apresenta-campanha-de-natal-em-encontro-especial-em-brasilia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-15T18:05:09.000Z"
+      "publishedAt": "2026-12-16T21:13:03.000Z"
     },
     {
-      "title": "Casos de Covid-19 aumentam no Distrito Federal e ultrapassam 5 mil em 2026",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/casos-de-covid-19-aumentam-no-distrito-federal-e-ultrapassam-5-mil-em-2026-16122026/",
+      "title": "5x2: fiscalização dupla em empresas prevê multa após 90 dias em caso de irregularidades",
+      "url": "https://noticias.r7.com/brasilia/5x2-comeca-hoje-a-nova-jornada-de-trabalho-com-42-horas-e-dois-dias-de-descanso-16122026/",
+      "tipo": "atualidade",
+      "urgente": false,
+      "publishedAt": "2026-12-16T05:00:01.000Z"
+    },
+    {
+      "title": "Quase metade dos acordos e das convenções contrariam nova escala",
+      "url": "https://noticias.r7.com/brasilia/mte-46-dos-acordos-e-das-convencoes-trabalhistas-estao-incompativeis-com-nova-escala-16122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T13:58:19.000Z"
+      "publishedAt": "2026-12-16T14:51:04.973Z"
     },
     {
-      "title": "FIA — Festival Integrado de Artes",
-      "url": "https://www.agendaculturalbrasilia.art.br/fia-festival-integrado-de-artes/",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-15T15:32:22.000Z"
-    },
-    {
-      "title": "Preços de hortaliças e verduras caem em novembro",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/precos-de-hortalicas-e-verduras-caem-em-novembro-15338606.ghtml",
+      "title": "‘Quem mandar o CLT virar MEI cometerá fraude’, diz Marinho",
+      "url": "https://noticias.r7.com/brasilia/quem-mandar-o-clt-virar-mei-cometera-fraude-diz-marinho-16122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T11:31:46.000Z"
+      "publishedAt": "2026-12-16T14:20:57.335Z"
     },
     {
-      "title": "Copa Feminina chega a 1 milhão de ingressos vendidos",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/copa-feminina-chega-a-1-milhao-de-ingressos-vendidos-15336136.ghtml",
+      "title": "PSG e Mamelodi Sundowns fazem a final do Intercontinental",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/psg-e-mamelodi-sundowns-fazem-a-final-do-intercontinental-15339241.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-15T14:59:08.000Z"
+      "publishedAt": "2026-12-16T14:22:06.000Z"
     },
     {
-      "title": "'Deu a Louca na I.A.': grupo G7 faz últimas sessões do espetáculo em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/deu-a-louca-na-i-a-grupo-g7-faz-ultimas-sessoes-do-espetaculo-em-brasilia",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-15T15:53:10.000Z"
-    },
-    {
-      "title": "IA Pocket encerra programação nesta sexta-feira (18) após receber mais de 1.300 estudantes",
-      "url": "https://www.visitebrasilia.com.br/noticias/ia-pocket-encerra-programacao-nesta-sexta-feira-18-apos-receber-mais-de-1-300-estudantes",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-15T15:43:22.000Z"
-    },
-    {
-      "title": "Orquestra de Bandolins de Brasília encerra projeto dos 200 anos do instrumento no Brasil com apresentações no DF",
-      "url": "https://www.visitebrasilia.com.br/noticias/orquestra-de-bandolins-de-brasilia-encerra-projeto-dos-200-anos-do-instrumento-no-brasil-com-apresentacoes-no-df",
+      "title": "TCDF repassa R$ 110 milhões para ajudar governo a pagar 13º de servidores",
+      "url": "https://www.metropoles.com/distrito-federal/tcdf-repassa-r-110-milhoes-para-ajudar-governo-a-pagar-13o-de-servidores",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-15T15:44:19.000Z"
+      "publishedAt": "2026-12-16T21:39:00.000Z"
     },
     {
-      "title": "Governadora Celina Leão negocia futuro do BRB no Ministério da Fazenda",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/governadora-celina-leao-negocia-futuro-do-brb-no-ministerio-da-fazenda-16122026/",
+      "title": "Brechó da Glória participa de edição gratuita do Varanda Bsb neste final de semana",
+      "url": "https://www.visitebrasilia.com.br/noticias/brecho-da-gloria-participa-de-edicao-gratuita-do-varanda-bsb-neste-final-de-semana",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T13:51:27.000Z"
+      "publishedAt": "2026-12-16T21:03:02.000Z"
     },
     {
-      "title": "Gás de cozinha pode ficar até R$ 9 mais caro no DF",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/gas-de-cozinha-pode-ficar-ate-r-9-mais-caro-no-df-16122026/",
+      "title": "Papai Noel do Boulevard visita crianças na Estrutural",
+      "url": "https://www.visitebrasilia.com.br/noticias/papai-noel-do-boulevard-visita-criancas-na-estrutural",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T13:01:26.000Z"
+      "publishedAt": "2026-12-16T20:47:17.000Z"
     },
     {
-      "title": "Cinema livre em debate: minicurso gratuito reúne especialistas para discutir curadoria e difusão audiovisual",
-      "url": "https://www.visitebrasilia.com.br/noticias/cinema-livre-em-debate-minicurso-gratuito-reune-especialistas-para-discutir-curadoria-e-difusao-audiovisual",
+      "title": "ABAV Nacional celebra 73 anos com plantio de árvore em São Paulo",
+      "url": "https://www.visitebrasilia.com.br/noticias/abav-nacional-celebra-73-anos-com-plantio-de-arvore-em-sao-paulo",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T13:02:52.000Z"
+      "publishedAt": "2026-12-16T20:02:37.000Z"
     },
     {
-      "title": "Caminhos de Luz transforma Brazlândia em destino natalino gratuito até 3 de janeiro",
-      "url": "https://www.visitebrasilia.com.br/noticias/caminhos-de-luz-transforma-brazlandia-em-destino-natalino-gratuito-ate-3-de-janeiro",
+      "title": "Piselli Brasília promove edição especial de Natal do Pequenos Chefs Italianos em parceria com a Oficina Mirim",
+      "url": "https://www.visitebrasilia.com.br/noticias/piselli-brasilia-promove-edicao-especial-de-natal-do-pequenos-chefs-italianos-em-parceria-com-a-oficina-mirim",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T12:57:06.000Z"
+      "publishedAt": "2026-12-16T19:53:53.000Z"
+    },
+    {
+      "title": "Férias escolares: nutricionista dá dicas para uma alimentação saudável e prática para as crianças",
+      "url": "https://www.visitebrasilia.com.br/noticias/ferias-escolares-nutricionista-da-dicas-para-uma-alimentacao-saudavel-e-pratica-para-as-criancas",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-16T19:10:26.000Z"
+    },
+    {
+      "title": "Ministério do Turismo firma parcerias para impulsionar trilhas de longo curso e observação de vida silvestre",
+      "url": "https://www.visitebrasilia.com.br/noticias/ministerio-do-turismo-firma-parcerias-para-impulsionar-trilhas-de-longo-curso-e-observacao-de-vida-silvestre",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-16T17:54:17.000Z"
+    },
+    {
+      "title": "Ticiana Werner prepara menus especiais para Natal e Réveillon em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/ticiana-werner-prepara-menus-especiais-para-natal-e-reveillon-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-16T16:56:44.000Z"
+    },
+    {
+      "title": "Escultura monumental que simula o movimento do mar chega ao ParkShopping",
+      "url": "https://www.visitebrasilia.com.br/noticias/escultura-monumental-que-simula-o-movimento-do-mar-chega-ao-parkshopping",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-16T16:52:29.000Z"
     }
   ]
 }
