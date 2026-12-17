@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-17T20:28:40.919Z",
+  "updatedAt": "2026-12-17T23:49:10.702Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Ceilândia recebe festival de música gratuito neste fim de semana",
+      "url": "https://www.visitebrasilia.com.br/noticias/ceilandia-recebe-festival-de-musica-gratuito-neste-fim-de-semana",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-17T20:26:31.000Z"
+    },
     {
       "title": "Brasília Cerrado: exposição de brasilienses conquista prata no 16º Prêmio Brasileiro de Design",
       "url": "https://www.visitebrasilia.com.br/noticias/brasilia-cerrado-exposicao-de-brasilienses-conquista-prata-no-16-premio-brasileiro-de-design",
@@ -15,6 +22,13 @@
       "tipo": "evento",
       "urgente": false,
       "publishedAt": "2026-12-17T11:25:29.000Z"
+    },
+    {
+      "title": "Congresso derruba vetos de Lula a reajustes de servidores e limite de idade para ingresso na PM",
+      "url": "https://noticias.r7.com/brasilia/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-e-limite-de-idade-para-ingresso-na-pm-17122026/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-17T22:35:34.648Z"
     },
     {
       "title": "Caravana Iluminada da Coca-Cola chega ao DF Plaza Shopping neste domingo (20)",
@@ -59,6 +73,20 @@
       "publishedAt": "2026-12-17T16:18:55.000Z"
     },
     {
+      "title": "PSG vence o Mamelodi e conquista a Copa Intercontinental",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/psg-vence-o-mamelodi-e-conquista-a-copa-intercontinental-15342080.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T13:56:34.000Z"
+    },
+    {
+      "title": "Pacientes do HRT flagram ratos nos corredores do hospital e bichos na comida",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/pacientes-do-hrt-flagram-ratos-nos-corredores-do-hospital-e-bichos-na-comida-15341646.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T11:48:42.000Z"
+    },
+    {
       "title": "Homem tem 95% do corpo queimado após incêndio em casa em Santa Maria",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/homem-tem-95-do-corpo-queimado-apos-incendio-em-casa-em-santa-maria-df-17122026/",
       "tipo": "noticia",
@@ -66,18 +94,32 @@
       "publishedAt": "2026-12-17T15:11:06.000Z"
     },
     {
-      "title": "Clube de Criação de Brasília lança cervejas exclusivas em homenagem às duplas criativas da publicidade",
-      "url": "https://www.visitebrasilia.com.br/noticias/clube-de-criacao-de-brasilia-lanca-cervejas-exclusivas-em-homenagem-as-duplas-criativas-da-publicidade",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T18:37:40.000Z"
-    },
-    {
       "title": "BRB: governadora do DF determina suspensão de processos durante negociações com governo federal",
       "url": "https://noticias.r7.com/brasilia/brb-governadora-do-df-determina-suspensao-de-processos-durante-negociacoes-com-governo-federal-17122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-17T01:13:01.795Z"
+    },
+    {
+      "title": "Decolando Turismo inaugura loja dedicada ao turismo de lazer em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/decolando-turismo-inaugura-loja-dedicada-ao-turismo-de-lazer-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T21:22:57.000Z"
+    },
+    {
+      "title": "Casa Bri aposta em fermentação natural de dois dias e clássicos artesanais para as encomendas de Natal",
+      "url": "https://www.visitebrasilia.com.br/noticias/casa-bri-aposta-em-fermentacao-natural-de-dois-dias-e-classicos-artesanais-para-as-encomendas-de-natal",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T20:57:34.000Z"
+    },
+    {
+      "title": "Clube de Criação de Brasília lança cervejas exclusivas em homenagem às duplas criativas da publicidade",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-de-criacao-de-brasilia-lanca-cervejas-exclusivas-em-homenagem-as-duplas-criativas-da-publicidade",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T18:37:40.000Z"
     },
     {
       "title": "Iphan lança campanha comemorativa de 90 anos e destaca a diversidade cultural brasileira",
@@ -99,48 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-17T16:36:55.000Z"
-    },
-    {
-      "title": "Patroos inaugura novo HUB de negócios e conexões estratégicas em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/patroos-inaugura-novo-hub-de-negocios-e-conexoes-estrategicas-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T16:35:06.000Z"
-    },
-    {
-      "title": "Ultramaratonista correrá seis horas na esteira em ação solidária de Natal na Clube.Co",
-      "url": "https://www.visitebrasilia.com.br/noticias/ultramaratonista-correra-seis-horas-na-esteira-em-acao-solidaria-de-natal-na-clube-co",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T16:32:14.000Z"
-    },
-    {
-      "title": "Brasil 21 conquista mais um Jacaré de Prata e chega à marca de 23 Prêmios Caio",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasil-21-conquista-mais-um-jacare-de-prata-e-chega-a-marca-de-23-premios-caio",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T16:25:56.000Z"
-    },
-    {
-      "title": "BBB: Influenciador Eldo Gomes terá quadro dedicado ao BBB 27",
-      "url": "https://www.visitebrasilia.com.br/noticias/bbb-influenciador-eldo-gomes-tera-quadro-dedicado-ao-bbb-27",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T16:23:55.000Z"
-    },
-    {
-      "title": "Do jazz ao rock, Réveillon do Iate terá Paula Tortoretti Trio e banda Terminal Zero",
-      "url": "https://www.visitebrasilia.com.br/noticias/do-jazz-ao-rock-reveillon-do-iate-tera-paula-tortoretti-trio-e-banda-terminal-zero",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T15:39:44.000Z"
-    },
-    {
-      "title": "O Boticário projeta crescimento de 30% nas vendas de Natal e aposta em personalização para atender novos hábitos de consumo",
-      "url": "https://www.visitebrasilia.com.br/noticias/o-boticario-projeta-crescimento-de-30-nas-vendas-de-natal-e-aposta-em-personalizacao-para-atender-novos-habitos-de-consumo",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T15:33:43.000Z"
     }
   ]
 }
