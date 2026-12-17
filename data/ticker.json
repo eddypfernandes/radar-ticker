@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:17:15.850Z",
+  "updatedAt": "2026-12-17T02:41:55.987Z",
   "validityHours": 24,
   "items": [
     {
@@ -45,6 +45,13 @@
       "publishedAt": "2026-12-16T12:14:14.000Z"
     },
     {
+      "title": "BRB: governadora do DF determina suspensão de processos durante negociações com governo federal",
+      "url": "https://noticias.r7.com/brasilia/brb-governadora-do-df-determina-suspensao-de-processos-durante-negociacoes-com-governo-federal-17122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T01:13:01.795Z"
+    },
+    {
       "title": "O Boticário celebra conexões e apresenta campanha de Natal em encontro especial em Brasília",
       "url": "https://www.visitebrasilia.com.br/noticias/o-boticario-celebra-conexoes-e-apresenta-campanha-de-natal-em-encontro-especial-em-brasilia",
       "tipo": "noticia",
@@ -66,25 +73,11 @@
       "publishedAt": "2026-12-16T14:51:04.973Z"
     },
     {
-      "title": "‘Quem mandar o CLT virar MEI cometerá fraude’, diz Marinho",
-      "url": "https://noticias.r7.com/brasilia/quem-mandar-o-clt-virar-mei-cometera-fraude-diz-marinho-16122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-16T14:20:57.335Z"
-    },
-    {
       "title": "PSG e Mamelodi Sundowns fazem a final do Intercontinental",
       "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/psg-e-mamelodi-sundowns-fazem-a-final-do-intercontinental-15339241.ghtml",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-16T14:22:06.000Z"
-    },
-    {
-      "title": "TCDF repassa R$ 110 milhões para ajudar governo a pagar 13º de servidores",
-      "url": "https://www.metropoles.com/distrito-federal/tcdf-repassa-r-110-milhoes-para-ajudar-governo-a-pagar-13o-de-servidores",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-16T21:39:00.000Z"
     },
     {
       "title": "Brechó da Glória participa de edição gratuita do Varanda Bsb neste final de semana",
@@ -141,6 +134,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-16T16:52:29.000Z"
+    },
+    {
+      "title": "Tradicional Caravana de Natal Coca-Cola chega ao Pontão no dia 16 de dezembro",
+      "url": "https://www.visitebrasilia.com.br/noticias/tradicional-caravana-de-natal-coca-cola-chega-ao-pontao-no-dia-16-de-dezembro",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-16T16:50:48.000Z"
     }
   ]
 }
