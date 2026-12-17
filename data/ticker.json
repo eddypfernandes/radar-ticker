@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-17T09:25:23.391Z",
+  "updatedAt": "2026-12-17T15:59:08.829Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Brasília Cerrado: exposição de brasilienses conquista prata no 16º Prêmio Brasileiro de Design",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-cerrado-exposicao-de-brasilienses-conquista-prata-no-16-premio-brasileiro-de-design",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-17T14:34:55.000Z"
+    },
+    {
+      "title": "Jovem de Expressão promove Natal de Quebrada com programação gratuita para crianças em Ceilândia",
+      "url": "https://www.visitebrasilia.com.br/noticias/jovem-de-expressao-promove-natal-de-quebrada-com-programacao-gratuita-para-criancas-em-ceilandia",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-17T11:25:29.000Z"
+    },
     {
       "title": "Exposição \"Monumentais\" celebra Brasília com nova maquete do Congresso e livro sobre a construção da capital",
       "url": "https://www.visitebrasilia.com.br/noticias/exposicao-monumentais-celebra-brasilia-com-nova-maquete-do-congresso-e-livro-sobre-a-construcao-da-capital",
@@ -17,32 +31,11 @@
       "publishedAt": "2026-12-16T18:23:13.000Z"
     },
     {
-      "title": "Embratur e Instituto Federal de Brasília firmam parceria para integrar pesquisa e inovação à promoção internacional do Brasil",
-      "url": "https://www.visitebrasilia.com.br/noticias/embratur-e-instituto-federal-de-brasilia-firmam-parceria-para-integrar-pesquisa-e-inovacao-a-promocao-internacional-do-brasil",
-      "tipo": "oferta",
+      "title": "Caravana Iluminada da Coca-Cola chega ao DF Plaza Shopping neste domingo (20)",
+      "url": "https://www.visitebrasilia.com.br/noticias/caravana-iluminada-da-coca-cola-chega-ao-df-plaza-shopping-neste-domingo-20",
+      "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-16T16:32:45.000Z"
-    },
-    {
-      "title": "Buson libera R$ 100 mil em cupons de desconto para viagens de ônibus durante as férias de verão",
-      "url": "https://www.visitebrasilia.com.br/noticias/buson-libera-r-100-mil-em-cupons-de-desconto-para-viagens-de-onibus-durante-as-ferias-de-verao",
-      "tipo": "oferta",
-      "urgente": false,
-      "publishedAt": "2026-12-16T13:29:39.000Z"
-    },
-    {
-      "title": "Árvore cai sobre carro no Gama e moradora estima prejuízo de R$ 7 mil",
-      "url": "https://noticias.r7.com//brasilia/cidade-alerta-df/video/arvore-cai-sobre-carro-no-gama-e-moradora-estima-prejuizo-de-r-7-mil-16122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-16T12:24:46.000Z"
-    },
-    {
-      "title": "Temporal arranca telhados em Vicente Pires e provoca alagamentos no DF",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/temporal-arranca-telhados-em-vicente-pires-e-provoca-alagamentos-no-df-16122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-16T12:14:14.000Z"
+      "publishedAt": "2026-12-17T14:36:35.000Z"
     },
     {
       "title": "BRB: governadora do DF determina suspensão de processos durante negociações com governo federal",
@@ -52,95 +45,102 @@
       "publishedAt": "2026-12-17T01:13:01.795Z"
     },
     {
-      "title": "O Boticário celebra conexões e apresenta campanha de Natal em encontro especial em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/o-boticario-celebra-conexoes-e-apresenta-campanha-de-natal-em-encontro-especial-em-brasilia",
+      "title": "Novacap reforma travessias de pedestres da 109 e da 111 Sul",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/novacap-reforma-travessias-de-pedestres-da-109-e-da-111-sul-17122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T21:13:03.000Z"
+      "publishedAt": "2026-12-17T13:01:43.000Z"
     },
     {
-      "title": "Quase metade dos acordos e das convenções contrariam nova escala",
-      "url": "https://noticias.r7.com/brasilia/mte-46-dos-acordos-e-das-convencoes-trabalhistas-estao-incompativeis-com-nova-escala-16122026/",
+      "title": "Escala 5x2 leva comércio do DF a reorganizar equipes e horários",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/escala-5x2-leva-comercio-do-df-a-reorganizar-equipes-e-horarios-17122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T14:51:04.973Z"
+      "publishedAt": "2026-12-17T12:58:51.000Z"
     },
     {
-      "title": "‘Quem mandar o CLT virar MEI cometerá fraude’, diz Marinho",
-      "url": "https://noticias.r7.com/brasilia/quem-mandar-o-clt-virar-mei-cometera-fraude-diz-marinho-16122026/",
+      "title": "Restaurantes comunitários do DF servem almoço de Natal a R$ 1 nesta quinta-feira",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/restaurantes-comunitarios-do-df-servem-almoco-de-natal-a-r-1-nesta-quinta-feira-17122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T14:20:57.335Z"
+      "publishedAt": "2026-12-17T12:52:28.000Z"
     },
     {
-      "title": "PSG e Mamelodi Sundowns fazem a final do Intercontinental",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/psg-e-mamelodi-sundowns-fazem-a-final-do-intercontinental-15339241.ghtml",
+      "title": "Furto de canetas emagrecedoras no DF acende alerta sobre venda clandestina",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/furto-de-canetas-emagrecedoras-no-df-acende-alerta-sobre-venda-clandestina-17122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T14:22:06.000Z"
+      "publishedAt": "2026-12-17T12:49:18.000Z"
     },
     {
-      "title": "Brechó da Glória participa de edição gratuita do Varanda Bsb neste final de semana",
-      "url": "https://www.visitebrasilia.com.br/noticias/brecho-da-gloria-participa-de-edicao-gratuita-do-varanda-bsb-neste-final-de-semana",
+      "title": "PSG vence o Mamelodi e conquista a Copa Intercontinental",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/psg-vence-o-mamelodi-e-conquista-a-copa-intercontinental-15342080.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T21:03:02.000Z"
+      "publishedAt": "2026-12-17T13:56:34.000Z"
     },
     {
-      "title": "Papai Noel do Boulevard visita crianças na Estrutural",
-      "url": "https://www.visitebrasilia.com.br/noticias/papai-noel-do-boulevard-visita-criancas-na-estrutural",
+      "title": "Pacientes do HRT flagram ratos nos corredores do hospital e bichos na comida",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/pacientes-do-hrt-flagram-ratos-nos-corredores-do-hospital-e-bichos-na-comida-15341646.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T20:47:17.000Z"
+      "publishedAt": "2026-12-17T11:48:42.000Z"
     },
     {
-      "title": "ABAV Nacional celebra 73 anos com plantio de árvore em São Paulo",
-      "url": "https://www.visitebrasilia.com.br/noticias/abav-nacional-celebra-73-anos-com-plantio-de-arvore-em-sao-paulo",
+      "title": "Centro de Atletismo de Sobradinho - CASO retoma os treinos noturnos no Estádio Augustinho Lima – DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/centro-de-atletismo-de-sobradinho-caso-retoma-os-treinos-noturnos-no-estadio-augustinho-lima-df",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T20:02:37.000Z"
+      "publishedAt": "2026-12-17T11:02:05.000Z"
     },
     {
-      "title": "Piselli Brasília promove edição especial de Natal do Pequenos Chefs Italianos em parceria com a Oficina Mirim",
-      "url": "https://www.visitebrasilia.com.br/noticias/piselli-brasilia-promove-edicao-especial-de-natal-do-pequenos-chefs-italianos-em-parceria-com-a-oficina-mirim",
+      "title": "Raio mata homem de 26 anos e fere esposa e filha em Novo Gama (GO)",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/raio-mata-homem-de-26-anos-e-fere-esposa-e-filha-em-novo-gama-go-17122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T19:53:53.000Z"
+      "publishedAt": "2026-12-17T12:42:14.000Z"
     },
     {
-      "title": "Férias escolares: nutricionista dá dicas para uma alimentação saudável e prática para as crianças",
-      "url": "https://www.visitebrasilia.com.br/noticias/ferias-escolares-nutricionista-da-dicas-para-uma-alimentacao-saudavel-e-pratica-para-as-criancas",
+      "title": "Do jazz ao rock, Réveillon do Iate terá Paula Tortoretti Trio e banda Terminal Zero",
+      "url": "https://www.visitebrasilia.com.br/noticias/do-jazz-ao-rock-reveillon-do-iate-tera-paula-tortoretti-trio-e-banda-terminal-zero",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T19:10:26.000Z"
+      "publishedAt": "2026-12-17T15:39:44.000Z"
     },
     {
-      "title": "Ministério do Turismo firma parcerias para impulsionar trilhas de longo curso e observação de vida silvestre",
-      "url": "https://www.visitebrasilia.com.br/noticias/ministerio-do-turismo-firma-parcerias-para-impulsionar-trilhas-de-longo-curso-e-observacao-de-vida-silvestre",
+      "title": "O Boticário projeta crescimento de 30% nas vendas de Natal e aposta em personalização para atender novos hábitos de consumo",
+      "url": "https://www.visitebrasilia.com.br/noticias/o-boticario-projeta-crescimento-de-30-nas-vendas-de-natal-e-aposta-em-personalizacao-para-atender-novos-habitos-de-consumo",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T17:54:17.000Z"
+      "publishedAt": "2026-12-17T15:33:43.000Z"
     },
     {
-      "title": "Ticiana Werner prepara menus especiais para Natal e Réveillon em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/ticiana-werner-prepara-menus-especiais-para-natal-e-reveillon-em-brasilia",
+      "title": "Turismo no Centro-Oeste alcança até 99% de aprovação entre visitantes",
+      "url": "https://www.visitebrasilia.com.br/noticias/turismo-no-centro-oeste-alcanca-ate-99-de-aprovacao-entre-visitantes",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T16:56:44.000Z"
+      "publishedAt": "2026-12-17T14:33:57.000Z"
     },
     {
-      "title": "Escultura monumental que simula o movimento do mar chega ao ParkShopping",
-      "url": "https://www.visitebrasilia.com.br/noticias/escultura-monumental-que-simula-o-movimento-do-mar-chega-ao-parkshopping",
+      "title": "Espaço Conexão apresenta painel sensorial feito com cerca de 2 mil brinquedos no CCBB Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/espaco-conexao-apresenta-painel-sensorial-feito-com-cerca-de-2-mil-brinquedos-no-ccbb-brasilia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T16:52:29.000Z"
+      "publishedAt": "2026-12-17T12:14:42.000Z"
     },
     {
-      "title": "Tradicional Caravana de Natal Coca-Cola chega ao Pontão no dia 16 de dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/tradicional-caravana-de-natal-coca-cola-chega-ao-pontao-no-dia-16-de-dezembro",
+      "title": "Royal Tulip Brasília Alvorada inaugura nova academia com equipamentos Matrix e serviços exclusivos",
+      "url": "https://www.visitebrasilia.com.br/noticias/royal-tulip-brasilia-alvorada-inaugura-nova-academia-com-equipamentos-matrix-e-servicos-exclusivos",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-16T16:50:48.000Z"
+      "publishedAt": "2026-12-17T12:02:54.000Z"
+    },
+    {
+      "title": "Piselli Brasília apresenta menu especial sob encomenda para as ceias de Natal e Réveillon",
+      "url": "https://www.visitebrasilia.com.br/noticias/piselli-brasilia-apresenta-menu-especial-sob-encomenda-para-as-ceias-de-natal-e-reveillon",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T10:56:47.000Z"
     }
   ]
 }
