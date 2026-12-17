@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:59:08.829Z",
+  "updatedAt": "2026-12-17T20:28:40.919Z",
   "validityHours": 24,
   "items": [
     {
@@ -17,74 +17,11 @@
       "publishedAt": "2026-12-17T11:25:29.000Z"
     },
     {
-      "title": "Exposição \"Monumentais\" celebra Brasília com nova maquete do Congresso e livro sobre a construção da capital",
-      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-monumentais-celebra-brasilia-com-nova-maquete-do-congresso-e-livro-sobre-a-construcao-da-capital",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-16T20:55:54.000Z"
-    },
-    {
-      "title": "Exposição gratuita sobre Tchaikovsky encerra programação com música clássica ao vivo no Parque da Cidade",
-      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-gratuita-sobre-tchaikovsky-encerra-programacao-com-musica-classica-ao-vivo-no-parque-da-cidade",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-16T18:23:13.000Z"
-    },
-    {
       "title": "Caravana Iluminada da Coca-Cola chega ao DF Plaza Shopping neste domingo (20)",
       "url": "https://www.visitebrasilia.com.br/noticias/caravana-iluminada-da-coca-cola-chega-ao-df-plaza-shopping-neste-domingo-20",
       "tipo": "atualidade",
       "urgente": false,
       "publishedAt": "2026-12-17T14:36:35.000Z"
-    },
-    {
-      "title": "BRB: governadora do DF determina suspensão de processos durante negociações com governo federal",
-      "url": "https://noticias.r7.com/brasilia/brb-governadora-do-df-determina-suspensao-de-processos-durante-negociacoes-com-governo-federal-17122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T01:13:01.795Z"
-    },
-    {
-      "title": "Novacap reforma travessias de pedestres da 109 e da 111 Sul",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/novacap-reforma-travessias-de-pedestres-da-109-e-da-111-sul-17122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T13:01:43.000Z"
-    },
-    {
-      "title": "Escala 5x2 leva comércio do DF a reorganizar equipes e horários",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/escala-5x2-leva-comercio-do-df-a-reorganizar-equipes-e-horarios-17122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T12:58:51.000Z"
-    },
-    {
-      "title": "Restaurantes comunitários do DF servem almoço de Natal a R$ 1 nesta quinta-feira",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/restaurantes-comunitarios-do-df-servem-almoco-de-natal-a-r-1-nesta-quinta-feira-17122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T12:52:28.000Z"
-    },
-    {
-      "title": "Furto de canetas emagrecedoras no DF acende alerta sobre venda clandestina",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/furto-de-canetas-emagrecedoras-no-df-acende-alerta-sobre-venda-clandestina-17122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T12:49:18.000Z"
-    },
-    {
-      "title": "PSG vence o Mamelodi e conquista a Copa Intercontinental",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/psg-vence-o-mamelodi-e-conquista-a-copa-intercontinental-15342080.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T13:56:34.000Z"
-    },
-    {
-      "title": "Pacientes do HRT flagram ratos nos corredores do hospital e bichos na comida",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/pacientes-do-hrt-flagram-ratos-nos-corredores-do-hospital-e-bichos-na-comida-15341646.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T11:48:42.000Z"
     },
     {
       "title": "Centro de Atletismo de Sobradinho - CASO retoma os treinos noturnos no Estádio Augustinho Lima – DF",
@@ -94,11 +31,102 @@
       "publishedAt": "2026-12-17T11:02:05.000Z"
     },
     {
-      "title": "Raio mata homem de 26 anos e fere esposa e filha em Novo Gama (GO)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/raio-mata-homem-de-26-anos-e-fere-esposa-e-filha-em-novo-gama-go-17122026/",
+      "title": "MP investiga empresa que recebeu R$ 51 mi do GDF por organizar eventos",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/mp-investiga-empresa-que-recebeu-r-51-milhoes-do-gdf-por-organizacao-de-eventos-17122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-17T12:42:14.000Z"
+      "publishedAt": "2026-12-17T16:15:20.000Z"
+    },
+    {
+      "title": "Suspeito de furtar centenas de metros de cabos de energia é preso na Asa Sul",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/suspeito-de-furtar-centenas-de-metros-de-cabos-de-energia-e-preso-na-asa-sul-em-brasilia-17122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T16:01:46.000Z"
+    },
+    {
+      "title": "Polícia prende suspeitos de atrair vítimas por aplicativos",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/policia-prende-suspeitos-de-atrair-vitimas-por-aplicativos-de-relacionamento-no-df-17122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T15:04:42.000Z"
+    },
+    {
+      "title": "Adolescente furta celular de funcionário que dormia em restaurante",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/adolescente-furta-celular-de-funcionario-que-dormia-em-restaurante-em-brasilia-17122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T16:18:55.000Z"
+    },
+    {
+      "title": "Homem tem 95% do corpo queimado após incêndio em casa em Santa Maria",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/homem-tem-95-do-corpo-queimado-apos-incendio-em-casa-em-santa-maria-df-17122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T15:11:06.000Z"
+    },
+    {
+      "title": "Clube de Criação de Brasília lança cervejas exclusivas em homenagem às duplas criativas da publicidade",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-de-criacao-de-brasilia-lanca-cervejas-exclusivas-em-homenagem-as-duplas-criativas-da-publicidade",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T18:37:40.000Z"
+    },
+    {
+      "title": "BRB: governadora do DF determina suspensão de processos durante negociações com governo federal",
+      "url": "https://noticias.r7.com/brasilia/brb-governadora-do-df-determina-suspensao-de-processos-durante-negociacoes-com-governo-federal-17122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T01:13:01.795Z"
+    },
+    {
+      "title": "Iphan lança campanha comemorativa de 90 anos e destaca a diversidade cultural brasileira",
+      "url": "https://www.visitebrasilia.com.br/noticias/iphan-lanca-campanha-comemorativa-de-90-anos-e-destaca-a-diversidade-cultural-brasileira",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T18:12:34.000Z"
+    },
+    {
+      "title": "Cine Drive-In de Brasília exibe dobradinha de Vingadores e Duna",
+      "url": "https://www.visitebrasilia.com.br/noticias/cine-drive-in-de-brasilia-exibe-dobradinha-de-vingadores-e-duna",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T17:20:01.000Z"
+    },
+    {
+      "title": "Comediante Niny Magalhães, da Ceilândia, vence o Prêmio Multishow de Humor 2026",
+      "url": "https://www.visitebrasilia.com.br/noticias/niny-magalhaes-da-ceilandia-vence-o-premio-multishow-de-humor-2026",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T16:36:55.000Z"
+    },
+    {
+      "title": "Patroos inaugura novo HUB de negócios e conexões estratégicas em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/patroos-inaugura-novo-hub-de-negocios-e-conexoes-estrategicas-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T16:35:06.000Z"
+    },
+    {
+      "title": "Ultramaratonista correrá seis horas na esteira em ação solidária de Natal na Clube.Co",
+      "url": "https://www.visitebrasilia.com.br/noticias/ultramaratonista-correra-seis-horas-na-esteira-em-acao-solidaria-de-natal-na-clube-co",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T16:32:14.000Z"
+    },
+    {
+      "title": "Brasil 21 conquista mais um Jacaré de Prata e chega à marca de 23 Prêmios Caio",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasil-21-conquista-mais-um-jacare-de-prata-e-chega-a-marca-de-23-premios-caio",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T16:25:56.000Z"
+    },
+    {
+      "title": "BBB: Influenciador Eldo Gomes terá quadro dedicado ao BBB 27",
+      "url": "https://www.visitebrasilia.com.br/noticias/bbb-influenciador-eldo-gomes-tera-quadro-dedicado-ao-bbb-27",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-17T16:23:55.000Z"
     },
     {
       "title": "Do jazz ao rock, Réveillon do Iate terá Paula Tortoretti Trio e banda Terminal Zero",
@@ -113,34 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-17T15:33:43.000Z"
-    },
-    {
-      "title": "Turismo no Centro-Oeste alcança até 99% de aprovação entre visitantes",
-      "url": "https://www.visitebrasilia.com.br/noticias/turismo-no-centro-oeste-alcanca-ate-99-de-aprovacao-entre-visitantes",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T14:33:57.000Z"
-    },
-    {
-      "title": "Espaço Conexão apresenta painel sensorial feito com cerca de 2 mil brinquedos no CCBB Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/espaco-conexao-apresenta-painel-sensorial-feito-com-cerca-de-2-mil-brinquedos-no-ccbb-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T12:14:42.000Z"
-    },
-    {
-      "title": "Royal Tulip Brasília Alvorada inaugura nova academia com equipamentos Matrix e serviços exclusivos",
-      "url": "https://www.visitebrasilia.com.br/noticias/royal-tulip-brasilia-alvorada-inaugura-nova-academia-com-equipamentos-matrix-e-servicos-exclusivos",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T12:02:54.000Z"
-    },
-    {
-      "title": "Piselli Brasília apresenta menu especial sob encomenda para as ceias de Natal e Réveillon",
-      "url": "https://www.visitebrasilia.com.br/noticias/piselli-brasilia-apresenta-menu-especial-sob-encomenda-para-as-ceias-de-natal-e-reveillon",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T10:56:47.000Z"
     }
   ]
 }
