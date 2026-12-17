@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:41:55.987Z",
+  "updatedAt": "2026-12-17T09:25:23.391Z",
   "validityHours": 24,
   "items": [
     {
@@ -59,18 +59,18 @@
       "publishedAt": "2026-12-16T21:13:03.000Z"
     },
     {
-      "title": "5x2: fiscalização dupla em empresas prevê multa após 90 dias em caso de irregularidades",
-      "url": "https://noticias.r7.com/brasilia/5x2-comeca-hoje-a-nova-jornada-de-trabalho-com-42-horas-e-dois-dias-de-descanso-16122026/",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2026-12-16T05:00:01.000Z"
-    },
-    {
       "title": "Quase metade dos acordos e das convenções contrariam nova escala",
       "url": "https://noticias.r7.com/brasilia/mte-46-dos-acordos-e-das-convencoes-trabalhistas-estao-incompativeis-com-nova-escala-16122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-16T14:51:04.973Z"
+    },
+    {
+      "title": "‘Quem mandar o CLT virar MEI cometerá fraude’, diz Marinho",
+      "url": "https://noticias.r7.com/brasilia/quem-mandar-o-clt-virar-mei-cometera-fraude-diz-marinho-16122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-16T14:20:57.335Z"
     },
     {
       "title": "PSG e Mamelodi Sundowns fazem a final do Intercontinental",
