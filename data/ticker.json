@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-18T04:37:29.679Z",
+  "updatedAt": "2026-12-18T11:00:09.456Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Corrida Tardezinha chega a Brasília em 2027 com show de Thiaguinho",
+      "url": "https://www.visitebrasilia.com.br/noticias/corrida-tardezinha-chega-a-brasilia-em-2027-com-show-de-thiaguinho",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-18T08:18:27.000Z"
+    },
     {
       "title": "Ceilândia recebe festival de música gratuito neste fim de semana",
       "url": "https://www.visitebrasilia.com.br/noticias/ceilandia-recebe-festival-de-musica-gratuito-neste-fim-de-semana",
@@ -29,13 +36,6 @@
       "tipo": "atualidade",
       "urgente": false,
       "publishedAt": "2026-12-17T14:36:35.000Z"
-    },
-    {
-      "title": "Centro de Atletismo de Sobradinho - CASO retoma os treinos noturnos no Estádio Augustinho Lima – DF",
-      "url": "https://www.visitebrasilia.com.br/noticias/centro-de-atletismo-de-sobradinho-caso-retoma-os-treinos-noturnos-no-estadio-augustinho-lima-df",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T11:02:05.000Z"
     },
     {
       "title": "MP investiga empresa que recebeu R$ 51 mi do GDF por organizar eventos",
@@ -73,11 +73,25 @@
       "publishedAt": "2026-12-17T15:11:06.000Z"
     },
     {
+      "title": "Casos de Covid ganham força no Distrito Federal",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/casos-de-covid-ganham-forca-no-distrito-federal-15344734.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T10:42:09.000Z"
+    },
+    {
       "title": "PSG vence o Mamelodi e conquista a Copa Intercontinental",
       "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/psg-vence-o-mamelodi-e-conquista-a-copa-intercontinental-15342080.ghtml",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-17T13:56:34.000Z"
+    },
+    {
+      "title": "Léo Santana, João Gomes e Sorriso Maroto: confira os eventos do fim de semana no DF",
+      "url": "https://noticias.r7.com/brasilia/leo-santana-joao-gomes-e-sorriso-maroto-confira-os-eventos-do-fim-de-semana-no-df-18122026/",
+      "tipo": "atualidade",
+      "urgente": false,
+      "publishedAt": "2026-12-18T05:00:01.000Z"
     },
     {
       "title": "Decolando Turismo inaugura loja dedicada ao turismo de lazer em Brasília",
@@ -127,20 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-17T16:35:06.000Z"
-    },
-    {
-      "title": "Ultramaratonista correrá seis horas na esteira em ação solidária de Natal na Clube.Co",
-      "url": "https://www.visitebrasilia.com.br/noticias/ultramaratonista-correra-seis-horas-na-esteira-em-acao-solidaria-de-natal-na-clube-co",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T16:32:14.000Z"
-    },
-    {
-      "title": "Brasil 21 conquista mais um Jacaré de Prata e chega à marca de 23 Prêmios Caio",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasil-21-conquista-mais-um-jacare-de-prata-e-chega-a-marca-de-23-premios-caio",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T16:25:56.000Z"
     }
   ]
 }
