@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-18T16:43:10.020Z",
+  "updatedAt": "2026-12-18T20:59:04.614Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Após temporada de sucesso no Manhattan Shopping, exposição Brasília Cerrado conquista prata em prêmio nacional",
+      "url": "https://www.visitebrasilia.com.br/noticias/apos-temporada-de-sucesso-no-manhattan-shopping-exposicao-brasilia-cerrado-conquista-prata-em-premio-nacional",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-18T16:39:48.000Z"
+    },
     {
       "title": "Mostra de Arte Expansão Cultural abre inscrições para artistas visuais",
       "url": "https://www.visitebrasilia.com.br/noticias/mostra-de-arte-expansao-cultural-abre-inscricoes-para-artistas-visuais",
@@ -24,11 +31,11 @@
       "publishedAt": "2026-12-18T08:18:27.000Z"
     },
     {
-      "title": "Ceilândia recebe festival de música gratuito neste fim de semana",
-      "url": "https://www.visitebrasilia.com.br/noticias/ceilandia-recebe-festival-de-musica-gratuito-neste-fim-de-semana",
+      "title": "Balanço Geral DF / HÁ 2 HORAS",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/brasilia-tem-shows-teatro-e-exposicao-gratuita-na-programacao-do-fim-de-semana-18122026/",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-17T20:26:31.000Z"
+      "publishedAt": "2026-12-18T18:45:51.000Z"
     },
     {
       "title": "Mapa do Tambor: catálogo gratuito faz mapeamento da percussão no DF",
@@ -38,39 +45,32 @@
       "publishedAt": "2026-12-18T16:20:53.000Z"
     },
     {
-      "title": "Parque da Cidade recebe feira de adoção de cães e gatos neste sábado, em Brasília",
+      "title": "Nova sede da 2ª Delegacia da Mulher amplia atendimento em Ceilândia",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/nova-sede-da-2-delegacia-da-mulher-amplia-atendimento-em-ceilandia-df-18122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T13:13:20.000Z"
+    },
+    {
+      "title": "Entenda regra que amplia acesso ao auxílio Aluguel Social",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/df-permite-novo-acesso-ao-aluguel-social-apos-outro-episodio-de-violencia-domestica-18122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T14:25:54.000Z"
+    },
+    {
+      "title": "Parque da Cidade terá feira de adoção de pets no sábado",
       "url": "https://noticias.r7.com/brasilia/df-no-ar/video/parque-da-cidade-recebe-feira-de-adocao-de-caes-e-gatos-neste-sabado-em-brasilia-18122026/",
       "tipo": "atualidade",
       "urgente": false,
       "publishedAt": "2026-12-18T14:40:43.000Z"
     },
     {
-      "title": "Hospital de Santa Maria amplia orientações a gestantes e mães de recém-nascidos",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/hospital-de-santa-maria-amplia-orientacoes-a-gestantes-e-maes-de-recem-nascidos-18122026/",
+      "title": "MPDFT: Operação Calígula apura suspeita de sobrepreço de R$ 10 milhões em eventos do Governo do Distrito Federal",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/operacao-caligula-apura-suspeita-de-sobrepreco-de-r-10-milhoes-em-eventos-do-gdf-18122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T14:39:41.000Z"
-    },
-    {
-      "title": "DF registra mais de 2.200 desaparecimentos em 2026; 94% das pessoas foram localizadas",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/df-registra-mais-de-2200-desaparecimentos-em-2026-94-das-pessoas-foram-localizadas-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T14:34:04.000Z"
-    },
-    {
-      "title": "Detran-DF oferece renovação da CNH pela internet sem taxa para bons condutores",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/detran-df-oferece-renovacao-da-cnh-pela-internet-sem-taxa-para-bons-condutores-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T14:31:48.000Z"
-    },
-    {
-      "title": "DF permite novo acesso ao Aluguel Social após outro episódio de violência doméstica",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/df-permite-novo-acesso-ao-aluguel-social-apos-outro-episodio-de-violencia-domestica-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T14:25:54.000Z"
+      "publishedAt": "2026-12-18T12:43:11.000Z"
     },
     {
       "title": "UnB inaugura espaço que ensina grmática de forma interativa",
@@ -80,25 +80,39 @@
       "publishedAt": "2026-12-18T11:38:33.000Z"
     },
     {
-      "title": "Família cobra providências após morte de bebê",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/familia-cobra-providencias-apos-morte-de-bebe-15344819.ghtml",
+      "title": "Distrito Federal tem 144 casos confirmados de mpox, dos quais 128 são de moradores da capital do país",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/df-confirma-144-casos-de-mpox-dos-quais-128-sao-de-moradores-da-capital-18122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T11:25:28.000Z"
+      "publishedAt": "2026-12-18T13:23:36.000Z"
     },
     {
-      "title": "Homem é preso após furtar roupas e objetos de lavanderia na Asa Norte, em Brasília",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/homem-e-preso-apos-furtar-roupas-e-objetos-de-lavanderia-na-asa-norte-em-brasilia-18122026/",
+      "title": "Detran oferece renovação da CNH on-line e sem taxa para bons condutores",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/detran-df-oferece-renovacao-da-cnh-pela-internet-sem-taxa-para-bons-condutores-18122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T14:12:44.000Z"
+      "publishedAt": "2026-12-18T14:31:48.000Z"
     },
     {
-      "title": "Neoenergia substitui postes que caíram durante temporal entre Gama e Santa Maria (DF)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/neoenergia-substitui-postes-que-cairam-durante-temporal-entre-gama-e-santa-maria-df-18122026/",
+      "title": "Gravação do DVD de Pedro Paulo & Matheus em Brasília tem mesas esgotadas e últimos ingressos à venda",
+      "url": "https://www.visitebrasilia.com.br/noticias/gravacao-do-dvd-de-pedro-paulo-matheus-em-brasilia-tem-mesas-esgotadas-e-ultimos-ingressos-a-venda",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T14:01:13.000Z"
+      "publishedAt": "2026-12-18T20:47:42.000Z"
+    },
+    {
+      "title": "Programa Educativo do Centro Cultural TCU oferece oficinas criativas nas férias escolares",
+      "url": "https://www.visitebrasilia.com.br/noticias/programa-educativo-do-centro-cultural-tcu-oferece-oficinas-criativas-nas-ferias-escolares",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T20:08:26.000Z"
+    },
+    {
+      "title": "Guilherme Balduino lança livro de desenhos sobre o cansaço da vida contemporânea",
+      "url": "https://www.visitebrasilia.com.br/noticias/guilherme-balduino-lanca-livro-de-desenhos-sobre-o-cansaco-da-vida-contemporanea",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T17:08:31.000Z"
     },
     {
       "title": "Boneco na Praça leva teatro de bonecos, histórias e cultura popular ao Gama",
@@ -122,25 +136,11 @@
       "publishedAt": "2026-12-17T21:22:57.000Z"
     },
     {
-      "title": "Casa Bri aposta em fermentação natural de dois dias e clássicos artesanais para as encomendas de Natal",
-      "url": "https://www.visitebrasilia.com.br/noticias/casa-bri-aposta-em-fermentacao-natural-de-dois-dias-e-classicos-artesanais-para-as-encomendas-de-natal",
+      "title": "Alexandre de Moraes aplica Lei da Dosimetria e reduz pena de ‘Débora do Batom’",
+      "url": "https://noticias.r7.com/brasilia/moraes-aplica-lei-da-dosimetria-e-reduz-pena-de-debora-do-batom-18122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-17T20:57:34.000Z"
-    },
-    {
-      "title": "Clube de Criação de Brasília lança cervejas exclusivas em homenagem às duplas criativas da publicidade",
-      "url": "https://www.visitebrasilia.com.br/noticias/clube-de-criacao-de-brasilia-lanca-cervejas-exclusivas-em-homenagem-as-duplas-criativas-da-publicidade",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T18:37:40.000Z"
-    },
-    {
-      "title": "Iphan lança campanha comemorativa de 90 anos e destaca a diversidade cultural brasileira",
-      "url": "https://www.visitebrasilia.com.br/noticias/iphan-lanca-campanha-comemorativa-de-90-anos-e-destaca-a-diversidade-cultural-brasileira",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T18:12:34.000Z"
+      "publishedAt": "2026-12-18T20:43:01.801Z"
     }
   ]
 }
