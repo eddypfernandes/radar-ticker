@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-18T11:00:09.456Z",
+  "updatedAt": "2026-12-18T16:43:10.020Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Mostra de Arte Expansão Cultural abre inscrições para artistas visuais",
+      "url": "https://www.visitebrasilia.com.br/noticias/mostra-de-arte-expansao-cultural-abre-inscricoes-para-artistas-visuais",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-18T16:22:36.000Z"
+    },
+    {
+      "title": "Família Guedes celebra quatro gerações de música mineira em show único no Clube do Choro",
+      "url": "https://www.visitebrasilia.com.br/noticias/familia-guedes-celebra-quatro-geracoes-de-musica-mineira-em-show-unico-no-clube-do-choro",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-18T15:38:06.000Z"
+    },
     {
       "title": "Corrida Tardezinha chega a Brasília em 2027 com show de Thiaguinho",
       "url": "https://www.visitebrasilia.com.br/noticias/corrida-tardezinha-chega-a-brasilia-em-2027-com-show-de-thiaguinho",
@@ -17,81 +31,88 @@
       "publishedAt": "2026-12-17T20:26:31.000Z"
     },
     {
-      "title": "Brasília Cerrado: exposição de brasilienses conquista prata no 16º Prêmio Brasileiro de Design",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-cerrado-exposicao-de-brasilienses-conquista-prata-no-16-premio-brasileiro-de-design",
-      "tipo": "evento",
+      "title": "Mapa do Tambor: catálogo gratuito faz mapeamento da percussão no DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/mapa-do-tambor-catalogo-gratuito-faz-mapeamento-da-percussao-no-df",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-17T14:34:55.000Z"
+      "publishedAt": "2026-12-18T16:20:53.000Z"
     },
     {
-      "title": "Jovem de Expressão promove Natal de Quebrada com programação gratuita para crianças em Ceilândia",
-      "url": "https://www.visitebrasilia.com.br/noticias/jovem-de-expressao-promove-natal-de-quebrada-com-programacao-gratuita-para-criancas-em-ceilandia",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-17T11:25:29.000Z"
-    },
-    {
-      "title": "Caravana Iluminada da Coca-Cola chega ao DF Plaza Shopping neste domingo (20)",
-      "url": "https://www.visitebrasilia.com.br/noticias/caravana-iluminada-da-coca-cola-chega-ao-df-plaza-shopping-neste-domingo-20",
+      "title": "Parque da Cidade recebe feira de adoção de cães e gatos neste sábado, em Brasília",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/parque-da-cidade-recebe-feira-de-adocao-de-caes-e-gatos-neste-sabado-em-brasilia-18122026/",
       "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-17T14:36:35.000Z"
+      "publishedAt": "2026-12-18T14:40:43.000Z"
     },
     {
-      "title": "MP investiga empresa que recebeu R$ 51 mi do GDF por organizar eventos",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/mp-investiga-empresa-que-recebeu-r-51-milhoes-do-gdf-por-organizacao-de-eventos-17122026/",
+      "title": "Hospital de Santa Maria amplia orientações a gestantes e mães de recém-nascidos",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/hospital-de-santa-maria-amplia-orientacoes-a-gestantes-e-maes-de-recem-nascidos-18122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-17T16:15:20.000Z"
+      "publishedAt": "2026-12-18T14:39:41.000Z"
     },
     {
-      "title": "Suspeito de furtar centenas de metros de cabos de energia é preso na Asa Sul",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/suspeito-de-furtar-centenas-de-metros-de-cabos-de-energia-e-preso-na-asa-sul-em-brasilia-17122026/",
+      "title": "DF registra mais de 2.200 desaparecimentos em 2026; 94% das pessoas foram localizadas",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/df-registra-mais-de-2200-desaparecimentos-em-2026-94-das-pessoas-foram-localizadas-18122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-17T16:01:46.000Z"
+      "publishedAt": "2026-12-18T14:34:04.000Z"
     },
     {
-      "title": "Polícia prende suspeitos de atrair vítimas por aplicativos",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/policia-prende-suspeitos-de-atrair-vitimas-por-aplicativos-de-relacionamento-no-df-17122026/",
+      "title": "Detran-DF oferece renovação da CNH pela internet sem taxa para bons condutores",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/detran-df-oferece-renovacao-da-cnh-pela-internet-sem-taxa-para-bons-condutores-18122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-17T15:04:42.000Z"
+      "publishedAt": "2026-12-18T14:31:48.000Z"
     },
     {
-      "title": "Adolescente furta celular de funcionário que dormia em restaurante",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/adolescente-furta-celular-de-funcionario-que-dormia-em-restaurante-em-brasilia-17122026/",
+      "title": "DF permite novo acesso ao Aluguel Social após outro episódio de violência doméstica",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/df-permite-novo-acesso-ao-aluguel-social-apos-outro-episodio-de-violencia-domestica-18122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-17T16:18:55.000Z"
+      "publishedAt": "2026-12-18T14:25:54.000Z"
     },
     {
-      "title": "Homem tem 95% do corpo queimado após incêndio em casa em Santa Maria",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/homem-tem-95-do-corpo-queimado-apos-incendio-em-casa-em-santa-maria-df-17122026/",
+      "title": "UnB inaugura espaço que ensina grmática de forma interativa",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/unb-inaugura-espaco-que-ensina-grmatica-de-forma-interativa-15344852.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-17T15:11:06.000Z"
+      "publishedAt": "2026-12-18T11:38:33.000Z"
     },
     {
-      "title": "Casos de Covid ganham força no Distrito Federal",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/casos-de-covid-ganham-forca-no-distrito-federal-15344734.ghtml",
+      "title": "Família cobra providências após morte de bebê",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/familia-cobra-providencias-apos-morte-de-bebe-15344819.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T10:42:09.000Z"
+      "publishedAt": "2026-12-18T11:25:28.000Z"
     },
     {
-      "title": "PSG vence o Mamelodi e conquista a Copa Intercontinental",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/psg-vence-o-mamelodi-e-conquista-a-copa-intercontinental-15342080.ghtml",
+      "title": "Homem é preso após furtar roupas e objetos de lavanderia na Asa Norte, em Brasília",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/homem-e-preso-apos-furtar-roupas-e-objetos-de-lavanderia-na-asa-norte-em-brasilia-18122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-17T13:56:34.000Z"
+      "publishedAt": "2026-12-18T14:12:44.000Z"
     },
     {
-      "title": "Léo Santana, João Gomes e Sorriso Maroto: confira os eventos do fim de semana no DF",
-      "url": "https://noticias.r7.com/brasilia/leo-santana-joao-gomes-e-sorriso-maroto-confira-os-eventos-do-fim-de-semana-no-df-18122026/",
-      "tipo": "atualidade",
+      "title": "Neoenergia substitui postes que caíram durante temporal entre Gama e Santa Maria (DF)",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/neoenergia-substitui-postes-que-cairam-durante-temporal-entre-gama-e-santa-maria-df-18122026/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T05:00:01.000Z"
+      "publishedAt": "2026-12-18T14:01:13.000Z"
+    },
+    {
+      "title": "Boneco na Praça leva teatro de bonecos, histórias e cultura popular ao Gama",
+      "url": "https://www.visitebrasilia.com.br/noticias/boneco-na-praca-leva-teatro-de-bonecos-historias-e-cultura-popular-ao-gama",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T14:33:21.000Z"
+    },
+    {
+      "title": "Bistrô Maison apresenta Menu do Chef especial de fim de ano com sabores que celebram a tradição",
+      "url": "https://www.visitebrasilia.com.br/noticias/bistro-maison-apresenta-menu-do-chef-especial-de-fim-de-ano-com-sabores-que-celebram-a-tradicao",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T11:49:39.000Z"
     },
     {
       "title": "Decolando Turismo inaugura loja dedicada ao turismo de lazer em Brasília",
@@ -120,27 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-17T18:12:34.000Z"
-    },
-    {
-      "title": "Cine Drive-In de Brasília exibe dobradinha de Vingadores e Duna",
-      "url": "https://www.visitebrasilia.com.br/noticias/cine-drive-in-de-brasilia-exibe-dobradinha-de-vingadores-e-duna",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T17:20:01.000Z"
-    },
-    {
-      "title": "Comediante Niny Magalhães, da Ceilândia, vence o Prêmio Multishow de Humor 2026",
-      "url": "https://www.visitebrasilia.com.br/noticias/niny-magalhaes-da-ceilandia-vence-o-premio-multishow-de-humor-2026",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T16:36:55.000Z"
-    },
-    {
-      "title": "Patroos inaugura novo HUB de negócios e conexões estratégicas em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/patroos-inaugura-novo-hub-de-negocios-e-conexoes-estrategicas-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T16:35:06.000Z"
     }
   ]
 }
