@@ -1,28 +1,7 @@
 {
-  "updatedAt": "2026-12-19T11:41:12.940Z",
+  "updatedAt": "2026-12-19T16:44:25.831Z",
   "validityHours": 24,
   "items": [
-    {
-      "title": "Exposição Brasília Cerrado conquista prata em premiação nacional após sucesso no Manhattan Shopping",
-      "url": "https://www.visitebrasilia.com.br/noticias/apos-temporada-de-sucesso-no-manhattan-shopping-exposicao-brasilia-cerrado-conquista-prata-em-premio-nacional",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-18T16:39:48.000Z"
-    },
-    {
-      "title": "Mostra de Arte Expansão Cultural abre inscrições para artistas visuais",
-      "url": "https://www.visitebrasilia.com.br/noticias/mostra-de-arte-expansao-cultural-abre-inscricoes-para-artistas-visuais",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-18T16:22:36.000Z"
-    },
-    {
-      "title": "Família Guedes celebra quatro gerações de música mineira em show único no Clube do Choro",
-      "url": "https://www.visitebrasilia.com.br/noticias/familia-guedes-celebra-quatro-geracoes-de-musica-mineira-em-show-unico-no-clube-do-choro",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-18T15:38:06.000Z"
-    },
     {
       "title": "Balanço Geral DF / 18/12/2026",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/brasilia-tem-shows-teatro-e-exposicao-gratuita-na-programacao-do-fim-de-semana-18122026/",
@@ -31,39 +10,11 @@
       "publishedAt": "2026-12-18T18:45:51.000Z"
     },
     {
-      "title": "Mapa do Tambor: catálogo gratuito faz mapeamento da percussão no DF",
-      "url": "https://www.visitebrasilia.com.br/noticias/mapa-do-tambor-catalogo-gratuito-faz-mapeamento-da-percussao-no-df",
+      "title": "Cia de Comédia Os Melhores do Mundo apresenta Misticismo no Teatro Royal Tulip",
+      "url": "https://www.visitebrasilia.com.br/noticias/cia-de-comedia-os-melhores-do-mundo-apresenta-misticismo-no-teatro-royal-tulip",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T16:20:53.000Z"
-    },
-    {
-      "title": "Nova sede da 2ª Delegacia da Mulher amplia atendimento em Ceilândia",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/nova-sede-da-2-delegacia-da-mulher-amplia-atendimento-em-ceilandia-df-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T13:13:20.000Z"
-    },
-    {
-      "title": "Entenda regra que amplia acesso ao auxílio Aluguel Social",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/df-permite-novo-acesso-ao-aluguel-social-apos-outro-episodio-de-violencia-domestica-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T14:25:54.000Z"
-    },
-    {
-      "title": "Parque da Cidade terá feira de adoção de pets no sábado",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/parque-da-cidade-recebe-feira-de-adocao-de-caes-e-gatos-neste-sabado-em-brasilia-18122026/",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2026-12-18T14:40:43.000Z"
-    },
-    {
-      "title": "MPDFT: Operação Calígula apura suspeita de sobrepreço de R$ 10 milhões em eventos do Governo do Distrito Federal",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/operacao-caligula-apura-suspeita-de-sobrepreco-de-r-10-milhoes-em-eventos-do-gdf-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T12:43:11.000Z"
+      "publishedAt": "2026-12-19T16:05:45.000Z"
     },
     {
       "title": "Casapark surpreende com instalação natalina que convida à interação",
@@ -71,20 +22,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T01:36:12.000Z"
-    },
-    {
-      "title": "Distrito Federal tem 144 casos confirmados de mpox, dos quais 128 são de moradores da capital do país",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/df-confirma-144-casos-de-mpox-dos-quais-128-sao-de-moradores-da-capital-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T13:23:36.000Z"
-    },
-    {
-      "title": "Detran oferece renovação da CNH on-line e sem taxa para bons condutores",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/detran-df-oferece-renovacao-da-cnh-pela-internet-sem-taxa-para-bons-condutores-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T14:31:48.000Z"
     },
     {
       "title": "Visite Brasília implementa nova ferramenta de acessibilidade para leitura de matérias em áudio",
@@ -108,6 +45,41 @@
       "publishedAt": "2026-12-18T20:47:42.000Z"
     },
     {
+      "title": "Alexandre de Moraes aplica Lei da Dosimetria e reduz pena de ‘Débora do Batom’",
+      "url": "https://noticias.r7.com/brasilia/moraes-aplica-lei-da-dosimetria-e-reduz-pena-de-debora-do-batom-18122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T21:28:01.386Z"
+    },
+    {
+      "title": "Moraes arquiva ação sobre suposta interferência de Bolsonaro na PF",
+      "url": "https://noticias.r7.com/brasilia/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-policia-federal-18122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T17:16:15.065Z"
+    },
+    {
+      "title": "Moraes reduz penas de mais 40 condenados pelo 8 de Janeiro e total chega a 107 casos",
+      "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T16:22:20.385Z"
+    },
+    {
+      "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
+      "url": "https://noticias.r7.com/brasilia/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias-19122026/",
+      "tipo": "dica",
+      "urgente": false,
+      "publishedAt": "2026-12-19T13:08:38.528Z"
+    },
+    {
+      "title": "Receita Federal abre concurso com 146 vagas e salários de R$ 22 mil",
+      "url": "https://www.metropoles.com/distrito-federal/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-r-22-mil",
+      "tipo": "vaga",
+      "urgente": false,
+      "publishedAt": "2026-12-19T13:40:00.000Z"
+    },
+    {
       "title": "Programa Educativo do Centro Cultural TCU oferece oficinas criativas nas férias escolares",
       "url": "https://www.visitebrasilia.com.br/noticias/programa-educativo-do-centro-cultural-tcu-oferece-oficinas-criativas-nas-ferias-escolares",
       "tipo": "noticia",
@@ -122,25 +94,53 @@
       "publishedAt": "2026-12-18T17:08:31.000Z"
     },
     {
-      "title": "Boneco na Praça leva teatro de bonecos, histórias e cultura popular ao Gama",
-      "url": "https://www.visitebrasilia.com.br/noticias/boneco-na-praca-leva-teatro-de-bonecos-historias-e-cultura-popular-ao-gama",
+      "title": "TRE-PR afirma que recebeu decisão do STF sobre Dallagnol após início da diplomação",
+      "url": "https://noticias.r7.com/brasilia/tre-pr-afirma-que-recebeu-decisao-do-stf-sobre-dallagnol-apos-inicio-da-diplomacao-19122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T14:33:21.000Z"
+      "publishedAt": "2026-12-19T15:02:13.976Z"
     },
     {
-      "title": "Bistrô Maison apresenta Menu do Chef especial de fim de ano com sabores que celebram a tradição",
-      "url": "https://www.visitebrasilia.com.br/noticias/bistro-maison-apresenta-menu-do-chef-especial-de-fim-de-ano-com-sabores-que-celebram-a-tradicao",
+      "title": "Gilmar Mendes marca audiência sobre reparação em Brumadinho para o dia em que tragédia completa oito anos",
+      "url": "https://noticias.r7.com/brasilia/gilmar-mendes-marca-audiencia-sobre-reparacao-em-brumadinho-para-o-dia-em-que-tragedia-completa-oito-anos-19122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T11:49:39.000Z"
+      "publishedAt": "2026-12-19T14:01:13.710Z"
     },
     {
-      "title": "Alexandre de Moraes aplica Lei da Dosimetria e reduz pena de ‘Débora do Batom’",
-      "url": "https://noticias.r7.com/brasilia/moraes-aplica-lei-da-dosimetria-e-reduz-pena-de-debora-do-batom-18122026/",
+      "title": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+      "url": "https://noticias.r7.com/brasilia/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51-19122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T21:28:01.386Z"
+      "publishedAt": "2026-12-19T13:20:00.411Z"
+    },
+    {
+      "title": "Orçamento de 2027 prevê R$ 214 bilhões para educação, 54% a mais do que o piso constitucional",
+      "url": "https://noticias.r7.com/brasilia/orcamento-de-2027-preve-r-214-bilhoes-para-educacao-54-a-mais-do-que-o-piso-constitucional-19122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T05:00:01.000Z"
+    },
+    {
+      "title": "Caso Deltan Dallagnol expõe novo racha no STF e amplia tensão entre ministros",
+      "url": "https://noticias.r7.com/brasilia/caso-dallagnol-expoe-novo-racha-no-stf-e-amplia-tensao-entre-ministros-19122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T05:00:01.000Z"
+    },
+    {
+      "title": "Código de Ética vira teste de sintonia no STF e expõe resistências às novas regras",
+      "url": "https://noticias.r7.com/brasilia/codigo-de-etica-vira-teste-de-unidade-da-corte-e-expoe-resistencia-a-novas-regras-no-stf-21122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T05:00:01.000Z"
+    },
+    {
+      "title": "Fim da escala 6x1 põe conta bilionária na mesa do varejo às vésperas do Natal",
+      "url": "https://noticias.r7.com/economia/fim-da-escala-6x1-poe-conta-bilionaria-na-mesa-do-varejo-as-vesperas-do-natal-19122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T12:08:29.659Z"
     }
   ]
 }
