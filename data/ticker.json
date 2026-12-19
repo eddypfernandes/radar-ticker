@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:59:04.614Z",
+  "updatedAt": "2026-12-19T00:18:47.367Z",
   "validityHours": 24,
   "items": [
     {
@@ -31,7 +31,14 @@
       "publishedAt": "2026-12-18T08:18:27.000Z"
     },
     {
-      "title": "Balanço Geral DF / HÁ 2 HORAS",
+      "title": "COFFITO lança memorial histórico, plataforma de cursos e promove primeiro evento científico",
+      "url": "https://noticias.r7.com/brasilia/coffito-lanca-memorial-historico-plataforma-de-cursos-e-promove-primeiro-evento-cientifico-18122026/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-18T23:04:10.692Z"
+    },
+    {
+      "title": "Balanço Geral DF / 18/12/2026",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/brasilia-tem-shows-teatro-e-exposicao-gratuita-na-programacao-do-fim-de-semana-18122026/",
       "tipo": "evento",
       "urgente": false,
@@ -73,13 +80,6 @@
       "publishedAt": "2026-12-18T12:43:11.000Z"
     },
     {
-      "title": "UnB inaugura espaço que ensina grmática de forma interativa",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/unb-inaugura-espaco-que-ensina-grmatica-de-forma-interativa-15344852.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T11:38:33.000Z"
-    },
-    {
       "title": "Distrito Federal tem 144 casos confirmados de mpox, dos quais 128 são de moradores da capital do país",
       "url": "https://noticias.r7.com/brasilia/df-record/video/df-confirma-144-casos-de-mpox-dos-quais-128-sao-de-moradores-da-capital-18122026/",
       "tipo": "noticia",
@@ -94,18 +94,18 @@
       "publishedAt": "2026-12-18T14:31:48.000Z"
     },
     {
+      "title": "Visite Brasília implementa nova ferramenta de acessibilidade para leitura de matérias em áudio",
+      "url": "https://www.visitebrasilia.com.br/noticias/visite-brasilia-implementa-nova-ferramenta-de-acessibilidade-para-leitura-de-materias-em-audio",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T21:00:34.000Z"
+    },
+    {
       "title": "Gravação do DVD de Pedro Paulo & Matheus em Brasília tem mesas esgotadas e últimos ingressos à venda",
       "url": "https://www.visitebrasilia.com.br/noticias/gravacao-do-dvd-de-pedro-paulo-matheus-em-brasilia-tem-mesas-esgotadas-e-ultimos-ingressos-a-venda",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-18T20:47:42.000Z"
-    },
-    {
-      "title": "Programa Educativo do Centro Cultural TCU oferece oficinas criativas nas férias escolares",
-      "url": "https://www.visitebrasilia.com.br/noticias/programa-educativo-do-centro-cultural-tcu-oferece-oficinas-criativas-nas-ferias-escolares",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T20:08:26.000Z"
     },
     {
       "title": "Guilherme Balduino lança livro de desenhos sobre o cansaço da vida contemporânea",
@@ -129,18 +129,18 @@
       "publishedAt": "2026-12-18T11:49:39.000Z"
     },
     {
-      "title": "Decolando Turismo inaugura loja dedicada ao turismo de lazer em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/decolando-turismo-inaugura-loja-dedicada-ao-turismo-de-lazer-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-17T21:22:57.000Z"
-    },
-    {
       "title": "Alexandre de Moraes aplica Lei da Dosimetria e reduz pena de ‘Débora do Batom’",
       "url": "https://noticias.r7.com/brasilia/moraes-aplica-lei-da-dosimetria-e-reduz-pena-de-debora-do-batom-18122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T20:43:01.801Z"
+      "publishedAt": "2026-12-18T21:28:01.386Z"
+    },
+    {
+      "title": "Mendonça bloqueia contas e bens de Ibaneis e Rueda no caso Master",
+      "url": "https://noticias.r7.com/brasilia/mendonca-bloqueia-contas-e-bens-de-ibaneis-e-rueda-no-caso-master-18122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T14:07:04.615Z"
     }
   ]
 }
