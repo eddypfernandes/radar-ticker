@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:38:01.707Z",
+  "updatedAt": "2026-12-19T11:41:12.940Z",
   "validityHours": 24,
   "items": [
     {
@@ -22,20 +22,6 @@
       "tipo": "evento",
       "urgente": false,
       "publishedAt": "2026-12-18T15:38:06.000Z"
-    },
-    {
-      "title": "Corrida Tardezinha chega a Brasília em 2027 com show de Thiaguinho",
-      "url": "https://www.visitebrasilia.com.br/noticias/corrida-tardezinha-chega-a-brasilia-em-2027-com-show-de-thiaguinho",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-18T08:18:27.000Z"
-    },
-    {
-      "title": "COFFITO lança memorial histórico, plataforma de cursos e promove primeiro evento científico",
-      "url": "https://noticias.r7.com/brasilia/coffito-lanca-memorial-historico-plataforma-de-cursos-e-promove-primeiro-evento-cientifico-18122026/",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-18T23:04:10.692Z"
     },
     {
       "title": "Balanço Geral DF / 18/12/2026",
@@ -80,6 +66,13 @@
       "publishedAt": "2026-12-18T12:43:11.000Z"
     },
     {
+      "title": "Casapark surpreende com instalação natalina que convida à interação",
+      "url": "https://www.visitebrasilia.com.br/noticias/casapark-surpreende-com-instalacao-natalina-que-convida-a-interacao",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T01:36:12.000Z"
+    },
+    {
       "title": "Distrito Federal tem 144 casos confirmados de mpox, dos quais 128 são de moradores da capital do país",
       "url": "https://noticias.r7.com/brasilia/df-record/video/df-confirma-144-casos-de-mpox-dos-quais-128-sao-de-moradores-da-capital-18122026/",
       "tipo": "noticia",
@@ -92,13 +85,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-18T14:31:48.000Z"
-    },
-    {
-      "title": "Casapark surpreende com instalação natalina que convida à interação",
-      "url": "https://www.visitebrasilia.com.br/noticias/casapark-surpreende-com-instalacao-natalina-que-convida-a-interacao",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T01:36:12.000Z"
     },
     {
       "title": "Visite Brasília implementa nova ferramenta de acessibilidade para leitura de matérias em áudio",
@@ -141,6 +127,20 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-18T14:33:21.000Z"
+    },
+    {
+      "title": "Bistrô Maison apresenta Menu do Chef especial de fim de ano com sabores que celebram a tradição",
+      "url": "https://www.visitebrasilia.com.br/noticias/bistro-maison-apresenta-menu-do-chef-especial-de-fim-de-ano-com-sabores-que-celebram-a-tradicao",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T11:49:39.000Z"
+    },
+    {
+      "title": "Alexandre de Moraes aplica Lei da Dosimetria e reduz pena de ‘Débora do Batom’",
+      "url": "https://noticias.r7.com/brasilia/moraes-aplica-lei-da-dosimetria-e-reduz-pena-de-debora-do-batom-18122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T21:28:01.386Z"
     }
   ]
 }
