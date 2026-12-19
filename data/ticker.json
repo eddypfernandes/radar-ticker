@@ -1,13 +1,34 @@
 {
-  "updatedAt": "2026-12-19T16:44:25.831Z",
+  "updatedAt": "2026-12-19T20:06:50.662Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Balanço Geral DF / 18/12/2026",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/brasilia-tem-shows-teatro-e-exposicao-gratuita-na-programacao-do-fim-de-semana-18122026/",
-      "tipo": "evento",
+      "title": "Samba do Chester: samba natalino é tradição na Estação Guará",
+      "url": "https://www.visitebrasilia.com.br/noticias/samba-do-chester-samba-natalino-e-tradicao-na-estacao-guara",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T18:45:51.000Z"
+      "publishedAt": "2026-12-19T17:55:15.000Z"
+    },
+    {
+      "title": "Espelunca infusiona uísque em trufa negra, faz o próprio ginger ale e vai na contramão da coquetelaria clarificada",
+      "url": "https://www.visitebrasilia.com.br/noticias/espelunca-infusiona-uisque-em-trufa-negra-faz-o-proprio-ginger-ale-e-vai-na-contramao-da-coquetelaria-clarificada",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T19:01:44.000Z"
+    },
+    {
+      "title": "Taco Bell lança nova versão do burrito com batata frita por tempo limitado em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/taco-bell-lanca-nova-versao-do-burrito-com-batata-frita-por-tempo-limitado-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T16:54:00.000Z"
+    },
+    {
+      "title": "Brasília ganha nova micareta com Alinne Rosa no comando do trio elétrico",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-ganha-nova-micareta-com-alinne-rosa-no-comando-do-trio-eletrico",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T16:42:24.000Z"
     },
     {
       "title": "Cia de Comédia Os Melhores do Mundo apresenta Misticismo no Teatro Royal Tulip",
@@ -15,6 +36,27 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T16:05:45.000Z"
+    },
+    {
+      "title": "Alexandre de Moraes aplica Lei da Dosimetria e reduz pena de ‘Débora do Batom’",
+      "url": "https://noticias.r7.com/brasilia/moraes-aplica-lei-da-dosimetria-e-reduz-pena-de-debora-do-batom-18122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T21:28:01.386Z"
+    },
+    {
+      "title": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE",
+      "url": "https://noticias.r7.com/brasilia/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse-19122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T19:11:26.272Z"
+    },
+    {
+      "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
+      "url": "https://noticias.r7.com/brasilia/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias-19122026/",
+      "tipo": "dica",
+      "urgente": false,
+      "publishedAt": "2026-12-19T13:08:38.528Z"
     },
     {
       "title": "Casapark surpreende com instalação natalina que convida à interação",
@@ -45,41 +87,6 @@
       "publishedAt": "2026-12-18T20:47:42.000Z"
     },
     {
-      "title": "Alexandre de Moraes aplica Lei da Dosimetria e reduz pena de ‘Débora do Batom’",
-      "url": "https://noticias.r7.com/brasilia/moraes-aplica-lei-da-dosimetria-e-reduz-pena-de-debora-do-batom-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T21:28:01.386Z"
-    },
-    {
-      "title": "Moraes arquiva ação sobre suposta interferência de Bolsonaro na PF",
-      "url": "https://noticias.r7.com/brasilia/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-policia-federal-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T17:16:15.065Z"
-    },
-    {
-      "title": "Moraes reduz penas de mais 40 condenados pelo 8 de Janeiro e total chega a 107 casos",
-      "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T16:22:20.385Z"
-    },
-    {
-      "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
-      "url": "https://noticias.r7.com/brasilia/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias-19122026/",
-      "tipo": "dica",
-      "urgente": false,
-      "publishedAt": "2026-12-19T13:08:38.528Z"
-    },
-    {
-      "title": "Receita Federal abre concurso com 146 vagas e salários de R$ 22 mil",
-      "url": "https://www.metropoles.com/distrito-federal/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-r-22-mil",
-      "tipo": "vaga",
-      "urgente": false,
-      "publishedAt": "2026-12-19T13:40:00.000Z"
-    },
-    {
       "title": "Programa Educativo do Centro Cultural TCU oferece oficinas criativas nas férias escolares",
       "url": "https://www.visitebrasilia.com.br/noticias/programa-educativo-do-centro-cultural-tcu-oferece-oficinas-criativas-nas-ferias-escolares",
       "tipo": "noticia",
@@ -87,11 +94,18 @@
       "publishedAt": "2026-12-18T20:08:26.000Z"
     },
     {
-      "title": "Guilherme Balduino lança livro de desenhos sobre o cansaço da vida contemporânea",
-      "url": "https://www.visitebrasilia.com.br/noticias/guilherme-balduino-lanca-livro-de-desenhos-sobre-o-cansaco-da-vida-contemporanea",
+      "title": "Lula comenta sobre ‘pluralidade’ do PT após filiação de Erika Hilton e Boulos",
+      "url": "https://noticias.r7.com/brasilia/lula-comenta-sobre-pluralidade-do-pt-apos-filiacao-de-erika-hilton-e-boulos-19122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-18T17:08:31.000Z"
+      "publishedAt": "2026-12-19T16:01:35.192Z"
+    },
+    {
+      "title": "Moraes reduz penas de mais 40 condenados pelo 8 de Janeiro e total chega a 107 casos",
+      "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T16:22:20.385Z"
     },
     {
       "title": "TRE-PR afirma que recebeu decisão do STF sobre Dallagnol após início da diplomação",
@@ -115,25 +129,11 @@
       "publishedAt": "2026-12-19T13:20:00.411Z"
     },
     {
-      "title": "Orçamento de 2027 prevê R$ 214 bilhões para educação, 54% a mais do que o piso constitucional",
-      "url": "https://noticias.r7.com/brasilia/orcamento-de-2027-preve-r-214-bilhoes-para-educacao-54-a-mais-do-que-o-piso-constitucional-19122026/",
+      "title": "Comissão de Ética mantém censura ética a ex-chefes da ANTT",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/comissao-de-etica-mantem-censura-etica-a-ex-chefes-da-antt-19122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T05:00:01.000Z"
-    },
-    {
-      "title": "Caso Deltan Dallagnol expõe novo racha no STF e amplia tensão entre ministros",
-      "url": "https://noticias.r7.com/brasilia/caso-dallagnol-expoe-novo-racha-no-stf-e-amplia-tensao-entre-ministros-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T05:00:01.000Z"
-    },
-    {
-      "title": "Código de Ética vira teste de sintonia no STF e expõe resistências às novas regras",
-      "url": "https://noticias.r7.com/brasilia/codigo-de-etica-vira-teste-de-unidade-da-corte-e-expoe-resistencia-a-novas-regras-no-stf-21122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T05:00:01.000Z"
+      "publishedAt": "2026-12-19T18:00:00.000Z"
     },
     {
       "title": "Fim da escala 6x1 põe conta bilionária na mesa do varejo às vésperas do Natal",
