@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:06:50.662Z",
+  "updatedAt": "2026-12-19T23:20:09.600Z",
   "validityHours": 24,
   "items": [
     {
@@ -8,6 +8,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T17:55:15.000Z"
+    },
+    {
+      "title": "Vinhos para acompanhar a ceia de Natal: um guia para acertar na escolha",
+      "url": "https://www.visitebrasilia.com.br/noticias/vinhos-para-acompanhar-a-ceia-de-natal-um-guia-para-acertar-na-escolha",
+      "tipo": "dica",
+      "urgente": false,
+      "publishedAt": "2026-12-19T20:28:16.000Z"
     },
     {
       "title": "Espelunca infusiona uísque em trufa negra, faz o próprio ginger ale e vai na contramão da coquetelaria clarificada",
@@ -31,18 +38,11 @@
       "publishedAt": "2026-12-19T16:42:24.000Z"
     },
     {
-      "title": "Cia de Comédia Os Melhores do Mundo apresenta Misticismo no Teatro Royal Tulip",
-      "url": "https://www.visitebrasilia.com.br/noticias/cia-de-comedia-os-melhores-do-mundo-apresenta-misticismo-no-teatro-royal-tulip",
+      "title": "Governo publica MP após acordo para socorrer BRB ser homologado pelo Supremo",
+      "url": "https://noticias.r7.com/brasilia/governo-publica-mp-apos-acordo-para-socorrer-brb-ser-homologado-pelo-supremo-19122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T16:05:45.000Z"
-    },
-    {
-      "title": "Alexandre de Moraes aplica Lei da Dosimetria e reduz pena de ‘Débora do Batom’",
-      "url": "https://noticias.r7.com/brasilia/moraes-aplica-lei-da-dosimetria-e-reduz-pena-de-debora-do-batom-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T21:28:01.386Z"
+      "publishedAt": "2026-12-19T22:06:28.453Z"
     },
     {
       "title": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE",
@@ -52,11 +52,18 @@
       "publishedAt": "2026-12-19T19:11:26.272Z"
     },
     {
-      "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
-      "url": "https://noticias.r7.com/brasilia/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias-19122026/",
-      "tipo": "dica",
+      "title": "Lula comenta sobre ‘pluralidade’ do PT após filiação de Erika Hilton e Boulos",
+      "url": "https://noticias.r7.com/brasilia/lula-comenta-sobre-pluralidade-do-pt-apos-filiacao-de-erika-hilton-e-boulos-19122026/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T13:08:38.528Z"
+      "publishedAt": "2026-12-19T16:01:35.192Z"
+    },
+    {
+      "title": "Cia de Comédia Os Melhores do Mundo apresenta Misticismo no Teatro Royal Tulip",
+      "url": "https://www.visitebrasilia.com.br/noticias/cia-de-comedia-os-melhores-do-mundo-apresenta-misticismo-no-teatro-royal-tulip",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T16:05:45.000Z"
     },
     {
       "title": "Casapark surpreende com instalação natalina que convida à interação",
@@ -64,41 +71,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T01:36:12.000Z"
-    },
-    {
-      "title": "Visite Brasília implementa nova ferramenta de acessibilidade para leitura de matérias em áudio",
-      "url": "https://www.visitebrasilia.com.br/noticias/visite-brasilia-implementa-nova-ferramenta-de-acessibilidade-para-leitura-de-materias-em-audio",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T21:00:34.000Z"
-    },
-    {
-      "title": "Projeto “Inclusão sobre Rodas” promove cultura hip-hop e combate ao capacitismo em Ceilândia Norte neste sábado (19)",
-      "url": "https://www.visitebrasilia.com.br/noticias/cultura-hip-hop-e-combate-ao-capacitismo-2-edicao-do-projeto-inclusao-sobre-rodas-ocupa-ceilandia-norte-neste-sabado-19",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2026-12-18T20:51:38.000Z"
-    },
-    {
-      "title": "Gravação do DVD de Pedro Paulo & Matheus em Brasília tem mesas esgotadas e últimos ingressos à venda",
-      "url": "https://www.visitebrasilia.com.br/noticias/gravacao-do-dvd-de-pedro-paulo-matheus-em-brasilia-tem-mesas-esgotadas-e-ultimos-ingressos-a-venda",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T20:47:42.000Z"
-    },
-    {
-      "title": "Programa Educativo do Centro Cultural TCU oferece oficinas criativas nas férias escolares",
-      "url": "https://www.visitebrasilia.com.br/noticias/programa-educativo-do-centro-cultural-tcu-oferece-oficinas-criativas-nas-ferias-escolares",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T20:08:26.000Z"
-    },
-    {
-      "title": "Lula comenta sobre ‘pluralidade’ do PT após filiação de Erika Hilton e Boulos",
-      "url": "https://noticias.r7.com/brasilia/lula-comenta-sobre-pluralidade-do-pt-apos-filiacao-de-erika-hilton-e-boulos-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T16:01:35.192Z"
     },
     {
       "title": "Moraes reduz penas de mais 40 condenados pelo 8 de Janeiro e total chega a 107 casos",
@@ -115,18 +87,32 @@
       "publishedAt": "2026-12-19T15:02:13.976Z"
     },
     {
-      "title": "Gilmar Mendes marca audiência sobre reparação em Brumadinho para o dia em que tragédia completa oito anos",
-      "url": "https://noticias.r7.com/brasilia/gilmar-mendes-marca-audiencia-sobre-reparacao-em-brumadinho-para-o-dia-em-que-tragedia-completa-oito-anos-19122026/",
+      "title": "Quais argumentos as empresas usaram para convencer o governo a adiar a Reforma Tributária?",
+      "url": "https://noticias.r7.com/brasilia/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria-19122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T14:01:13.710Z"
+      "publishedAt": "2026-12-19T20:43:38.044Z"
     },
     {
-      "title": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
-      "url": "https://noticias.r7.com/brasilia/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51-19122026/",
+      "title": "Setor produtivo elogia adiamento da Reforma Tributária e diz que medida reduz riscos",
+      "url": "https://noticias.r7.com/economia/setor-produtivo-elogia-adiamento-da-reforma-tributaria-e-diz-que-medida-reduz-riscos-19122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T13:20:00.411Z"
+      "publishedAt": "2026-12-19T21:00:30.737Z"
+    },
+    {
+      "title": "XP faz 25 anos no mercado financeiro e lança documentário com trajetória de investimentos",
+      "url": "https://noticias.r7.com/economia/xp-faz-25-anos-no-mercado-financeiro-e-lanca-documentario-com-trajetoria-de-investimentos-19122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T20:47:24.136Z"
+    },
+    {
+      "title": "Governo anuncia acordo para adiar novos impostos da Reforma Tributária para março",
+      "url": "https://noticias.r7.com/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco-19122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T19:24:40.407Z"
     },
     {
       "title": "Comissão de Ética mantém censura ética a ex-chefes da ANTT",
@@ -134,13 +120,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "title": "Fim da escala 6x1 põe conta bilionária na mesa do varejo às vésperas do Natal",
-      "url": "https://noticias.r7.com/economia/fim-da-escala-6x1-poe-conta-bilionaria-na-mesa-do-varejo-as-vesperas-do-natal-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T12:08:29.659Z"
     }
   ]
 }
