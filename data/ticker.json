@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T00:18:47.367Z",
+  "updatedAt": "2026-12-19T05:38:01.707Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Após temporada de sucesso no Manhattan Shopping, exposição Brasília Cerrado conquista prata em prêmio nacional",
+      "title": "Exposição Brasília Cerrado conquista prata em premiação nacional após sucesso no Manhattan Shopping",
       "url": "https://www.visitebrasilia.com.br/noticias/apos-temporada-de-sucesso-no-manhattan-shopping-exposicao-brasilia-cerrado-conquista-prata-em-premio-nacional",
       "tipo": "evento",
       "urgente": false,
@@ -94,6 +94,13 @@
       "publishedAt": "2026-12-18T14:31:48.000Z"
     },
     {
+      "title": "Casapark surpreende com instalação natalina que convida à interação",
+      "url": "https://www.visitebrasilia.com.br/noticias/casapark-surpreende-com-instalacao-natalina-que-convida-a-interacao",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T01:36:12.000Z"
+    },
+    {
       "title": "Visite Brasília implementa nova ferramenta de acessibilidade para leitura de matérias em áudio",
       "url": "https://www.visitebrasilia.com.br/noticias/visite-brasilia-implementa-nova-ferramenta-de-acessibilidade-para-leitura-de-materias-em-audio",
       "tipo": "noticia",
@@ -101,11 +108,25 @@
       "publishedAt": "2026-12-18T21:00:34.000Z"
     },
     {
+      "title": "Projeto “Inclusão sobre Rodas” promove cultura hip-hop e combate ao capacitismo em Ceilândia Norte neste sábado (19)",
+      "url": "https://www.visitebrasilia.com.br/noticias/cultura-hip-hop-e-combate-ao-capacitismo-2-edicao-do-projeto-inclusao-sobre-rodas-ocupa-ceilandia-norte-neste-sabado-19",
+      "tipo": "atualidade",
+      "urgente": false,
+      "publishedAt": "2026-12-18T20:51:38.000Z"
+    },
+    {
       "title": "Gravação do DVD de Pedro Paulo & Matheus em Brasília tem mesas esgotadas e últimos ingressos à venda",
       "url": "https://www.visitebrasilia.com.br/noticias/gravacao-do-dvd-de-pedro-paulo-matheus-em-brasilia-tem-mesas-esgotadas-e-ultimos-ingressos-a-venda",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-18T20:47:42.000Z"
+    },
+    {
+      "title": "Programa Educativo do Centro Cultural TCU oferece oficinas criativas nas férias escolares",
+      "url": "https://www.visitebrasilia.com.br/noticias/programa-educativo-do-centro-cultural-tcu-oferece-oficinas-criativas-nas-ferias-escolares",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-18T20:08:26.000Z"
     },
     {
       "title": "Guilherme Balduino lança livro de desenhos sobre o cansaço da vida contemporânea",
@@ -120,27 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-18T14:33:21.000Z"
-    },
-    {
-      "title": "Bistrô Maison apresenta Menu do Chef especial de fim de ano com sabores que celebram a tradição",
-      "url": "https://www.visitebrasilia.com.br/noticias/bistro-maison-apresenta-menu-do-chef-especial-de-fim-de-ano-com-sabores-que-celebram-a-tradicao",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T11:49:39.000Z"
-    },
-    {
-      "title": "Alexandre de Moraes aplica Lei da Dosimetria e reduz pena de ‘Débora do Batom’",
-      "url": "https://noticias.r7.com/brasilia/moraes-aplica-lei-da-dosimetria-e-reduz-pena-de-debora-do-batom-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T21:28:01.386Z"
-    },
-    {
-      "title": "Mendonça bloqueia contas e bens de Ibaneis e Rueda no caso Master",
-      "url": "https://noticias.r7.com/brasilia/mendonca-bloqueia-contas-e-bens-de-ibaneis-e-rueda-no-caso-master-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-18T14:07:04.615Z"
     }
   ]
 }
