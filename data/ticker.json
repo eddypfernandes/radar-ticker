@@ -1,13 +1,76 @@
 {
-  "updatedAt": "2026-12-20T02:12:18.505Z",
+  "updatedAt": "2026-12-20T08:38:51.663Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Samba do Chester: samba natalino é tradição na Estação Guará",
+      "url": "https://www.visitebrasilia.com.br/noticias/samba-do-chester-samba-natalino-e-tradicao-na-estacao-guara",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T17:55:15.000Z"
+    },
+    {
+      "title": "Vinhos para acompanhar a ceia de Natal: um guia para acertar na escolha",
+      "url": "https://www.visitebrasilia.com.br/noticias/vinhos-para-acompanhar-a-ceia-de-natal-um-guia-para-acertar-na-escolha",
+      "tipo": "dica",
+      "urgente": false,
+      "publishedAt": "2026-12-19T20:28:16.000Z"
+    },
+    {
+      "title": "Espelunca infusiona uísque em trufa negra, faz o próprio ginger ale e vai na contramão da coquetelaria clarificada",
+      "url": "https://www.visitebrasilia.com.br/noticias/espelunca-infusiona-uisque-em-trufa-negra-faz-o-proprio-ginger-ale-e-vai-na-contramao-da-coquetelaria-clarificada",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T19:01:44.000Z"
+    },
+    {
+      "title": "Taco Bell lança nova versão do burrito com batata frita por tempo limitado em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/taco-bell-lanca-nova-versao-do-burrito-com-batata-frita-por-tempo-limitado-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T16:54:00.000Z"
+    },
+    {
+      "title": "Brasília ganha nova micareta com Alinne Rosa no comando do trio elétrico",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-ganha-nova-micareta-com-alinne-rosa-no-comando-do-trio-eletrico",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T16:42:24.000Z"
+    },
+    {
+      "title": "Escala 5x2: veja o que muda nas férias, horas extras e jornadas especiais",
+      "url": "https://noticias.r7.com/brasilia/escala-5x2-veja-o-que-muda-nas-ferias-horas-extras-e-jornadas-especiais-18122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T05:00:00.000Z"
+    },
+    {
+      "title": "Inflação e juros elevados devem limitar o crescimento da economia brasileira; veja cenário para 2027",
+      "url": "https://noticias.r7.com/brasilia/inflacao-e-juros-elevados-devem-limitar-o-crescimento-da-economia-brasileira-veja-cenario-para-2027-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T05:00:00.000Z"
+    },
+    {
+      "title": "Lei da Dosimetria pode reduzir penas de militares condenados, mas não barra perda de patente",
+      "url": "https://noticias.r7.com/brasilia/lei-da-dosimetria-pode-reduzir-penas-de-militares-condenados-mas-nao-barra-perda-de-patente-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T05:00:00.000Z"
+    },
     {
       "title": "Cia de Comédia Os Melhores do Mundo apresenta Misticismo no Teatro Royal Tulip",
       "url": "https://www.visitebrasilia.com.br/noticias/cia-de-comedia-os-melhores-do-mundo-apresenta-misticismo-no-teatro-royal-tulip",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T16:05:45.000Z"
+    },
+    {
+      "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+      "url": "https://noticias.r7.com/brasilia/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios-19122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-19T22:18:04.554Z"
     },
     {
       "title": "Governo publica MP após acordo para socorrer BRB ser homologado pelo Supremo",
@@ -17,39 +80,18 @@
       "publishedAt": "2026-12-19T22:06:28.453Z"
     },
     {
-      "title": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE",
-      "url": "https://noticias.r7.com/brasilia/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T19:11:26.272Z"
-    },
-    {
-      "title": "Lula comenta sobre ‘pluralidade’ do PT após filiação de Erika Hilton e Boulos",
-      "url": "https://noticias.r7.com/brasilia/lula-comenta-sobre-pluralidade-do-pt-apos-filiacao-de-erika-hilton-e-boulos-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T16:01:35.192Z"
-    },
-    {
-      "title": "Moraes reduz penas de mais 40 condenados pelo 8 de Janeiro e total chega a 107 casos",
-      "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T16:22:20.385Z"
-    },
-    {
-      "title": "TRE-PR afirma que recebeu decisão do STF sobre Dallagnol após início da diplomação",
-      "url": "https://noticias.r7.com/brasilia/tre-pr-afirma-que-recebeu-decisao-do-stf-sobre-dallagnol-apos-inicio-da-diplomacao-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T15:02:13.976Z"
-    },
-    {
       "title": "Quais argumentos as empresas usaram para convencer o governo a adiar a Reforma Tributária?",
       "url": "https://noticias.r7.com/brasilia/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria-19122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T20:43:38.044Z"
+    },
+    {
+      "title": "Governo federal gastou R$ 2 bilhões em viagens em 2026",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/governo-federal-gastou-r-2-bilhoes-em-viagens-em-2026-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T05:00:00.000Z"
     },
     {
       "title": "Setor produtivo elogia adiamento da Reforma Tributária e diz que medida reduz riscos",
@@ -71,13 +113,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-20T00:38:31.343Z"
-    },
-    {
-      "title": "Comissão de Ética mantém censura ética a ex-chefes da ANTT",
-      "url": "https://noticias.r7.com/prisma/r7-planalto/comissao-de-etica-mantem-censura-etica-a-ex-chefes-da-antt-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T18:00:00.000Z"
     }
   ]
 }
