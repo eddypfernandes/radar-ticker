@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:38:51.663Z",
+  "updatedAt": "2026-12-20T15:08:11.023Z",
   "validityHours": 24,
   "items": [
     {
@@ -8,6 +8,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T17:55:15.000Z"
+    },
+    {
+      "title": "Clube do Choro de Brasília apresenta “Entre Raízes e Asas Mineiras”",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-apresenta-entre-raizes-e-asas-mineiras",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T14:55:02.000Z"
     },
     {
       "title": "Vinhos para acompanhar a ceia de Natal: um guia para acertar na escolha",
@@ -31,11 +38,11 @@
       "publishedAt": "2026-12-19T16:54:00.000Z"
     },
     {
-      "title": "Brasília ganha nova micareta com Alinne Rosa no comando do trio elétrico",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-ganha-nova-micareta-com-alinne-rosa-no-comando-do-trio-eletrico",
+      "title": "Mais lida de janeiro: Brasil prepara plano de contingência após ataque dos EUA à Venezuela",
+      "url": "https://noticias.r7.com/brasilia/mais-lida-de-janeiro-brasil-prepara-plano-de-contingencia-apos-ataque-dos-eua-a-venezuela-20122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T16:42:24.000Z"
+      "publishedAt": "2026-12-20T05:00:00.000Z"
     },
     {
       "title": "Escala 5x2: veja o que muda nas férias, horas extras e jornadas especiais",
@@ -52,11 +59,11 @@
       "publishedAt": "2026-12-20T05:00:00.000Z"
     },
     {
-      "title": "Lei da Dosimetria pode reduzir penas de militares condenados, mas não barra perda de patente",
-      "url": "https://noticias.r7.com/brasilia/lei-da-dosimetria-pode-reduzir-penas-de-militares-condenados-mas-nao-barra-perda-de-patente-20122026/",
+      "title": "Brasília ganha nova micareta com Alinne Rosa no comando do trio elétrico",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-ganha-nova-micareta-com-alinne-rosa-no-comando-do-trio-eletrico",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-20T05:00:00.000Z"
+      "publishedAt": "2026-12-19T16:42:24.000Z"
     },
     {
       "title": "Cia de Comédia Os Melhores do Mundo apresenta Misticismo no Teatro Royal Tulip",
@@ -64,6 +71,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T16:05:45.000Z"
+    },
+    {
+      "title": "Lei da Dosimetria pode reduzir penas de militares condenados, mas não barra perda de patente",
+      "url": "https://noticias.r7.com/brasilia/lei-da-dosimetria-pode-reduzir-penas-de-militares-condenados-mas-nao-barra-perda-de-patente-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T05:00:00.000Z"
     },
     {
       "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
@@ -80,11 +94,11 @@
       "publishedAt": "2026-12-19T22:06:28.453Z"
     },
     {
-      "title": "Quais argumentos as empresas usaram para convencer o governo a adiar a Reforma Tributária?",
-      "url": "https://noticias.r7.com/brasilia/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria-19122026/",
+      "title": "Com aposta em Motta, PT quer comandar CCJ da Câmara no ano que vem",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/com-aposta-em-motta-pt-quer-comandar-ccj-da-camara-no-ano-que-vem-20122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T20:43:38.044Z"
+      "publishedAt": "2026-12-20T14:00:00.000Z"
     },
     {
       "title": "Governo federal gastou R$ 2 bilhões em viagens em 2026",
@@ -106,13 +120,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T20:47:24.136Z"
-    },
-    {
-      "title": "Governo anuncia acordo para adiar novos impostos da Reforma Tributária para março",
-      "url": "https://noticias.r7.com/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T00:38:31.343Z"
     }
   ]
 }
