@@ -1,41 +1,13 @@
 {
-  "updatedAt": "2026-12-19T23:20:09.600Z",
+  "updatedAt": "2026-12-20T02:12:18.505Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Samba do Chester: samba natalino é tradição na Estação Guará",
-      "url": "https://www.visitebrasilia.com.br/noticias/samba-do-chester-samba-natalino-e-tradicao-na-estacao-guara",
+      "title": "Cia de Comédia Os Melhores do Mundo apresenta Misticismo no Teatro Royal Tulip",
+      "url": "https://www.visitebrasilia.com.br/noticias/cia-de-comedia-os-melhores-do-mundo-apresenta-misticismo-no-teatro-royal-tulip",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T17:55:15.000Z"
-    },
-    {
-      "title": "Vinhos para acompanhar a ceia de Natal: um guia para acertar na escolha",
-      "url": "https://www.visitebrasilia.com.br/noticias/vinhos-para-acompanhar-a-ceia-de-natal-um-guia-para-acertar-na-escolha",
-      "tipo": "dica",
-      "urgente": false,
-      "publishedAt": "2026-12-19T20:28:16.000Z"
-    },
-    {
-      "title": "Espelunca infusiona uísque em trufa negra, faz o próprio ginger ale e vai na contramão da coquetelaria clarificada",
-      "url": "https://www.visitebrasilia.com.br/noticias/espelunca-infusiona-uisque-em-trufa-negra-faz-o-proprio-ginger-ale-e-vai-na-contramao-da-coquetelaria-clarificada",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T19:01:44.000Z"
-    },
-    {
-      "title": "Taco Bell lança nova versão do burrito com batata frita por tempo limitado em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/taco-bell-lanca-nova-versao-do-burrito-com-batata-frita-por-tempo-limitado-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T16:54:00.000Z"
-    },
-    {
-      "title": "Brasília ganha nova micareta com Alinne Rosa no comando do trio elétrico",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-ganha-nova-micareta-com-alinne-rosa-no-comando-do-trio-eletrico",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T16:42:24.000Z"
+      "publishedAt": "2026-12-19T16:05:45.000Z"
     },
     {
       "title": "Governo publica MP após acordo para socorrer BRB ser homologado pelo Supremo",
@@ -57,20 +29,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-19T16:01:35.192Z"
-    },
-    {
-      "title": "Cia de Comédia Os Melhores do Mundo apresenta Misticismo no Teatro Royal Tulip",
-      "url": "https://www.visitebrasilia.com.br/noticias/cia-de-comedia-os-melhores-do-mundo-apresenta-misticismo-no-teatro-royal-tulip",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T16:05:45.000Z"
-    },
-    {
-      "title": "Casapark surpreende com instalação natalina que convida à interação",
-      "url": "https://www.visitebrasilia.com.br/noticias/casapark-surpreende-com-instalacao-natalina-que-convida-a-interacao",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T01:36:12.000Z"
     },
     {
       "title": "Moraes reduz penas de mais 40 condenados pelo 8 de Janeiro e total chega a 107 casos",
@@ -112,7 +70,7 @@
       "url": "https://noticias.r7.com/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco-19122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T19:24:40.407Z"
+      "publishedAt": "2026-12-20T00:38:31.343Z"
     },
     {
       "title": "Comissão de Ética mantém censura ética a ex-chefes da ANTT",
