@@ -1,13 +1,76 @@
 {
-  "updatedAt": "2026-12-20T15:08:11.023Z",
+  "updatedAt": "2026-12-20T19:29:56.418Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Samba do Chester: samba natalino é tradição na Estação Guará",
-      "url": "https://www.visitebrasilia.com.br/noticias/samba-do-chester-samba-natalino-e-tradicao-na-estacao-guara",
+      "title": "Festival na Infinu encerra a temporada 2026 do rock brasiliense (26/12)",
+      "url": "https://www.visitebrasilia.com.br/noticias/festival-na-infinu-encerra-a-temporada-2026-do-rock-brasiliense-26-12",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-20T16:58:27.000Z"
+    },
+    {
+      "title": "Festival We The Funk estreia em Brasília com MC Don Juan e DJ GBR na Arena Elo Mané Garrincha",
+      "url": "https://www.visitebrasilia.com.br/noticias/festival-we-the-funk-estreia-em-brasilia-com-mc-don-juan-e-dj-gbr-na-arena-elo-mane-garrincha",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-20T15:56:20.000Z"
+    },
+    {
+      "title": "Lula terá festival com mais de 70 artistas para celebrar início do mandato",
+      "url": "https://noticias.r7.com/brasilia/lula-tera-festival-com-mais-de-70-artistas-para-celebrar-inicio-do-mandato-20122026/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-20T17:35:34.426Z"
+    },
+    {
+      "title": "Verão com sabor e leveza: saladas e pokes são aliados para manter a dieta em dia",
+      "url": "https://www.visitebrasilia.com.br/noticias/verao-com-sabor-e-leveza-saladas-e-pokes-sao-aliados-para-manter-a-dieta-em-dia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T17:55:15.000Z"
+      "publishedAt": "2026-12-20T19:03:14.000Z"
+    },
+    {
+      "title": "Dois clássicos, uma mordida: American Cookies une panetone e cookie em lançamento natalino",
+      "url": "https://www.visitebrasilia.com.br/noticias/dois-classicos-uma-mordida-american-cookies-une-panetone-e-cookie-em-lancamento-natalino",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T19:00:23.000Z"
+    },
+    {
+      "title": "Daniel Santiago e Pedro Martins retornam a Brasília para apresentação histórica no Clube do Choro de Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/daniel-santiago-e-pedro-martins-retornam-a-brasilia-para-apresentacao-historica-no-clube-do-choro-de-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T16:12:58.000Z"
+    },
+    {
+      "title": "Mauro Vieira se despede do Itamaraty e agradece confiança de Lula",
+      "url": "https://noticias.r7.com/brasilia/mauro-vieira-se-despede-do-itamaraty-e-agradece-confianca-de-lula-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T17:41:22.031Z"
+    },
+    {
+      "title": "Lula confirma Audo Faleiro no Itamaraty e permanência de Marinho, Dweck e Margareth",
+      "url": "https://noticias.r7.com/brasilia/lula-confirma-audo-faleiro-no-itamaraty-e-permanencia-de-marinho-dweck-e-margareth-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T15:44:45.689Z"
+    },
+    {
+      "title": "Lula diz que empresários tentaram usar STF para ‘atrapalhar’ fim da escala 6x1",
+      "url": "https://noticias.r7.com/brasilia/lula-diz-que-empresarios-tentaram-usar-stf-para-atrapalhar-fim-da-escala-6x1-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T15:21:16.725Z"
+    },
+    {
+      "title": "Jantar com Trump: Lula diz que não quis ‘se misturar’ com CEOs de big techs",
+      "url": "https://noticias.r7.com/brasilia/jantar-com-trump-lula-diz-que-nao-quis-se-misturar-com-ceos-de-big-techs-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T15:18:13.980Z"
     },
     {
       "title": "Clube do Choro de Brasília apresenta “Entre Raízes e Asas Mineiras”",
@@ -24,18 +87,11 @@
       "publishedAt": "2026-12-19T20:28:16.000Z"
     },
     {
-      "title": "Espelunca infusiona uísque em trufa negra, faz o próprio ginger ale e vai na contramão da coquetelaria clarificada",
-      "url": "https://www.visitebrasilia.com.br/noticias/espelunca-infusiona-uisque-em-trufa-negra-faz-o-proprio-ginger-ale-e-vai-na-contramao-da-coquetelaria-clarificada",
+      "title": "Congresso mais à direita deve mudar o destino de projetos adiados para 2027",
+      "url": "https://noticias.r7.com/brasilia/congresso-mais-a-direita-deve-mudar-o-destino-de-projetos-adiados-para-2027-21122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-19T19:01:44.000Z"
-    },
-    {
-      "title": "Taco Bell lança nova versão do burrito com batata frita por tempo limitado em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/taco-bell-lanca-nova-versao-do-burrito-com-batata-frita-por-tempo-limitado-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T16:54:00.000Z"
+      "publishedAt": "2026-12-20T15:00:22.897Z"
     },
     {
       "title": "Mais lida de janeiro: Brasil prepara plano de contingência após ataque dos EUA à Venezuela",
@@ -52,46 +108,11 @@
       "publishedAt": "2026-12-20T05:00:00.000Z"
     },
     {
-      "title": "Inflação e juros elevados devem limitar o crescimento da economia brasileira; veja cenário para 2027",
-      "url": "https://noticias.r7.com/brasilia/inflacao-e-juros-elevados-devem-limitar-o-crescimento-da-economia-brasileira-veja-cenario-para-2027-20122026/",
+      "title": "GO: homem é preso suspeito de fingir ser médico para vender Mounjaro",
+      "url": "https://www.metropoles.com/distrito-federal/entorno/go-homem-e-preso-suspeito-de-fingir-ser-medico-para-vender-mounjaro",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-20T05:00:00.000Z"
-    },
-    {
-      "title": "Brasília ganha nova micareta com Alinne Rosa no comando do trio elétrico",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-ganha-nova-micareta-com-alinne-rosa-no-comando-do-trio-eletrico",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T16:42:24.000Z"
-    },
-    {
-      "title": "Cia de Comédia Os Melhores do Mundo apresenta Misticismo no Teatro Royal Tulip",
-      "url": "https://www.visitebrasilia.com.br/noticias/cia-de-comedia-os-melhores-do-mundo-apresenta-misticismo-no-teatro-royal-tulip",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T16:05:45.000Z"
-    },
-    {
-      "title": "Lei da Dosimetria pode reduzir penas de militares condenados, mas não barra perda de patente",
-      "url": "https://noticias.r7.com/brasilia/lei-da-dosimetria-pode-reduzir-penas-de-militares-condenados-mas-nao-barra-perda-de-patente-20122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T05:00:00.000Z"
-    },
-    {
-      "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-      "url": "https://noticias.r7.com/brasilia/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T22:18:04.554Z"
-    },
-    {
-      "title": "Governo publica MP após acordo para socorrer BRB ser homologado pelo Supremo",
-      "url": "https://noticias.r7.com/brasilia/governo-publica-mp-apos-acordo-para-socorrer-brb-ser-homologado-pelo-supremo-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T22:06:28.453Z"
+      "publishedAt": "2026-12-20T15:03:00.000Z"
     },
     {
       "title": "Com aposta em Motta, PT quer comandar CCJ da Câmara no ano que vem",
@@ -106,20 +127,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-20T05:00:00.000Z"
-    },
-    {
-      "title": "Setor produtivo elogia adiamento da Reforma Tributária e diz que medida reduz riscos",
-      "url": "https://noticias.r7.com/economia/setor-produtivo-elogia-adiamento-da-reforma-tributaria-e-diz-que-medida-reduz-riscos-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T21:00:30.737Z"
-    },
-    {
-      "title": "XP faz 25 anos no mercado financeiro e lança documentário com trajetória de investimentos",
-      "url": "https://noticias.r7.com/economia/xp-faz-25-anos-no-mercado-financeiro-e-lanca-documentario-com-trajetoria-de-investimentos-19122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-19T20:47:24.136Z"
     }
   ]
 }
