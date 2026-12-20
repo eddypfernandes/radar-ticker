@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:29:56.418Z",
+  "updatedAt": "2026-12-20T22:44:17.502Z",
   "validityHours": 24,
   "items": [
     {
@@ -45,11 +45,39 @@
       "publishedAt": "2026-12-20T16:12:58.000Z"
     },
     {
+      "title": "Governo protocola acordo no STF para adiar início da Reforma Tributária em dois meses",
+      "url": "https://noticias.r7.com/brasilia/governo-protocola-acordo-no-stf-para-adiar-inicio-da-reforma-tributaria-em-dois-meses-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T22:19:31.734Z"
+    },
+    {
+      "title": "Lula descarta pandemia de Mpox e promete vacinas para todo o grupo de risco",
+      "url": "https://noticias.r7.com/brasilia/lula-descarta-pandemia-de-mpox-e-promete-vacinas-para-todo-o-grupo-de-risco-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T20:27:05.622Z"
+    },
+    {
+      "title": "Ministério da Justiça lidera gastos com viagens de servidores e soma R$ 567 milhões",
+      "url": "https://noticias.r7.com/brasilia/ministerio-da-justica-lidera-gastos-com-viagens-de-servidores-e-soma-r-567-milhoes-27122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T18:00:00.000Z"
+    },
+    {
       "title": "Mauro Vieira se despede do Itamaraty e agradece confiança de Lula",
       "url": "https://noticias.r7.com/brasilia/mauro-vieira-se-despede-do-itamaraty-e-agradece-confianca-de-lula-20122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-20T17:41:22.031Z"
+    },
+    {
+      "title": "Clube do Choro de Brasília apresenta “Entre Raízes e Asas Mineiras”",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-apresenta-entre-raizes-e-asas-mineiras",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T14:55:02.000Z"
     },
     {
       "title": "Lula confirma Audo Faleiro no Itamaraty e permanência de Marinho, Dweck e Margareth",
@@ -73,20 +101,6 @@
       "publishedAt": "2026-12-20T15:18:13.980Z"
     },
     {
-      "title": "Clube do Choro de Brasília apresenta “Entre Raízes e Asas Mineiras”",
-      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-apresenta-entre-raizes-e-asas-mineiras",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T14:55:02.000Z"
-    },
-    {
-      "title": "Vinhos para acompanhar a ceia de Natal: um guia para acertar na escolha",
-      "url": "https://www.visitebrasilia.com.br/noticias/vinhos-para-acompanhar-a-ceia-de-natal-um-guia-para-acertar-na-escolha",
-      "tipo": "dica",
-      "urgente": false,
-      "publishedAt": "2026-12-19T20:28:16.000Z"
-    },
-    {
       "title": "Congresso mais à direita deve mudar o destino de projetos adiados para 2027",
       "url": "https://noticias.r7.com/brasilia/congresso-mais-a-direita-deve-mudar-o-destino-de-projetos-adiados-para-2027-21122026/",
       "tipo": "noticia",
@@ -94,39 +108,11 @@
       "publishedAt": "2026-12-20T15:00:22.897Z"
     },
     {
-      "title": "Mais lida de janeiro: Brasil prepara plano de contingência após ataque dos EUA à Venezuela",
-      "url": "https://noticias.r7.com/brasilia/mais-lida-de-janeiro-brasil-prepara-plano-de-contingencia-apos-ataque-dos-eua-a-venezuela-20122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T05:00:00.000Z"
-    },
-    {
-      "title": "Escala 5x2: veja o que muda nas férias, horas extras e jornadas especiais",
-      "url": "https://noticias.r7.com/brasilia/escala-5x2-veja-o-que-muda-nas-ferias-horas-extras-e-jornadas-especiais-18122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T05:00:00.000Z"
-    },
-    {
-      "title": "GO: homem é preso suspeito de fingir ser médico para vender Mounjaro",
-      "url": "https://www.metropoles.com/distrito-federal/entorno/go-homem-e-preso-suspeito-de-fingir-ser-medico-para-vender-mounjaro",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T15:03:00.000Z"
-    },
-    {
       "title": "Com aposta em Motta, PT quer comandar CCJ da Câmara no ano que vem",
       "url": "https://noticias.r7.com/prisma/r7-planalto/com-aposta-em-motta-pt-quer-comandar-ccj-da-camara-no-ano-que-vem-20122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-20T14:00:00.000Z"
-    },
-    {
-      "title": "Governo federal gastou R$ 2 bilhões em viagens em 2026",
-      "url": "https://noticias.r7.com/prisma/r7-planalto/governo-federal-gastou-r-2-bilhoes-em-viagens-em-2026-20122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T05:00:00.000Z"
     }
   ]
 }
