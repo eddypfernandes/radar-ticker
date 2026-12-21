@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:55:23.240Z",
+  "updatedAt": "2026-12-21T08:35:39.937Z",
   "validityHours": 24,
   "items": [
     {
@@ -45,6 +45,20 @@
       "publishedAt": "2026-12-20T16:12:58.000Z"
     },
     {
+      "title": "Impasse no TSE pode levar decisão sobre Dallagnol para depois da posse no Senado",
+      "url": "https://noticias.r7.com/brasilia/impasse-no-tse-pode-levar-decisao-sobre-dallagnol-para-depois-da-posse-no-senado-21122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "title": "Câmara tem sessão nesta segunda e concentra esforços para aprovar marco legal da IA",
+      "url": "https://noticias.r7.com/brasilia/camara-tem-sessao-nesta-segunda-e-concentra-esforcos-para-aprovar-marco-legal-da-ia-21122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-21T05:00:00.000Z"
+    },
+    {
       "title": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
       "url": "https://noticias.r7.com/brasilia/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento-20122026/",
       "tipo": "noticia",
@@ -57,6 +71,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-21T00:56:23.501Z"
+    },
+    {
+      "title": "Clube do Choro de Brasília apresenta “Entre Raízes e Asas Mineiras”",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-apresenta-entre-raizes-e-asas-mineiras",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T14:55:02.000Z"
     },
     {
       "title": "Lula descarta pandemia de Mpox e promete vacinas para todo o grupo de risco",
@@ -73,13 +94,6 @@
       "publishedAt": "2026-12-20T18:00:00.000Z"
     },
     {
-      "title": "Clube do Choro de Brasília apresenta “Entre Raízes e Asas Mineiras”",
-      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-apresenta-entre-raizes-e-asas-mineiras",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T14:55:02.000Z"
-    },
-    {
       "title": "Mauro Vieira se despede do Itamaraty e agradece confiança de Lula",
       "url": "https://noticias.r7.com/brasilia/mauro-vieira-se-despede-do-itamaraty-e-agradece-confianca-de-lula-20122026/",
       "tipo": "noticia",
@@ -87,32 +101,25 @@
       "publishedAt": "2026-12-20T17:41:22.031Z"
     },
     {
-      "title": "Lula confirma Audo Faleiro no Itamaraty e permanência de Marinho, Dweck e Margareth",
-      "url": "https://noticias.r7.com/brasilia/lula-confirma-audo-faleiro-no-itamaraty-e-permanencia-de-marinho-dweck-e-margareth-20122026/",
+      "title": "Bom Dia DF - Edição de 18/12/2026",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-18122026-15351803.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-20T15:44:45.689Z"
+      "publishedAt": "2026-12-21T01:47:33.000Z"
     },
     {
-      "title": "Lula diz que empresários tentaram usar STF para ‘atrapalhar’ fim da escala 6x1",
-      "url": "https://noticias.r7.com/brasilia/lula-diz-que-empresarios-tentaram-usar-stf-para-atrapalhar-fim-da-escala-6x1-20122026/",
+      "title": "Senadores do Norte e Nordeste lideram liberações de emendas em 2026",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/senadores-do-norte-e-nordeste-lideram-liberacoes-de-emendas-em-2026-21122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-20T15:21:16.725Z"
+      "publishedAt": "2026-12-21T05:00:00.000Z"
     },
     {
-      "title": "Jantar com Trump: Lula diz que não quis ‘se misturar’ com CEOs de big techs",
-      "url": "https://noticias.r7.com/brasilia/jantar-com-trump-lula-diz-que-nao-quis-se-misturar-com-ceos-de-big-techs-20122026/",
+      "title": "TSE aceita ação contra Flávio Bolsonaro e prefeito de Salvador por redução da frota de ônibus na eleição",
+      "url": "https://noticias.r7.com/brasilia/tse-aceita-acao-contra-flavio-bolsonaro-e-prefeito-de-salvador-por-reducao-da-frota-de-onibus-na-eleicao-20122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-20T15:18:13.980Z"
-    },
-    {
-      "title": "Congresso mais à direita deve mudar o destino de projetos adiados para 2027",
-      "url": "https://noticias.r7.com/brasilia/congresso-mais-a-direita-deve-mudar-o-destino-de-projetos-adiados-para-2027-21122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T15:00:22.897Z"
+      "publishedAt": "2026-12-20T23:17:40.417Z"
     }
   ]
 }
