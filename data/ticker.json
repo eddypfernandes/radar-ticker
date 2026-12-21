@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:44:17.502Z",
+  "updatedAt": "2026-12-21T01:55:23.240Z",
   "validityHours": 24,
   "items": [
     {
@@ -45,11 +45,18 @@
       "publishedAt": "2026-12-20T16:12:58.000Z"
     },
     {
+      "title": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
+      "url": "https://noticias.r7.com/brasilia/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T22:32:47.662Z"
+    },
+    {
       "title": "Governo protocola acordo no STF para adiar início da Reforma Tributária em dois meses",
       "url": "https://noticias.r7.com/brasilia/governo-protocola-acordo-no-stf-para-adiar-inicio-da-reforma-tributaria-em-dois-meses-20122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-20T22:19:31.734Z"
+      "publishedAt": "2026-12-21T00:56:23.501Z"
     },
     {
       "title": "Lula descarta pandemia de Mpox e promete vacinas para todo o grupo de risco",
@@ -66,18 +73,18 @@
       "publishedAt": "2026-12-20T18:00:00.000Z"
     },
     {
-      "title": "Mauro Vieira se despede do Itamaraty e agradece confiança de Lula",
-      "url": "https://noticias.r7.com/brasilia/mauro-vieira-se-despede-do-itamaraty-e-agradece-confianca-de-lula-20122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T17:41:22.031Z"
-    },
-    {
       "title": "Clube do Choro de Brasília apresenta “Entre Raízes e Asas Mineiras”",
       "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-apresenta-entre-raizes-e-asas-mineiras",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-20T14:55:02.000Z"
+    },
+    {
+      "title": "Mauro Vieira se despede do Itamaraty e agradece confiança de Lula",
+      "url": "https://noticias.r7.com/brasilia/mauro-vieira-se-despede-do-itamaraty-e-agradece-confianca-de-lula-20122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-20T17:41:22.031Z"
     },
     {
       "title": "Lula confirma Audo Faleiro no Itamaraty e permanência de Marinho, Dweck e Margareth",
@@ -106,13 +113,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-20T15:00:22.897Z"
-    },
-    {
-      "title": "Com aposta em Motta, PT quer comandar CCJ da Câmara no ano que vem",
-      "url": "https://noticias.r7.com/prisma/r7-planalto/com-aposta-em-motta-pt-quer-comandar-ccj-da-camara-no-ano-que-vem-20122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-20T14:00:00.000Z"
     }
   ]
 }
