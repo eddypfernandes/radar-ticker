@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:44:16.906Z",
+  "updatedAt": "2026-12-22T01:14:42.196Z",
   "validityHours": 24,
   "items": [
     {
@@ -8,6 +8,13 @@
       "tipo": "evento",
       "urgente": false,
       "publishedAt": "2026-12-21T15:50:31.000Z"
+    },
+    {
+      "title": "ACDF anuncia grandes projetos para 2027 e reforça seu protagonismo no desenvolvimento do Distrito Federal",
+      "url": "https://www.visitebrasilia.com.br/noticias/acdf-anuncia-grandes-projetos-para-2027-e-reforca-seu-protagonismo-no-desenvolvimento-do-distrito-federal",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-21T20:12:42.000Z"
     },
     {
       "title": "Natal entre vinhedos é alternativa para celebrar a data em família no Distrito Federal",
@@ -24,72 +31,51 @@
       "publishedAt": "2026-12-21T15:46:45.000Z"
     },
     {
-      "title": "Colônias de férias oferecem diversão para crianças e vagas temporárias no DF",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/colonias-de-ferias-oferecem-diversao-para-criancas-e-vagas-temporarias-no-df-21122026/",
+      "title": "Grand Mercure Brasília promove ceia especial de Natal com clássicos da gastronomia natalina",
+      "url": "https://www.visitebrasilia.com.br/noticias/grand-mercure-brasilia-promove-ceia-especial-de-natal-com-classicos-da-gastronomia-natalina",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-21T18:38:41.000Z"
+      "publishedAt": "2026-12-22T01:04:54.000Z"
     },
     {
-      "title": "Moradora do P Norte (DF) perde R$ 17,5 mil em golpe na compra de carro",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/moradora-do-p-norte-df-perde-r-175-mil-em-golpe-na-compra-de-carro-21122026/",
+      "title": "Nikolas Ferreira passa mal na Câmara e deixa de fazer discurso de encerramento do ano",
+      "url": "https://noticias.r7.com/brasilia/nikolas-ferreira-passa-mal-na-camara-e-deixa-de-fazer-discurso-de-encerramento-do-ano-22122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-21T18:32:18.000Z"
+      "publishedAt": "2026-12-22T00:58:03.001Z"
     },
     {
-      "title": "Queda de árvore atinge rede elétrica e bloqueia rua no Jardim Ingá, em Luziânia (GO)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/queda-de-arvore-atinge-rede-eletrica-e-bloqueia-rua-no-jardim-inga-em-luziania-go-21122026/",
+      "title": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
+      "url": "https://noticias.r7.com/brasilia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027-21122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-21T18:27:28.000Z"
+      "publishedAt": "2026-12-21T23:16:42.944Z"
     },
     {
-      "title": "Chuva provoca queda de árvores em diferentes regiões do Distrito Federal",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/chuva-provoca-queda-de-arvores-em-diferentes-regioes-do-distrito-federal-21122026/",
+      "title": "Mendonça autoriza inquérito para investigar relação entre Hugo Motta e Daniel Vorcaro",
+      "url": "https://noticias.r7.com/brasilia/mendonca-autoriza-inquerito-para-investigar-relacao-entre-hugo-motta-e-daniel-vorcaro-21122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-21T18:21:57.000Z"
+      "publishedAt": "2026-12-21T22:33:09.396Z"
     },
     {
-      "title": "DER-DF suspende reversão de faixas na Ponte JK e na Barragem do Paranoá até janeiro",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/der-df-suspende-reversao-de-faixas-na-ponte-jk-e-na-barragem-do-paranoa-ate-janeiro-21122026/",
+      "title": "Brasília recebe uma das óperas mais emblemáticas de Giuseppe Verdi no encerramento da temporada lírica de 2026",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-recebe-uma-das-operas-mais-emblematicas-de-giuseppe-verdi-no-encerramento-da-temporada-lirica-de-2026",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-21T18:18:17.000Z"
+      "publishedAt": "2026-12-21T20:14:41.000Z"
     },
     {
-      "title": "Distrito Federal tem mais de 7,7 mil migrantes internacionais inscritos no Cadastro Único",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/distrito-federal-tem-mais-de-77-mil-migrantes-internacionais-inscritos-no-cadastro-unico-21122026/",
+      "title": "Com ingressos esgotados, \"paGGodin\" reúne milhares de pessoas em Brasília e celebra a música brasileira",
+      "url": "https://www.visitebrasilia.com.br/noticias/com-ingressos-esgotados-paggodin-reune-milhares-de-pessoas-em-brasilia-e-celebra-a-musica-brasileira",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-21T18:15:25.000Z"
+      "publishedAt": "2026-12-21T20:09:53.000Z"
     },
     {
-      "title": "Estudantes de Taguatinga (DF) vencem competição nacional com plataforma para artesãos",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/estudantes-de-taguatinga-df-vencem-competicao-nacional-com-plataforma-para-artesaos-21122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-21T18:04:46.000Z"
-    },
-    {
-      "title": "Justiça manda técnicos de enfermagem a júri popular por mortes em hospital do DF",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/justica-manda-tecnicos-de-enfermagem-a-juri-popular-por-mortes-em-hospital-do-df-21122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-21T17:55:02.000Z"
-    },
-    {
-      "title": "Governo federal publica MP que estabelece regras para reestruturação do BRB",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/governo-federal-publica-mp-que-estabelece-regras-para-reestruturacao-do-brb-21122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-21T17:47:22.000Z"
-    },
-    {
-      "title": "Copa do Mundo Feminina 2027: FIFA abre venda de ingressos para o público geral nesta segunda (21)",
-      "url": "https://www.visitebrasilia.com.br/noticias/copa-do-mundo-feminina-2027-fifa-abre-venda-de-ingressos-para-o-publico-geral-nesta-segunda-21",
-      "tipo": "noticia",
+      "title": "Arena Elo Mané Garrincha terá 7 jogos da Copa Feminina de 2027; venda geral de ingressos abre hoje",
+      "url": "https://www.visitebrasilia.com.br/noticias/arena-elo-mane-garrincha-tera-7-jogos-da-copa-feminina-de-2027-venda-geral-de-ingressos-abre-hoje",
+      "tipo": "atualidade",
       "urgente": false,
       "publishedAt": "2026-12-21T18:25:26.000Z"
     },
@@ -129,18 +115,32 @@
       "publishedAt": "2026-12-21T15:43:27.000Z"
     },
     {
-      "title": "Verão com sabor e leveza: saladas e pokes são aliados para manter a dieta em dia",
-      "url": "https://www.visitebrasilia.com.br/noticias/verao-com-sabor-e-leveza-saladas-e-pokes-sao-aliados-para-manter-a-dieta-em-dia",
+      "title": "Quem é Isnaldo Bulhões, escolhido por Lula para Secretaria de Relações Institucionais",
+      "url": "https://noticias.r7.com/brasilia/quem-e-isnaldo-bulhoes-escolhido-por-lula-para-secretaria-de-relacoes-institucionais-21122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-20T19:03:14.000Z"
+      "publishedAt": "2026-12-21T22:30:05.203Z"
     },
     {
-      "title": "Dois clássicos, uma mordida: American Cookies une panetone e cookie em lançamento natalino",
-      "url": "https://www.visitebrasilia.com.br/noticias/dois-classicos-uma-mordida-american-cookies-une-panetone-e-cookie-em-lancamento-natalino",
+      "title": "Lula 4: MDB terá três ministérios e liderança do governo no Congresso",
+      "url": "https://noticias.r7.com/brasilia/lula-4-mdb-tera-tres-ministerios-e-lideranca-do-governo-no-congresso-21122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-20T19:00:23.000Z"
+      "publishedAt": "2026-12-21T18:51:14.153Z"
+    },
+    {
+      "title": "Câmara aprova projeto que altera regras para destinação de emendas parlamentares",
+      "url": "https://noticias.r7.com/brasilia/camara-aprova-projeto-que-altera-regras-para-destinacao-de-emendas-parlamentares-21122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-21T18:37:07.536Z"
+    },
+    {
+      "title": "Toffoli homologa acordo com setor produtivo e adia início da reforma tributária para março",
+      "url": "https://noticias.r7.com/brasilia/toffolli-homologa-acordo-com-setor-produtivo-e-adia-inicio-da-reforma-tributaria-para-marco-21122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-21T18:19:44.985Z"
     }
   ]
 }
