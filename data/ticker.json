@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:14:42.196Z",
+  "updatedAt": "2026-12-22T07:50:49.507Z",
   "validityHours": 24,
   "items": [
     {
@@ -38,25 +38,25 @@
       "publishedAt": "2026-12-22T01:04:54.000Z"
     },
     {
+      "title": "Entenda o que prevê o projeto de lei que regulamenta IAs adiado para 2027",
+      "url": "https://noticias.r7.com/brasilia/entenda-o-que-preve-o-projeto-de-lei-que-regulamenta-ias-adiado-para-2027-22122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T05:00:01.000Z"
+    },
+    {
+      "title": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+      "url": "https://noticias.r7.com/brasilia/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico-22122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T01:09:27.373Z"
+    },
+    {
       "title": "Nikolas Ferreira passa mal na Câmara e deixa de fazer discurso de encerramento do ano",
       "url": "https://noticias.r7.com/brasilia/nikolas-ferreira-passa-mal-na-camara-e-deixa-de-fazer-discurso-de-encerramento-do-ano-22122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-22T00:58:03.001Z"
-    },
-    {
-      "title": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
-      "url": "https://noticias.r7.com/brasilia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027-21122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-21T23:16:42.944Z"
-    },
-    {
-      "title": "Mendonça autoriza inquérito para investigar relação entre Hugo Motta e Daniel Vorcaro",
-      "url": "https://noticias.r7.com/brasilia/mendonca-autoriza-inquerito-para-investigar-relacao-entre-hugo-motta-e-daniel-vorcaro-21122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-21T22:33:09.396Z"
     },
     {
       "title": "Brasília recebe uma das óperas mais emblemáticas de Giuseppe Verdi no encerramento da temporada lírica de 2026",
@@ -115,6 +115,20 @@
       "publishedAt": "2026-12-21T15:43:27.000Z"
     },
     {
+      "title": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
+      "url": "https://noticias.r7.com/brasilia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027-21122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-21T23:16:42.944Z"
+    },
+    {
+      "title": "Mendonça autoriza inquérito para investigar relação entre Hugo Motta e Daniel Vorcaro",
+      "url": "https://noticias.r7.com/brasilia/mendonca-autoriza-inquerito-para-investigar-relacao-entre-hugo-motta-e-daniel-vorcaro-21122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-21T22:33:09.396Z"
+    },
+    {
       "title": "Quem é Isnaldo Bulhões, escolhido por Lula para Secretaria de Relações Institucionais",
       "url": "https://noticias.r7.com/brasilia/quem-e-isnaldo-bulhoes-escolhido-por-lula-para-secretaria-de-relacoes-institucionais-21122026/",
       "tipo": "noticia",
@@ -127,20 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-21T18:51:14.153Z"
-    },
-    {
-      "title": "Câmara aprova projeto que altera regras para destinação de emendas parlamentares",
-      "url": "https://noticias.r7.com/brasilia/camara-aprova-projeto-que-altera-regras-para-destinacao-de-emendas-parlamentares-21122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-21T18:37:07.536Z"
-    },
-    {
-      "title": "Toffoli homologa acordo com setor produtivo e adia início da reforma tributária para março",
-      "url": "https://noticias.r7.com/brasilia/toffolli-homologa-acordo-com-setor-produtivo-e-adia-inicio-da-reforma-tributaria-para-marco-21122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-21T18:19:44.985Z"
     }
   ]
 }
