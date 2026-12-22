@@ -1,27 +1,20 @@
 {
-  "updatedAt": "2026-12-22T15:39:39.112Z",
+  "updatedAt": "2026-12-22T21:17:04.823Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Secretaria de Saúde reforça importância da vacinação antes das festas e grandes evento",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/secretaria-de-saude-reforca-importancia-da-vacinacao-antes-das-festas-e-grandes-eventos-22122026/",
+      "title": "Exposição \"Memórias do Cuidado\" leva à galeria saberes de mulheres negras",
+      "url": "https://www.visitebrasilia.com.br/noticias/exposicao-memorias-do-cuidado-leva-a-galeria-saberes-de-mulheres-negras",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-22T14:48:19.000Z"
+      "publishedAt": "2026-12-22T18:18:21.000Z"
     },
     {
-      "title": "DF abre cadastro para ambulantes no Réveillon, na posse e no Festival do Brasil",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/df-abre-cadastro-para-ambulantes-no-reveillon-na-posse-e-no-festival-do-brasil-22122026/",
+      "title": "Rock in Rio e Corona anunciam parceria global inédita no festival",
+      "url": "https://www.visitebrasilia.com.br/noticias/rock-in-rio-e-corona-anunciam-parceria-global-inedita-no-festival",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-22T14:43:05.000Z"
-    },
-    {
-      "title": "CAIXA Cultural Brasília tem exposição gratuita de Frans Krajcberg durante as férias",
-      "url": "https://www.visitebrasilia.com.br/noticias/caixa-cultural-brasilia-tem-exposicao-gratuita-de-frans-krajcberg-durante-as-ferias",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-21T15:50:31.000Z"
+      "publishedAt": "2026-12-22T17:51:24.000Z"
     },
     {
       "title": "Novos negócios gastronômicos movimentam o DF em 2026 e acompanham expansão do empreendedorismo no Brasil",
@@ -31,32 +24,11 @@
       "publishedAt": "2026-12-22T15:09:13.000Z"
     },
     {
-      "title": "ACDF anuncia grandes projetos para 2027 e reforça seu protagonismo no desenvolvimento do Distrito Federal",
-      "url": "https://www.visitebrasilia.com.br/noticias/acdf-anuncia-grandes-projetos-para-2027-e-reforca-seu-protagonismo-no-desenvolvimento-do-distrito-federal",
+      "title": "Policial morto em confronto no Hospital do Paranoá é sepultado no DF",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/policial-civil-morto-em-confronto-no-hospital-do-paranoa-e-sepultado-no-df-22122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-21T20:12:42.000Z"
-    },
-    {
-      "title": "Natal entre vinhedos é alternativa para celebrar a data em família no Distrito Federal",
-      "url": "https://www.visitebrasilia.com.br/noticias/natal-entre-vinhedos-e-alternativa-para-celebrar-a-data-em-familia-no-distrito-federal",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-21T17:47:09.000Z"
-    },
-    {
-      "title": "DF Plaza Shopping amplia mix de lojas com novas operações e antecipa novidades para 2027",
-      "url": "https://www.visitebrasilia.com.br/noticias/df-plaza-shopping-amplia-mix-de-lojas-com-novas-operacoes-e-antecipa-novidades-para-2027",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-21T15:46:45.000Z"
-    },
-    {
-      "title": "Polícia prende suspeito de tentativa de homicídio em São Sebastião",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/policia-prende-suspeito-de-tentativa-de-homicidio-em-sao-sebastiao-df-22122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-22T14:41:02.000Z"
+      "publishedAt": "2026-12-22T17:04:37.000Z"
     },
     {
       "title": "Operação prende suspeitos de integrar facção criminosa",
@@ -66,46 +38,25 @@
       "publishedAt": "2026-12-22T14:57:49.000Z"
     },
     {
-      "title": "Após mais de um ano, Mirante da Torre de TV será reaberto ao público",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/apos-mais-de-um-ano-mirante-da-torre-de-tv-em-brasilia-sera-reaberto-ao-publico-22122026/",
+      "title": "Homem é preso após emboscada com golpes de faca no DF",
+      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/homem-e-preso-por-tentativa-de-homicidio-apos-emboscada-com-golpes-de-faca-no-df-21122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-22T15:12:02.000Z"
+      "publishedAt": "2026-12-21T23:36:22.000Z"
     },
     {
-      "title": "Agricultores familiares ganham espaço para vender produtos na Ceasa (DF)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/agricultores-familiares-ganham-espaco-para-vender-produtos-na-ceasa-df-22122026/",
+      "title": "Advogado é preso após furtar loja e ameaçar comerciante no Sudoeste",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/advogado-e-preso-apos-furtar-loja-e-ameacar-comerciante-com-ritual-no-sudoeste-df-21122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-22T15:06:47.000Z"
+      "publishedAt": "2026-12-21T22:01:14.000Z"
     },
     {
-      "title": "Secretaria da Mulher do DF oferece 500 vagas em cursos gratuitos de capacitação",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/secretaria-da-mulher-do-df-oferece-500-vagas-em-cursos-gratuitos-de-capacitacao-22122026/",
+      "title": "Governadora cobra revisão de procedimentos de segurança após morte de policial no DF",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/governadora-cobra-revisao-de-procedimentos-de-seguranca-apos-morte-de-policial-no-df-22122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-22T14:27:14.000Z"
-    },
-    {
-      "title": "Advogado é suspeito de se passar por policial civil para furtar roupas no Sudoeste (DF)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/advogado-e-suspeito-de-se-passar-por-policial-civil-para-furtar-roupas-no-sudoeste-df-22122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-22T14:22:12.000Z"
-    },
-    {
-      "title": "Moradores cobram manutenção de duas praças em Samambaia Sul (DF)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/moradores-cobram-manutencao-de-duas-pracas-em-samambaia-sul-df-22122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-22T14:17:48.000Z"
-    },
-    {
-      "title": "Agente de custódia morto no Hospital do Paranoá (DF) será sepultado nesta terça-feira",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/agente-de-custodia-morto-no-hospital-do-paranoa-df-sera-sepultado-nesta-terca-feira-22122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-22T14:04:53.000Z"
+      "publishedAt": "2026-12-22T17:23:27.000Z"
     },
     {
       "title": "41 mil pessoas devem passar pela Rodoviária Interestadual de Brasília em dezembro",
@@ -115,32 +66,81 @@
       "publishedAt": "2026-12-22T11:29:06.000Z"
     },
     {
-      "title": "Escritor brasiliense estreia na literatura com romance BL de suspense",
-      "url": "https://www.visitebrasilia.com.br/noticias/escritor-brasiliense-estreia-na-literatura-com-romance-bl-de-suspense",
+      "title": "Governo do DF envia projeto de socorro ao BRB à Câmara Legislativa",
+      "url": "https://noticias.r7.com/brasilia/governo-do-df-envia-projeto-de-socorro-ao-brb-a-camara-legislativa-22122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-22T15:17:47.000Z"
+      "publishedAt": "2026-12-22T15:04:39.973Z"
     },
     {
-      "title": "LATAM terá voos diretos de Brasília, Curitiba e Fortaleza para a Argentina em 2027",
-      "url": "https://www.visitebrasilia.com.br/noticias/latam-tera-voos-diretos-de-brasilia-curitiba-e-fortaleza-para-a-argentina-em-2027",
+      "title": "Policial penal de Minas Gerais é detido após agredir idoso e PMs no Guará",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/policial-penal-de-minas-gerais-e-detido-apos-agredir-idoso-e-pms-no-guara-df-22122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-22T15:16:29.000Z"
+      "publishedAt": "2026-12-22T17:09:27.000Z"
     },
     {
-      "title": "Casapark convida a desacelerar e curtir bons momentos no recesso e no início do ano",
-      "url": "https://www.visitebrasilia.com.br/noticias/casapark-convida-a-desacelerar-e-curtir-bons-momentos-no-recesso-e-no-inicio-do-ano",
+      "title": "Após mais de um ano, Mirante da Torre de TV será reaberto ao público",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/apos-mais-de-um-ano-mirante-da-torre-de-tv-em-brasilia-sera-reaberto-ao-publico-22122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-22T15:15:18.000Z"
+      "publishedAt": "2026-12-22T15:12:02.000Z"
     },
     {
-      "title": "\"Deu a Louca na I.A.\" – G7 encerra 2026 com duas últimas apresentações",
-      "url": "https://www.visitebrasilia.com.br/noticias/deu-a-louca-na-i-a-g7-encerra-2026-com-duas-ultimas-apresentacoes",
+      "title": "Projeto oferece curso gratuito para concursos públicos em cinco regiões do DF",
+      "url": "https://noticias.r7.com/brasilia/projeto-oferece-curso-gratuito-para-concursos-publicos-em-cinco-regioes-do-df-22122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-22T15:12:08.000Z"
+      "publishedAt": "2026-12-22T16:57:01.346Z"
+    },
+    {
+      "title": "Gurumê Brut: efervescência, origem brasileira e a leveza de brindar em boa companhia",
+      "url": "https://www.visitebrasilia.com.br/noticias/gurume-brut-efervescencia-origem-brasileira-e-a-leveza-de-brindar-em-boa-companhia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T20:50:36.000Z"
+    },
+    {
+      "title": "Brasília terá prática gratuita de Tai Chi Chuan para começar 2027 com mais saúde",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-tera-pratica-gratuita-de-tai-chi-chuan-para-comecar-2027-com-mais-saude",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T20:39:57.000Z"
+    },
+    {
+      "title": "Brasília Palace Hotel celebra Réveillon 2027 com alta gastronomia, jazz e queima de fogos à beira do Lago Paranoá",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-palace-hotel-celebra-reveillon-2027-com-alta-gastronomia-jazz-e-queima-de-fogos-a-beira-do-lago-paranoa",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T17:31:43.000Z"
+    },
+    {
+      "title": "Auto das Pastorinhas reúne teatro de bonecos e cultura popular no Gama",
+      "url": "https://www.visitebrasilia.com.br/noticias/auto-das-pastorinhas-reune-teatro-de-bonecos-e-cultura-popular-no-gama",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T16:37:32.000Z"
+    },
+    {
+      "title": "Férias com gosto de infância: 5 brincadeiras criativas para aproveitar os dias de sol em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/ferias-com-gosto-de-infancia-5-brincadeiras-criativas-para-aproveitar-os-dias-de-sol-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T16:18:41.000Z"
+    },
+    {
+      "title": "Vista Sky anuncia Réveillon com open bar premium, gastronomia assinada e vista de camarote para os fogos da Esplanada",
+      "url": "https://www.visitebrasilia.com.br/noticias/vista-sky-anuncia-reveillon-com-open-bar-premium-gastronomia-assinada-e-vista-de-camarote-para-os-fogos-da-esplanada",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T16:16:58.000Z"
+    },
+    {
+      "title": "Grand Mercure Brasília celebra a chegada de 2027 com jantar especial de Réveillon",
+      "url": "https://www.visitebrasilia.com.br/noticias/grand-mercure-brasilia-celebra-a-chegada-de-2027-com-jantar-especial-de-reveillon",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T15:18:24.000Z"
     }
   ]
 }
