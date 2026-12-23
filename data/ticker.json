@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:37:06.281Z",
+  "updatedAt": "2026-12-23T08:30:33.206Z",
   "validityHours": 24,
   "items": [
     {
@@ -59,18 +59,18 @@
       "publishedAt": "2026-12-22T15:04:39.973Z"
     },
     {
-      "title": "41 mil pessoas devem passar pela Rodoviária Interestadual de Brasília em dezembro",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/41-mil-pessoas-devem-passar-pela-rodoviaria-interestadual-de-brasilia-em-dezembro-15354954.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-22T11:29:06.000Z"
-    },
-    {
       "title": "Gurumê Brut: efervescência, origem brasileira e a leveza de brindar em boa companhia",
       "url": "https://www.visitebrasilia.com.br/noticias/gurume-brut-efervescencia-origem-brasileira-e-a-leveza-de-brindar-em-boa-companhia",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-22T20:50:36.000Z"
+    },
+    {
+      "title": "Brasília terá prática gratuita de Tai Chi Chuan para começar 2027 com mais saúde",
+      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-tera-pratica-gratuita-de-tai-chi-chuan-para-comecar-2027-com-mais-saude",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T20:39:57.000Z"
     },
     {
       "title": "Policial penal de Minas Gerais é detido após agredir idoso e PMs no Guará",
@@ -85,13 +85,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-22T15:12:02.000Z"
-    },
-    {
-      "title": "Brasília terá prática gratuita de Tai Chi Chuan para começar 2027 com mais saúde",
-      "url": "https://www.visitebrasilia.com.br/noticias/brasilia-tera-pratica-gratuita-de-tai-chi-chuan-para-comecar-2027-com-mais-saude",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-22T20:39:57.000Z"
     },
     {
       "title": "Brasília Palace Hotel celebra Réveillon 2027 com gastronomia, jazz e fogos à beira do lago",
@@ -141,6 +134,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-22T15:16:29.000Z"
+    },
+    {
+      "title": "Casapark convida a desacelerar e curtir bons momentos no recesso e no início do ano",
+      "url": "https://www.visitebrasilia.com.br/noticias/casapark-convida-a-desacelerar-e-curtir-bons-momentos-no-recesso-e-no-inicio-do-ano",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-22T15:15:18.000Z"
     }
   ]
 }
