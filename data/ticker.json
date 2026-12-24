@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:29:41.756Z",
+  "updatedAt": "2026-12-24T15:53:40.320Z",
   "validityHours": 24,
   "items": [
     {
@@ -17,60 +17,46 @@
       "publishedAt": "2026-12-23T15:58:37.000Z"
     },
     {
-      "title": "Santa Maria terá evento de tecnologia com arenas gamer, robótica, fabricação 3D e palestras",
-      "url": "https://www.visitebrasilia.com.br/noticias/santa-maria-tera-evento-de-tecnologia-com-arenas-gamer-robotica-fabricacao-3d-e-palestras",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-23T15:24:10.000Z"
-    },
-    {
-      "title": "Balanço Geral DF / 23/12/2026",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/rede-publica-do-df-amplia-oferta-de-escolas-de-educacao-integral-em-2027-23122026/",
-      "tipo": "oferta",
-      "urgente": false,
-      "publishedAt": "2026-12-23T17:22:45.000Z"
-    },
-    {
-      "title": "Comerciantes de Brasília, Guará e Taguatinga lançam rota cultural e gastronômica para receber visitantes da posse",
-      "url": "https://www.visitebrasilia.com.br/noticias/comerciantes-de-brasilia-guara-e-taguatinga-lancam-rota-cultural-e-gastronomica-para-receber-visitantes-da-posse",
+      "title": "Celina Leão diz que acordo para socorrer BRB não afetará recursos do governo do DF",
+      "url": "https://noticias.r7.com/brasilia/celina-leao-diz-que-acordo-para-socorrer-brb-nao-afetara-recursos-do-governo-do-df-24122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T15:25:37.000Z"
+      "publishedAt": "2026-12-24T15:51:55.135Z"
     },
     {
-      "title": "Governo estabelece prazo até 2031 para modernizar bombas de combustível e evitar fraudes",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/governo-estabelece-prazo-ate-2031-para-modernizar-bombas-de-combustivel-e-evitar-fraudes-23122026/",
+      "title": "Calor deve elevar temperaturas a 33°C no DF durante o Natal",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/calor-deve-elevar-temperaturas-a-33c-no-df-durante-o-natal-24122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T13:06:17.000Z"
+      "publishedAt": "2026-12-24T14:59:38.000Z"
     },
     {
-      "title": "Celina Leão autoriza obras de drenagem em Ceilândia",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/celina-leao-autoriza-obras-de-drenagem-e-inaugura-campo-sintetico-em-ceilandia-df-23122026/",
+      "title": "Moradores do Pôr do Sol (DF) denunciam falta de asfalto e ruas tomadas por lama",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/moradores-do-por-do-sol-df-denunciam-falta-de-asfalto-e-ruas-tomadas-por-lama-24122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T13:11:35.000Z"
+      "publishedAt": "2026-12-24T14:20:42.000Z"
     },
     {
-      "title": "Operação questiona gastos do Sesc e da Fecomércio-DF com eventos e viagens",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/operacao-questiona-gastos-do-sesc-e-da-fecomercio-df-com-eventos-e-viagens-23122026/",
+      "title": "Superlua é a maior desde 2019 e ilumina o céu de Brasília às vésperas do Natal",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/superlua-e-a-maior-desde-2019-e-ilumina-o-ceu-de-brasilia-as-vesperas-do-natal-24122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T12:02:28.000Z"
+      "publishedAt": "2026-12-24T14:07:37.000Z"
     },
     {
-      "title": "Mais 22 escolas públicas do DF terão ensino integral em 2027",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/mais-22-escolas-publicas-do-df-terao-ensino-integral-em-2027-23122026/",
+      "title": "Comércio e serviços do DF têm horários especiais na véspera e no feriado de Natal",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/comercio-e-servicos-do-df-tem-horarios-especiais-na-vespera-e-no-feriado-de-natal-24122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T13:40:59.000Z"
+      "publishedAt": "2026-12-24T13:29:04.000Z"
     },
     {
-      "title": "Supercopa entre Flamengo e Palmeiras será em Brasília",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/supercopa-entre-flamengo-e-palmeiras-sera-em-brasilia-15358268.ghtml",
+      "title": "Visite Brasília celebra a marca de 200 mil seguidores no Instagram",
+      "url": "https://www.visitebrasilia.com.br/noticias/visite-brasilia-celebra-a-marca-de-200-mil-seguidores-no-instagram",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T14:00:42.000Z"
+      "publishedAt": "2026-12-24T13:34:27.000Z"
     },
     {
       "title": "Norton Restaurante recebe 2027 com festa, música ao vivo e ceia de sabores do mundo",
@@ -80,25 +66,18 @@
       "publishedAt": "2026-12-23T23:12:53.000Z"
     },
     {
-      "title": "Mirante da Torre de TV reabre em Brasília após um ano de interdição",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/mirante-da-torre-de-tv-reabre-em-brasilia-apos-um-ano-de-interdicao-23122026/",
+      "title": "Mirante da Torre de TV de Brasília volta a receber turistas e moradores após reforma",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/mirante-da-torre-de-tv-de-brasilia-volta-a-receber-turistas-e-moradores-apos-reforma-24122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T13:49:34.000Z"
+      "publishedAt": "2026-12-24T13:36:09.000Z"
     },
     {
-      "title": "Câmara do DF aprova em 2º turno projeto que cria empresa para socorrer BRB",
-      "url": "https://noticias.r7.com/brasilia/camara-do-df-aprova-em-2-turno-projeto-que-cria-empresa-para-socorrer-brb-24122026/",
+      "title": "Moradores da região do Pôr do Sol (DF) enfrentam alagamentos dentro de casa",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/moradores-da-regiao-do-por-do-sol-df-enfrentam-alagamentos-dentro-de-casa-24122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-24T01:02:30.067Z"
-    },
-    {
-      "title": "Expo Modas reúne opções de presentes na Rodoviária do Plano Piloto até 31 de dezembro",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/expo-modas-reune-opcoes-de-presentes-na-rodoviaria-do-plano-piloto-ate-31-de-dezembro-23122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T13:54:10.000Z"
+      "publishedAt": "2026-12-24T13:22:14.000Z"
     },
     {
       "title": "Tradicional Prato de Natal do Spoleto é lançado em parceria com a Coca-Cola",
@@ -122,25 +101,46 @@
       "publishedAt": "2026-12-23T19:07:58.000Z"
     },
     {
-      "title": "Natal no iFood: pedidos de presenteáveis crescem mais de 37% no início de dezembro",
-      "url": "https://www.visitebrasilia.com.br/noticias/natal-no-ifood-pedidos-de-presenteaveis-crescem-mais-de-37-no-inicio-de-dezembro",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T15:52:33.000Z"
-    },
-    {
-      "title": "Praça dos Orixás: saiba sobre as novas estátuas e o avanço das ações de salvaguarda",
-      "url": "https://www.visitebrasilia.com.br/noticias/praca-dos-orixas-saiba-sobre-as-novas-estatuas-e-o-avanco-das-acoes-de-salvaguarda",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T15:27:28.000Z"
-    },
-    {
       "title": "Operação Ante Impetum: alvos planejavam matar ministros do STF e incitar guerra civil",
       "url": "https://noticias.r7.com/brasilia/alvos-de-operacao-planejavam-matar-ministros-do-stf-e-incitar-guerra-civil-antes-da-posse-23122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-23T16:03:48.442Z"
+    },
+    {
+      "title": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
+      "url": "https://noticias.r7.com/brasilia/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo-23122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-23T19:39:45.088Z"
+    },
+    {
+      "title": "Ameaça a ministros: ‘Nenhuma intimidação afastará o STF da missão constitucional’, diz Fachin",
+      "url": "https://noticias.r7.com/brasilia/ameaca-a-ministros-nenhuma-intimidacao-afastara-o-stf-da-missao-constitucional-diz-fachin-23122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-23T18:59:45.328Z"
+    },
+    {
+      "title": "Operação garante ‘confiança e tranquilidade’ para posse de Lula, diz diretor-geral da PF",
+      "url": "https://noticias.r7.com/brasilia/operacao-garante-confianca-e-tranquilidade-para-posse-de-lula-diz-diretor-geral-da-pf-23122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-23T19:07:05.871Z"
+    },
+    {
+      "title": "Quase metade dos ministérios do Lula 4 já tem nomes definidos; confira confirmados e cotados",
+      "url": "https://noticias.r7.com/brasilia/quase-metade-dos-ministerios-do-lula-4-ja-tem-nomes-definidos-confira-confirmados-e-cotados-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T05:00:01.000Z"
+    },
+    {
+      "title": "Lula confirma Rui Costa para Minas e Energia",
+      "url": "https://noticias.r7.com/brasilia/lula-confirma-rui-costa-como-ministro-de-minas-e-energia-23122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-23T17:33:44.614Z"
     }
   ]
 }
