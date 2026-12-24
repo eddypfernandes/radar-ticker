@@ -1,27 +1,62 @@
 {
-  "updatedAt": "2026-12-24T15:53:40.320Z",
+  "updatedAt": "2026-12-24T21:09:09.354Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Memórias da Utopia: Exposição no MAB revisita a construção artística e simbólica de Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/memorias-da-utopia-exposicao-no-mab-revisita-a-construcao-artistica-e-simbolica-de-brasilia",
-      "tipo": "evento",
+      "title": "Celina Leão deve sancionar lei que cria estatal para reestruturar o BRB",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/celina-leao-deve-sancionar-lei-que-cria-estatal-para-reestruturar-o-brb-24122026/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T18:59:15.000Z"
+      "publishedAt": "2026-12-24T15:53:50.000Z"
     },
     {
-      "title": "12ª edição do Festival Vomitando a Ceia encerra temporada 2026 do Circuito Underground na Infinu",
-      "url": "https://www.visitebrasilia.com.br/noticias/12-edicao-do-festival-vomitando-a-ceia-encerra-temporada-2026-do-circuito-underground-na-infinu",
-      "tipo": "evento",
+      "title": "BRB: CLDF vota criação de estatal para administrar ativos problemáticos",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/cldf-vota-criacao-de-estatal-para-administrar-ativos-problematicos-do-brb-24122026/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T15:58:37.000Z"
+      "publishedAt": "2026-12-24T12:14:21.000Z"
+    },
+    {
+      "title": "Dois homens são presos e um morre após confronto com a PM no Gama",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/dois-homens-sao-presos-e-um-morre-apos-confronto-com-a-pm-no-gama-df-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T15:07:49.000Z"
+    },
+    {
+      "title": "Mirante da Torre de TV volta a receber turistas e moradores após reforma",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/mirante-da-torre-de-tv-de-brasilia-volta-a-receber-turistas-e-moradores-apos-reforma-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T13:36:09.000Z"
+    },
+    {
+      "title": "Moradores do Pôr do Sol denunciam falta de asfalto e ruas tomadas por lama",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/moradores-do-por-do-sol-df-denunciam-falta-de-asfalto-e-ruas-tomadas-por-lama-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T14:20:42.000Z"
+    },
+    {
+      "title": "Visite Brasília celebra a marca de 200 mil seguidores no Instagram",
+      "url": "https://www.visitebrasilia.com.br/noticias/visite-brasilia-celebra-a-marca-de-200-mil-seguidores-no-instagram",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T13:34:27.000Z"
+    },
+    {
+      "title": "Natal Alvorada terá brinquedos gratuitos para crianças, shows e espetáculos durante o feriado",
+      "url": "https://www.visitebrasilia.com.br/noticias/natal-alvorada-tera-brinquedos-gratuitos-para-criancas-shows-e-espetaculos-durante-o-feriado",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T12:03:28.000Z"
     },
     {
       "title": "Celina Leão diz que acordo para socorrer BRB não afetará recursos do governo do DF",
       "url": "https://noticias.r7.com/brasilia/celina-leao-diz-que-acordo-para-socorrer-brb-nao-afetara-recursos-do-governo-do-df-24122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-24T15:51:55.135Z"
+      "publishedAt": "2026-12-24T17:18:32.055Z"
     },
     {
       "title": "Calor deve elevar temperaturas a 33°C no DF durante o Natal",
@@ -31,11 +66,11 @@
       "publishedAt": "2026-12-24T14:59:38.000Z"
     },
     {
-      "title": "Moradores do Pôr do Sol (DF) denunciam falta de asfalto e ruas tomadas por lama",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/moradores-do-por-do-sol-df-denunciam-falta-de-asfalto-e-ruas-tomadas-por-lama-24122026/",
+      "title": "Conta de luz terá bandeira verde pelo quarto mês seguido em janeiro",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/conta-de-luz-tera-bandeira-verde-pelo-quarto-mes-seguido-em-janeiro-24122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-24T14:20:42.000Z"
+      "publishedAt": "2026-12-24T15:10:19.000Z"
     },
     {
       "title": "Superlua é a maior desde 2019 e ilumina o céu de Brasília às vésperas do Natal",
@@ -52,32 +87,11 @@
       "publishedAt": "2026-12-24T13:29:04.000Z"
     },
     {
-      "title": "Visite Brasília celebra a marca de 200 mil seguidores no Instagram",
-      "url": "https://www.visitebrasilia.com.br/noticias/visite-brasilia-celebra-a-marca-de-200-mil-seguidores-no-instagram",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T13:34:27.000Z"
-    },
-    {
       "title": "Norton Restaurante recebe 2027 com festa, música ao vivo e ceia de sabores do mundo",
       "url": "https://www.visitebrasilia.com.br/noticias/norton-restaurante-recebe-2027-com-festa-musica-ao-vivo-e-ceia-de-sabores-do-mundo",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-23T23:12:53.000Z"
-    },
-    {
-      "title": "Mirante da Torre de TV de Brasília volta a receber turistas e moradores após reforma",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/mirante-da-torre-de-tv-de-brasilia-volta-a-receber-turistas-e-moradores-apos-reforma-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T13:36:09.000Z"
-    },
-    {
-      "title": "Moradores da região do Pôr do Sol (DF) enfrentam alagamentos dentro de casa",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/moradores-da-regiao-do-por-do-sol-df-enfrentam-alagamentos-dentro-de-casa-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T13:22:14.000Z"
     },
     {
       "title": "Tradicional Prato de Natal do Spoleto é lançado em parceria com a Coca-Cola",
@@ -87,48 +101,6 @@
       "publishedAt": "2026-12-23T21:21:24.000Z"
     },
     {
-      "title": "Como organizar suas finanças para viajar mais",
-      "url": "https://www.visitebrasilia.com.br/noticias/como-organizar-suas-financas-para-viajar-mais",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T21:07:09.000Z"
-    },
-    {
-      "title": "Cine Drive-In atualiza horários e mantém dobradinha de sucesso em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/cine-drive-in-atualiza-horarios-e-mantem-dobradinha-de-sucesso-em-brasilia",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T19:07:58.000Z"
-    },
-    {
-      "title": "Operação Ante Impetum: alvos planejavam matar ministros do STF e incitar guerra civil",
-      "url": "https://noticias.r7.com/brasilia/alvos-de-operacao-planejavam-matar-ministros-do-stf-e-incitar-guerra-civil-antes-da-posse-23122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T16:03:48.442Z"
-    },
-    {
-      "title": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
-      "url": "https://noticias.r7.com/brasilia/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo-23122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T19:39:45.088Z"
-    },
-    {
-      "title": "Ameaça a ministros: ‘Nenhuma intimidação afastará o STF da missão constitucional’, diz Fachin",
-      "url": "https://noticias.r7.com/brasilia/ameaca-a-ministros-nenhuma-intimidacao-afastara-o-stf-da-missao-constitucional-diz-fachin-23122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T18:59:45.328Z"
-    },
-    {
-      "title": "Operação garante ‘confiança e tranquilidade’ para posse de Lula, diz diretor-geral da PF",
-      "url": "https://noticias.r7.com/brasilia/operacao-garante-confianca-e-tranquilidade-para-posse-de-lula-diz-diretor-geral-da-pf-23122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T19:07:05.871Z"
-    },
-    {
       "title": "Quase metade dos ministérios do Lula 4 já tem nomes definidos; confira confirmados e cotados",
       "url": "https://noticias.r7.com/brasilia/quase-metade-dos-ministerios-do-lula-4-ja-tem-nomes-definidos-confira-confirmados-e-cotados-24122026/",
       "tipo": "noticia",
@@ -136,11 +108,39 @@
       "publishedAt": "2026-12-24T05:00:01.000Z"
     },
     {
-      "title": "Lula confirma Rui Costa para Minas e Energia",
-      "url": "https://noticias.r7.com/brasilia/lula-confirma-rui-costa-como-ministro-de-minas-e-energia-23122026/",
+      "title": "Governo prorroga por 60 dias imposto de 12% sobre exportações de petróleo",
+      "url": "https://noticias.r7.com/brasilia/governo-prorroga-por-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo-24122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T17:33:44.614Z"
+      "publishedAt": "2026-12-24T12:13:06.623Z"
+    },
+    {
+      "title": "Gonet pede que Fachin reassuma processos do caso Master no STF",
+      "url": "https://noticias.r7.com/brasilia/gonet-pede-que-fachin-reassuma-processos-do-caso-master-no-stf-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T17:56:37.927Z"
+    },
+    {
+      "title": "Entenda as medidas federais de renegociação para enfrentar o endividamento recorde de 2026",
+      "url": "https://noticias.r7.com/brasilia/entenda-as-medidas-federais-de-renegociacao-para-enfrentar-o-endividamento-recorde-de-2026-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T05:00:01.000Z"
+    },
+    {
+      "title": "Moraes reduz penas de mais 57 condenados pelo 8 de Janeiro às vésperas do Natal",
+      "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-as-vesperas-do-natal-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T16:30:55.516Z"
+    },
+    {
+      "title": "Além de Dallagnol: veja políticos que, mesmo diplomados, podem perder os mandatos",
+      "url": "https://noticias.r7.com/brasilia/alem-de-dallagnol-veja-politicos-que-mesmo-diplomados-podem-perder-os-mandatos-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T05:00:00.000Z"
     }
   ]
 }
