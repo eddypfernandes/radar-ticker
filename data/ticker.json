@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:14:21.256Z",
+  "updatedAt": "2026-12-24T01:44:14.597Z",
   "validityHours": 24,
   "items": [
     {
@@ -24,7 +24,7 @@
       "publishedAt": "2026-12-23T15:24:10.000Z"
     },
     {
-      "title": "Balanço Geral DF / HÁ 3 HORAS",
+      "title": "Balanço Geral DF / 23/12/2026",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/rede-publica-do-df-amplia-oferta-de-escolas-de-educacao-integral-em-2027-23122026/",
       "tipo": "oferta",
       "urgente": false,
@@ -73,11 +73,11 @@
       "publishedAt": "2026-12-23T14:00:42.000Z"
     },
     {
-      "title": "Como organizar suas finanças para viajar mais",
-      "url": "https://www.visitebrasilia.com.br/noticias/como-organizar-suas-financas-para-viajar-mais",
+      "title": "Norton Restaurante recebe 2027 com festa, música ao vivo e ceia de sabores do mundo",
+      "url": "https://www.visitebrasilia.com.br/noticias/norton-restaurante-recebe-2027-com-festa-musica-ao-vivo-e-ceia-de-sabores-do-mundo",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-23T21:07:09.000Z"
+      "publishedAt": "2026-12-23T23:12:53.000Z"
     },
     {
       "title": "Mirante da Torre de TV reabre em Brasília após um ano de interdição",
@@ -87,11 +87,32 @@
       "publishedAt": "2026-12-23T13:49:34.000Z"
     },
     {
+      "title": "Câmara do DF aprova em 2º turno projeto que cria empresa para socorrer BRB",
+      "url": "https://noticias.r7.com/brasilia/camara-do-df-aprova-em-2-turno-projeto-que-cria-empresa-para-socorrer-brb-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T01:02:30.067Z"
+    },
+    {
       "title": "Expo Modas reúne opções de presentes na Rodoviária do Plano Piloto até 31 de dezembro",
       "url": "https://noticias.r7.com/brasilia/df-no-ar/video/expo-modas-reune-opcoes-de-presentes-na-rodoviaria-do-plano-piloto-ate-31-de-dezembro-23122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-23T13:54:10.000Z"
+    },
+    {
+      "title": "Tradicional Prato de Natal do Spoleto é lançado em parceria com a Coca-Cola",
+      "url": "https://www.visitebrasilia.com.br/noticias/tradicional-prato-de-natal-do-spoleto-e-lancado-em-parceria-com-a-coca-cola",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-23T21:21:24.000Z"
+    },
+    {
+      "title": "Como organizar suas finanças para viajar mais",
+      "url": "https://www.visitebrasilia.com.br/noticias/como-organizar-suas-financas-para-viajar-mais",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-23T21:07:09.000Z"
     },
     {
       "title": "Cine Drive-In atualiza horários e mantém dobradinha de sucesso em Brasília",
@@ -120,27 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-23T16:03:48.442Z"
-    },
-    {
-      "title": "Grupo suspeito de preparar ataques na Esplanada às vésperas da posse é alvo de operação",
-      "url": "https://noticias.r7.com/brasilia/grupo-suspeito-de-preparar-ataques-na-esplanada-as-vesperas-da-posse-e-alvo-de-operacao-23122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T12:25:43.697Z"
-    },
-    {
-      "title": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
-      "url": "https://noticias.r7.com/brasilia/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo-23122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T19:39:45.088Z"
-    },
-    {
-      "title": "Ameaça a ministros: ‘Nenhuma intimidação afastará o STF da missão constitucional’, diz Fachin",
-      "url": "https://noticias.r7.com/brasilia/ameaca-a-ministros-nenhuma-intimidacao-afastara-o-stf-da-missao-constitucional-diz-fachin-23122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T18:59:45.328Z"
     }
   ]
 }
