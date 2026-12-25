@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:09:09.354Z",
+  "updatedAt": "2026-12-25T01:36:55.930Z",
   "validityHours": 24,
   "items": [
     {
@@ -87,20 +87,6 @@
       "publishedAt": "2026-12-24T13:29:04.000Z"
     },
     {
-      "title": "Norton Restaurante recebe 2027 com festa, música ao vivo e ceia de sabores do mundo",
-      "url": "https://www.visitebrasilia.com.br/noticias/norton-restaurante-recebe-2027-com-festa-musica-ao-vivo-e-ceia-de-sabores-do-mundo",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T23:12:53.000Z"
-    },
-    {
-      "title": "Tradicional Prato de Natal do Spoleto é lançado em parceria com a Coca-Cola",
-      "url": "https://www.visitebrasilia.com.br/noticias/tradicional-prato-de-natal-do-spoleto-e-lancado-em-parceria-com-a-coca-cola",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-23T21:21:24.000Z"
-    },
-    {
       "title": "Quase metade dos ministérios do Lula 4 já tem nomes definidos; confira confirmados e cotados",
       "url": "https://noticias.r7.com/brasilia/quase-metade-dos-ministerios-do-lula-4-ja-tem-nomes-definidos-confira-confirmados-e-cotados-24122026/",
       "tipo": "noticia",
@@ -141,6 +127,20 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+      "url": "https://noticias.r7.com/brasilia/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T12:28:29.588Z"
+    },
+    {
+      "title": "Anvisa alerta que uso de vinagre na nuca não tem propriedades curativas",
+      "url": "https://noticias.r7.com/brasilia/anvisa-alerta-que-uso-de-vinagre-na-nuca-nao-tem-propriedades-curativas-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T14:37:26.993Z"
     }
   ]
 }
