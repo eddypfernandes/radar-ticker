@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:36:55.930Z",
+  "updatedAt": "2026-12-25T08:45:12.684Z",
   "validityHours": 24,
   "items": [
     {
@@ -87,13 +87,6 @@
       "publishedAt": "2026-12-24T13:29:04.000Z"
     },
     {
-      "title": "Quase metade dos ministérios do Lula 4 já tem nomes definidos; confira confirmados e cotados",
-      "url": "https://noticias.r7.com/brasilia/quase-metade-dos-ministerios-do-lula-4-ja-tem-nomes-definidos-confira-confirmados-e-cotados-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T05:00:01.000Z"
-    },
-    {
       "title": "Governo prorroga por 60 dias imposto de 12% sobre exportações de petróleo",
       "url": "https://noticias.r7.com/brasilia/governo-prorroga-por-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo-24122026/",
       "tipo": "noticia",
@@ -108,25 +101,11 @@
       "publishedAt": "2026-12-24T17:56:37.927Z"
     },
     {
-      "title": "Entenda as medidas federais de renegociação para enfrentar o endividamento recorde de 2026",
-      "url": "https://noticias.r7.com/brasilia/entenda-as-medidas-federais-de-renegociacao-para-enfrentar-o-endividamento-recorde-de-2026-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T05:00:01.000Z"
-    },
-    {
       "title": "Moraes reduz penas de mais 57 condenados pelo 8 de Janeiro às vésperas do Natal",
       "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-57-condenados-pelo-8-de-janeiro-as-vesperas-do-natal-24122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-24T16:30:55.516Z"
-    },
-    {
-      "title": "Além de Dallagnol: veja políticos que, mesmo diplomados, podem perder os mandatos",
-      "url": "https://noticias.r7.com/brasilia/alem-de-dallagnol-veja-politicos-que-mesmo-diplomados-podem-perder-os-mandatos-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
     },
     {
       "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
@@ -141,6 +120,27 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-24T14:37:26.993Z"
+    },
+    {
+      "title": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro",
+      "url": "https://noticias.r7.com/brasilia/presidente-do-brb-diz-que-balanco-atrasado-de-2025-sera-divulgado-ate-fim-de-janeiro-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T15:50:45.924Z"
+    },
+    {
+      "title": "Cesta básica fica cerca de 24% mais cara em um ano; veja capitais com maiores altas",
+      "url": "https://noticias.r7.com/brasilia/cesta-basica-fica-cerca-de-24-mais-cara-em-um-ano-veja-capitais-com-maiores-altas-25122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-25T05:00:01.000Z"
+    },
+    {
+      "title": "STJ enfrentou crises internas e julgou casos de grande repercussão em 2026; relembre",
+      "url": "https://noticias.r7.com/brasilia/stj-enfrentou-crises-internas-e-julgou-casos-de-grande-repercussao-em-2026-entenda-as-decisoes-25122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-25T05:00:00.000Z"
     }
   ]
 }
