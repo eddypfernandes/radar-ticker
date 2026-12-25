@@ -1,97 +1,13 @@
 {
-  "updatedAt": "2026-12-25T08:45:12.684Z",
+  "updatedAt": "2026-12-25T16:21:12.996Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Celina Leão deve sancionar lei que cria estatal para reestruturar o BRB",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/celina-leao-deve-sancionar-lei-que-cria-estatal-para-reestruturar-o-brb-24122026/",
+      "title": "Eduardo Souza lança álbum \"Persona\" no Clube do Choro, em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/eduardo-souza-lanca-album-persona-no-clube-do-choro-em-brasilia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-24T15:53:50.000Z"
-    },
-    {
-      "title": "BRB: CLDF vota criação de estatal para administrar ativos problemáticos",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/cldf-vota-criacao-de-estatal-para-administrar-ativos-problematicos-do-brb-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T12:14:21.000Z"
-    },
-    {
-      "title": "Dois homens são presos e um morre após confronto com a PM no Gama",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/dois-homens-sao-presos-e-um-morre-apos-confronto-com-a-pm-no-gama-df-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T15:07:49.000Z"
-    },
-    {
-      "title": "Mirante da Torre de TV volta a receber turistas e moradores após reforma",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/mirante-da-torre-de-tv-de-brasilia-volta-a-receber-turistas-e-moradores-apos-reforma-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T13:36:09.000Z"
-    },
-    {
-      "title": "Moradores do Pôr do Sol denunciam falta de asfalto e ruas tomadas por lama",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/moradores-do-por-do-sol-df-denunciam-falta-de-asfalto-e-ruas-tomadas-por-lama-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T14:20:42.000Z"
-    },
-    {
-      "title": "Visite Brasília celebra a marca de 200 mil seguidores no Instagram",
-      "url": "https://www.visitebrasilia.com.br/noticias/visite-brasilia-celebra-a-marca-de-200-mil-seguidores-no-instagram",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T13:34:27.000Z"
-    },
-    {
-      "title": "Natal Alvorada terá brinquedos gratuitos para crianças, shows e espetáculos durante o feriado",
-      "url": "https://www.visitebrasilia.com.br/noticias/natal-alvorada-tera-brinquedos-gratuitos-para-criancas-shows-e-espetaculos-durante-o-feriado",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T12:03:28.000Z"
-    },
-    {
-      "title": "Celina Leão diz que acordo para socorrer BRB não afetará recursos do governo do DF",
-      "url": "https://noticias.r7.com/brasilia/celina-leao-diz-que-acordo-para-socorrer-brb-nao-afetara-recursos-do-governo-do-df-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T17:18:32.055Z"
-    },
-    {
-      "title": "Calor deve elevar temperaturas a 33°C no DF durante o Natal",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/calor-deve-elevar-temperaturas-a-33c-no-df-durante-o-natal-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T14:59:38.000Z"
-    },
-    {
-      "title": "Conta de luz terá bandeira verde pelo quarto mês seguido em janeiro",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/conta-de-luz-tera-bandeira-verde-pelo-quarto-mes-seguido-em-janeiro-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T15:10:19.000Z"
-    },
-    {
-      "title": "Superlua é a maior desde 2019 e ilumina o céu de Brasília às vésperas do Natal",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/superlua-e-a-maior-desde-2019-e-ilumina-o-ceu-de-brasilia-as-vesperas-do-natal-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T14:07:37.000Z"
-    },
-    {
-      "title": "Comércio e serviços do DF têm horários especiais na véspera e no feriado de Natal",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/comercio-e-servicos-do-df-tem-horarios-especiais-na-vespera-e-no-feriado-de-natal-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T13:29:04.000Z"
-    },
-    {
-      "title": "Governo prorroga por 60 dias imposto de 12% sobre exportações de petróleo",
-      "url": "https://noticias.r7.com/brasilia/governo-prorroga-por-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-24T12:13:06.623Z"
+      "publishedAt": "2026-12-25T13:45:30.000Z"
     },
     {
       "title": "Gonet pede que Fachin reassuma processos do caso Master no STF",
@@ -108,25 +24,32 @@
       "publishedAt": "2026-12-24T16:30:55.516Z"
     },
     {
-      "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
-      "url": "https://noticias.r7.com/brasilia/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus-24122026/",
+      "title": "Celina Leão sanciona lei que cria empresa pública para reestruturação do BRB",
+      "url": "https://noticias.r7.com/brasilia/celina-leao-sanciona-lei-que-cria-empresa-publica-para-reestruturacao-do-brb-25122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-24T12:28:29.588Z"
+      "publishedAt": "2026-12-25T14:50:09.397Z"
     },
     {
-      "title": "Anvisa alerta que uso de vinagre na nuca não tem propriedades curativas",
-      "url": "https://noticias.r7.com/brasilia/anvisa-alerta-que-uso-de-vinagre-na-nuca-nao-tem-propriedades-curativas-24122026/",
+      "title": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI",
+      "url": "https://noticias.r7.com/brasilia/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti-25122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-24T14:37:26.993Z"
+      "publishedAt": "2026-12-25T12:24:17.851Z"
     },
     {
-      "title": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro",
-      "url": "https://noticias.r7.com/brasilia/presidente-do-brb-diz-que-balanco-atrasado-de-2025-sera-divulgado-ate-fim-de-janeiro-24122026/",
+      "title": "Supersalários de 67 mil servidores públicos expõem desafio de ajuste fiscal no alto escalão",
+      "url": "https://noticias.r7.com/brasilia/supersalarios-beneficiam-67-mil-servidores-e-expoem-desafio-de-ajuste-fiscal-no-alto-escalao-20122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-24T15:50:45.924Z"
+      "publishedAt": "2026-12-25T05:00:01.000Z"
+    },
+    {
+      "title": "Bom Dia DF - Edição de 23/12/2026",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-23122026-15362908.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-25T14:49:29.000Z"
     },
     {
       "title": "Cesta básica fica cerca de 24% mais cara em um ano; veja capitais com maiores altas",
@@ -141,6 +64,34 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-25T05:00:00.000Z"
+    },
+    {
+      "title": "Escala 5x2, fim das bets, isenção do IR: Lula faz balanço dos quatro anos de governo em rede nacional",
+      "url": "https://noticias.r7.com/brasilia/escala-5x2-fim-das-bets-isencao-do-ir-lula-faz-balanco-dos-quatro-anos-de-governo-em-rede-nacional-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-25T00:44:06.624Z"
+    },
+    {
+      "title": "Citação à Lava Jato e risco de anulação: entenda pedido de Gonet para Mendonça deixar caso Master",
+      "url": "https://noticias.r7.com/brasilia/citacao-a-lava-jato-e-risco-de-anulacao-entenda-pedido-de-gonet-para-mendonca-deixar-caso-master-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T20:23:20.397Z"
+    },
+    {
+      "title": "PF diz que Paulo Guedes ampliou atuação em empresa investigada após restrição da CVM",
+      "url": "https://noticias.r7.com/brasilia/pf-diz-que-paulo-guedes-ampliou-atuacao-em-empresa-investigada-apos-restricao-da-cvm-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T19:51:44.721Z"
+    },
+    {
+      "title": "Cesta básica sobe 27,4% em um ano e compromete 53% do salário mínimo, diz pesquisa",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/cesta-basica-sobe-274-em-um-ano-e-compromete-53-do-salario-minimo-diz-pesquisa-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-24T18:00:00.000Z"
     }
   ]
 }
