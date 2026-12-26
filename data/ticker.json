@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:36:30.457Z",
+  "updatedAt": "2026-12-26T08:21:53.639Z",
   "validityHours": 24,
   "items": [
     {
@@ -31,6 +31,27 @@
       "publishedAt": "2026-12-25T14:50:09.397Z"
     },
     {
+      "title": "Edson Fachin conclui o 1º ano à frente do STF com dificuldade para avançar em sua agenda",
+      "url": "https://noticias.r7.com/brasilia/fachin-chega-ao-fim-do-primeiro-ano-na-presidencia-com-dificuldades-para-avancar-em-sua-agenda-27122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T05:00:01.000Z"
+    },
+    {
+      "title": "O escândalo que abalou o INSS: relembre os principais capítulos da fraude bilionária",
+      "url": "https://noticias.r7.com/brasilia/o-escandalo-que-abalou-o-inss-relembre-os-principais-capitulos-da-fraude-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T05:00:00.000Z"
+    },
+    {
+      "title": "Lula envia missão humanitária ao Paraguai para auxiliar vítimas de enchentes",
+      "url": "https://noticias.r7.com/brasilia/lula-envia-missao-humanitaria-ao-paraguai-para-auxiliar-vitimas-de-enchentes-25122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T00:01:28.028Z"
+    },
+    {
       "title": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha",
       "url": "https://noticias.r7.com/brasilia/avaliacao-negativa-do-congresso-piora-e-vai-de-26-para-32-diz-datafolha-25122026/",
       "tipo": "noticia",
@@ -59,32 +80,18 @@
       "publishedAt": "2026-12-25T12:24:17.851Z"
     },
     {
-      "title": "Supersalários de 67 mil servidores públicos expõem desafio de ajuste fiscal no alto escalão",
-      "url": "https://noticias.r7.com/brasilia/supersalarios-beneficiam-67-mil-servidores-e-expoem-desafio-de-ajuste-fiscal-no-alto-escalao-20122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-25T05:00:01.000Z"
-    },
-    {
-      "title": "Cesta básica fica cerca de 24% mais cara em um ano; veja capitais com maiores altas",
-      "url": "https://noticias.r7.com/brasilia/cesta-basica-fica-cerca-de-24-mais-cara-em-um-ano-veja-capitais-com-maiores-altas-25122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-25T05:00:01.000Z"
-    },
-    {
-      "title": "STJ enfrentou crises internas e julgou casos de grande repercussão em 2026; relembre",
-      "url": "https://noticias.r7.com/brasilia/stj-enfrentou-crises-internas-e-julgou-casos-de-grande-repercussao-em-2026-entenda-as-decisoes-25122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
       "title": "Bom Dia DF - Edição de 23/12/2026",
       "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-23122026-15362908.ghtml",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-25T14:49:29.000Z"
+    },
+    {
+      "title": "Os desafios da política externa do Lula 4",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/os-desafios-da-politica-externa-do-lula-4-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T05:00:00.000Z"
     }
   ]
 }
