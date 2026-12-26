@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:28:42.690Z",
+  "updatedAt": "2026-12-26T01:36:30.457Z",
   "validityHours": 24,
   "items": [
     {
@@ -29,6 +29,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-25T14:50:09.397Z"
+    },
+    {
+      "title": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha",
+      "url": "https://noticias.r7.com/brasilia/avaliacao-negativa-do-congresso-piora-e-vai-de-26-para-32-diz-datafolha-25122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-25T18:03:16.004Z"
     },
     {
       "title": "Anvisa proíbe venda de alvejante, esmaltes e finalizador de cabelo; veja quais são",
@@ -71,13 +78,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "title": "Escala 5x2, fim das bets, isenção do IR: Lula faz balanço dos quatro anos de governo em rede nacional",
-      "url": "https://noticias.r7.com/brasilia/escala-5x2-fim-das-bets-isencao-do-ir-lula-faz-balanco-dos-quatro-anos-de-governo-em-rede-nacional-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-25T00:44:06.624Z"
     },
     {
       "title": "Bom Dia DF - Edição de 23/12/2026",
