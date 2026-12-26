@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T19:36:32.120Z",
+  "updatedAt": "2026-12-26T23:28:09.979Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Balanço Geral DF / HÁ 3 HORAS",
+      "title": "Balanço Geral DF / HÁ 7 HORAS",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/brasilia-tem-programacao-cultural-e-opcoes-de-lazer-para-o-fim-de-semana-26122026/",
       "tipo": "evento",
       "urgente": false,
@@ -45,18 +45,11 @@
       "publishedAt": "2026-12-26T13:21:43.000Z"
     },
     {
-      "title": "Jovem de 17 anos morre afogada em cachoeira de Goiás",
-      "url": "https://www.metropoles.com/distrito-federal/entorno/jovem-de-17-anos-morre-afogada-em-cachoeira-de-goias",
+      "title": "Morre, aos 89 anos, tio do deputado distrital Chico Vigilante",
+      "url": "https://www.metropoles.com/distrito-federal/morre-aos-89-anos-tio-do-deputado-distrital-chico-vigilante",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-26T15:20:00.000Z"
-    },
-    {
-      "title": "Dino é o relator de ação que pede suspensão da bancada cristã da Câmara",
-      "url": "https://www.metropoles.com/colunas/grande-angular/dino-e-o-relator-de-acao-que-pede-suspensao-da-bancada-crista-da-camara",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T18:29:00.000Z"
+      "publishedAt": "2026-12-26T23:27:00.000Z"
     },
     {
       "title": "Nove pessoas ficarem presas e elevadores da Torre de TV são interditados",
@@ -112,7 +105,7 @@
       "url": "https://noticias.r7.com/brasilia/fatima-bezerra-sera-ministra-das-mulheres-no-lula-4-26122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-26T19:35:57.115Z"
+      "publishedAt": "2026-12-26T19:42:06.675Z"
     },
     {
       "title": "Lula lamenta morte de idosos em incêndio em casa de repouso",
@@ -141,6 +134,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-26T18:17:27.350Z"
+    },
+    {
+      "title": "Lula se torna avô novamente e visita neta na maternidade: ‘Mais uma Lula da Silva’",
+      "url": "https://noticias.r7.com/brasilia/lula-se-torna-avo-novamente-e-visita-neta-na-maternidade-mais-uma-lula-da-silva-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T20:35:31.333Z"
     }
   ]
 }
