@@ -1,83 +1,20 @@
 {
-  "updatedAt": "2026-12-27T09:56:46.842Z",
+  "updatedAt": "2026-12-27T16:52:54.390Z",
   "validityHours": 24,
   "items": [
-    {
-      "title": "Balanço Geral DF / 26/12/2026",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/brasilia-tem-programacao-cultural-e-opcoes-de-lazer-para-o-fim-de-semana-26122026/",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-26T16:11:17.000Z"
-    },
-    {
-      "title": "Bolsa Família terá novo calendário de pagamentos a partir de março de 2027",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/bolsa-familia-tera-novo-calendario-de-pagamentos-a-partir-de-marco-de-2027-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T14:25:29.000Z"
-    },
-    {
-      "title": "Caesb alerta consumidores sobre golpes com boletos falsos na internet",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/caesb-alerta-consumidores-sobre-golpes-com-boletos-falsos-na-internet-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T13:57:04.000Z"
-    },
-    {
-      "title": "Polícia Penal reforça fiscalização de presos beneficiados pelo saidão no DF",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/policia-penal-reforca-fiscalizacao-de-presos-beneficiados-pelo-saidao-no-df-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T16:03:46.000Z"
-    },
-    {
-      "title": "Motociclista pilota na contramão em perseguição na Ponte JK",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/motociclista-e-flagrado-na-contramao-durante-perseguicao-na-ponte-jk-em-brasilia-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T16:06:48.000Z"
-    },
-    {
-      "title": "Bom Dia DF - Edição de 24/12/2026",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-24122026-15362923.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T13:21:43.000Z"
-    },
-    {
-      "title": "Nove pessoas ficarem presas e elevadores da Torre de TV são interditados",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/elevadores-da-torre-de-tv-em-brasilia-sao-interditados-apos-nove-pessoas-ficarem-presas-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T15:59:12.000Z"
-    },
-    {
-      "title": "Bancos de leite do DF recebem mais de 17 mil litros de doações em 2026",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/bancos-de-leite-do-df-recebem-mais-de-17-mil-litros-de-doacoes-em-2026-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T13:53:49.000Z"
-    },
-    {
-      "title": "Distrito Federal tem média de 2,42 moradores por domicílio, aponta pesquisa",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/distrito-federal-tem-media-de-242-moradores-por-domicilio-aponta-pesquisa-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T14:00:28.000Z"
-    },
-    {
-      "title": "DF registra 171 casos de Mpox em 2026 e autoridades reforçam alerta",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/distrito-federal-registra-171-casos-de-mpox-em-2026-e-autoridades-reforcam-alerta-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T13:50:15.000Z"
-    },
     {
       "title": "Após a ceia de Natal, moradores retomam a rotina de atividades físicas no DF",
       "url": "https://noticias.r7.com/brasilia/df-record/video/apos-a-ceia-de-natal-moradores-retomam-a-rotina-de-atividades-fisicas-no-df-26122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-26T18:46:47.000Z"
+    },
+    {
+      "title": "Big techs: o que muda com novos impostos, regulamentação e mais regras de fiscalização",
+      "url": "https://noticias.r7.com/brasilia/big-techs-o-que-muda-com-novas-regras-de-fiscalizacao-impostos-e-inteligencia-artificial-no-brasil-27122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-27T05:00:01.000Z"
     },
     {
       "title": "Lula 4: Fátima Bezerra será ministra das Mulheres, e Gilberto Kassab chefiará Cidades",
@@ -87,18 +24,11 @@
       "publishedAt": "2026-12-26T19:42:06.675Z"
     },
     {
-      "title": "Lula lamenta morte de idosos em incêndio em casa de repouso",
-      "url": "https://noticias.r7.com/brasilia/lula-lamenta-morte-de-14-idosos-em-incendio-em-casa-de-repouso-em-sc-26122026/",
+      "title": "Advogado é preso em MG por vídeo em que incentiva atentado contra Lula",
+      "url": "https://noticias.r7.com/brasilia/advogado-e-preso-em-mg-por-video-em-que-estimula-atentado-contra-o-presidente-lula-26122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-26T15:06:42.244Z"
-    },
-    {
-      "title": "Lula explica objetivo de Ministério dos Idosos: ‘Dar prazer pela vida’",
-      "url": "https://noticias.r7.com/brasilia/em-live-lula-explica-objetivo-de-ministerio-dos-idosos-dar-prazer-pela-vida-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T15:54:45.470Z"
+      "publishedAt": "2026-12-26T23:54:27.539Z"
     },
     {
       "title": "Fachin dá 5 dias para Mendonça responder a pedido de afastamento da relatoria do Master",
@@ -108,18 +38,18 @@
       "publishedAt": "2026-12-26T18:17:27.350Z"
     },
     {
+      "title": "Lula se torna avô novamente e visita neta na maternidade: ‘Mais uma Lula da Silva’",
+      "url": "https://noticias.r7.com/brasilia/lula-se-torna-avo-novamente-e-visita-neta-na-maternidade-mais-uma-lula-da-silva-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T20:35:31.333Z"
+    },
+    {
       "title": "Acordo histórico, facções e crise nas relações: o que foi notícia na diplomacia brasileira em 2026",
       "url": "https://noticias.r7.com/brasilia/acordo-historico-faccoes-e-crise-nas-relacoes-o-que-foi-noticia-na-diplomacia-brasileira-em-2026-24122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-27T05:00:00.000Z"
-    },
-    {
-      "title": "Advogado é preso em MG por vídeo em que incentiva atentado contra o presidente Lula",
-      "url": "https://noticias.r7.com/brasilia/advogado-e-preso-em-mg-por-video-em-que-estimula-atentado-contra-o-presidente-lula-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T23:54:27.539Z"
     },
     {
       "title": "‘Vamos vencer cada desafio com diálogo’, diz Wellington Dias sobre tratativas com a oposição",
@@ -129,18 +59,53 @@
       "publishedAt": "2026-12-26T22:20:42.779Z"
     },
     {
-      "title": "Lula se torna avô novamente e visita neta na maternidade: ‘Mais uma Lula da Silva’",
-      "url": "https://noticias.r7.com/brasilia/lula-se-torna-avo-novamente-e-visita-neta-na-maternidade-mais-uma-lula-da-silva-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T20:35:31.333Z"
-    },
-    {
       "title": "Fátima Bezerra diz receber Ministério das Mulheres com ‘senso de responsabilidade’",
       "url": "https://noticias.r7.com/brasilia/fatima-bezerra-diz-receber-ministerio-das-mulheres-com-senso-de-responsabilidade-26122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-26T20:40:07.291Z"
+    },
+    {
+      "title": "Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades",
+      "url": "https://noticias.r7.com/brasilia/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T19:24:51.456Z"
+    },
+    {
+      "title": "Balanço Geral DF / 26/12/2026",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/verao-e-afogamentos-bombeiros-fazem-alerta-para-os-riscos-em-rios-lagos-e-praias-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T19:06:36.000Z"
+    },
+    {
+      "title": "Cidade Alerta DF / 26/12/2026",
+      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/moradores-denunciam-descarte-irregular-de-lixo-em-terreno-destinado-a-compostagem-no-df-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T18:41:38.000Z"
+    },
+    {
+      "title": "MPF quer investigar a inclusão de identificação de autismo na CNH",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/mpf-quer-investigar-a-inclusao-de-identificacao-de-autismo-na-cnh-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T20:18:20.197Z"
+    },
+    {
+      "title": "Ministério diz que alta nas denúncias não comprova aumento da violência contra a mulher",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/ministerio-diz-que-alta-nas-denuncias-nao-comprova-aumento-da-violencia-contra-a-mulher-27122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-27T03:41:34.638Z"
+    },
+    {
+      "title": "A brincadeira de Lula durante um ‘sufoco’ no avião presidencial em pane no México",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/a-brincadeira-de-lula-durante-o-sufoco-no-aviao-presidencial-em-pane-no-mexico-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T20:05:15.145Z"
     }
   ]
 }
