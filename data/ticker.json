@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:46:41.634Z",
+  "updatedAt": "2026-12-27T09:56:46.842Z",
   "validityHours": 24,
   "items": [
     {
@@ -80,20 +80,6 @@
       "publishedAt": "2026-12-26T18:46:47.000Z"
     },
     {
-      "title": "Banco Master, fraude no INSS e Lulinha: veja as principais investigações federais de 2026",
-      "url": "https://noticias.r7.com/brasilia/banco-master-fraude-no-inss-e-lulinha-veja-as-principais-investigacoes-federais-de-2026-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T05:00:01.000Z"
-    },
-    {
-      "title": "O escândalo que abalou o INSS: relembre os principais capítulos da fraude bilionária",
-      "url": "https://noticias.r7.com/brasilia/o-escandalo-que-abalou-o-inss-relembre-os-principais-capitulos-da-fraude-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
       "title": "Lula 4: Fátima Bezerra será ministra das Mulheres, e Gilberto Kassab chefiará Cidades",
       "url": "https://noticias.r7.com/brasilia/fatima-bezerra-sera-ministra-das-mulheres-no-lula-4-26122026/",
       "tipo": "noticia",
@@ -115,18 +101,25 @@
       "publishedAt": "2026-12-26T15:54:45.470Z"
     },
     {
-      "title": "Edson Fachin conclui o 1º ano à frente do STF com dificuldade para avançar em sua agenda",
-      "url": "https://noticias.r7.com/brasilia/fachin-chega-ao-fim-do-primeiro-ano-na-presidencia-com-dificuldades-para-avancar-em-sua-agenda-27122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T05:00:01.000Z"
-    },
-    {
       "title": "Fachin dá 5 dias para Mendonça responder a pedido de afastamento da relatoria do Master",
       "url": "https://noticias.r7.com/brasilia/fachin-da-5-dias-para-mendonca-responder-a-pedido-de-afastamento-da-relatoria-do-master-26122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-26T18:17:27.350Z"
+    },
+    {
+      "title": "Acordo histórico, facções e crise nas relações: o que foi notícia na diplomacia brasileira em 2026",
+      "url": "https://noticias.r7.com/brasilia/acordo-historico-faccoes-e-crise-nas-relacoes-o-que-foi-noticia-na-diplomacia-brasileira-em-2026-24122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-27T05:00:00.000Z"
+    },
+    {
+      "title": "Advogado é preso em MG por vídeo em que incentiva atentado contra o presidente Lula",
+      "url": "https://noticias.r7.com/brasilia/advogado-e-preso-em-mg-por-video-em-que-estimula-atentado-contra-o-presidente-lula-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T23:54:27.539Z"
     },
     {
       "title": "‘Vamos vencer cada desafio com diálogo’, diz Wellington Dias sobre tratativas com a oposição",
@@ -141,6 +134,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-26T20:35:31.333Z"
+    },
+    {
+      "title": "Fátima Bezerra diz receber Ministério das Mulheres com ‘senso de responsabilidade’",
+      "url": "https://noticias.r7.com/brasilia/fatima-bezerra-diz-receber-ministerio-das-mulheres-com-senso-de-responsabilidade-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T20:40:07.291Z"
     }
   ]
 }
