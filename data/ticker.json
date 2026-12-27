@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T23:28:09.979Z",
+  "updatedAt": "2026-12-27T02:46:41.634Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Balanço Geral DF / HÁ 7 HORAS",
+      "title": "Balanço Geral DF / 26/12/2026",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/brasilia-tem-programacao-cultural-e-opcoes-de-lazer-para-o-fim-de-semana-26122026/",
       "tipo": "evento",
       "urgente": false,
@@ -43,13 +43,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-26T13:21:43.000Z"
-    },
-    {
-      "title": "Morre, aos 89 anos, tio do deputado distrital Chico Vigilante",
-      "url": "https://www.metropoles.com/distrito-federal/morre-aos-89-anos-tio-do-deputado-distrital-chico-vigilante",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T23:27:00.000Z"
     },
     {
       "title": "Nove pessoas ficarem presas e elevadores da Torre de TV são interditados",
@@ -134,6 +127,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-26T18:17:27.350Z"
+    },
+    {
+      "title": "‘Vamos vencer cada desafio com diálogo’, diz Wellington Dias sobre tratativas com a oposição",
+      "url": "https://noticias.r7.com/brasilia/vamos-vencer-cada-desafio-com-dialogo-diz-wellington-dias-sobre-tratativas-com-a-oposicao-26122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-26T22:20:42.779Z"
     },
     {
       "title": "Lula se torna avô novamente e visita neta na maternidade: ‘Mais uma Lula da Silva’",
