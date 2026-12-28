@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:18:14.701Z",
+  "updatedAt": "2026-12-28T01:30:48.172Z",
   "validityHours": 24,
   "items": [
     {
@@ -8,6 +8,13 @@
       "tipo": "evento",
       "urgente": false,
       "publishedAt": "2026-12-27T14:25:57.421Z"
+    },
+    {
+      "title": "Doze por Oito apresenta o Réveillon 31 do Doze na Arena Elo, com 3 horas de pagode direto, funk, piseiro e mais participações",
+      "url": "https://www.visitebrasilia.com.br/noticias/doze-por-oito-apresenta-o-reveillon-31-do-doze-na-arena-elo-com-3-horas-de-pagode-direto-funk-piseiro-e-mais-participacoes",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-27T22:14:56.000Z"
     },
     {
       "title": "Big techs: o que muda com novos impostos, regulamentação e mais regras de fiscalização",
@@ -24,13 +31,6 @@
       "publishedAt": "2026-12-27T05:00:00.000Z"
     },
     {
-      "title": "Advogado é preso em MG por vídeo em que incentiva atentado contra Lula",
-      "url": "https://noticias.r7.com/brasilia/advogado-e-preso-em-mg-por-video-em-que-estimula-atentado-contra-o-presidente-lula-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T23:54:27.539Z"
-    },
-    {
       "title": "Atleta Letícia Villar e mais cinco brasileiros presos na Rússia voltam ao Brasil",
       "url": "https://noticias.r7.com/brasilia/atleta-leticia-villar-e-mais-cinco-brasileiros-presos-na-russia-voltam-ao-brasil-27122026/",
       "tipo": "noticia",
@@ -38,18 +38,18 @@
       "publishedAt": "2026-12-27T17:44:16.077Z"
     },
     {
-      "title": "Preso por incitar atentado a Lula já fez ameaças a Dilma e foi absolvido",
-      "url": "https://www.metropoles.com/colunas/grande-angular/preso-por-incitar-atentado-a-lula-ja-fez-ameacas-a-dilma-e-foi-absolvido",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-27T21:07:00.000Z"
-    },
-    {
       "title": "Nikolas Ferreira e Jair Renan trocam indiretas nas redes; entenda",
       "url": "https://noticias.r7.com/brasilia/nikolas-e-jair-renan-trocam-indiretas-nas-redes-entenda-27122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-27T19:58:44.876Z"
+      "publishedAt": "2026-12-27T21:18:54.641Z"
+    },
+    {
+      "title": "CBMDF lamenta morte dos dois bombeiros no RJ durante combate a incêndio",
+      "url": "https://www.metropoles.com/distrito-federal/cbmdf-lamenta-morte-dos-dois-bombeiros-no-rj-durante-combate-a-incendio",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T01:27:00.000Z"
     },
     {
       "title": "Entenda o caso de Lelê Villar, atleta brasileira que ficou presa na Rússia",
@@ -57,20 +57,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-27T19:29:30.283Z"
-    },
-    {
-      "title": "‘Vamos vencer cada desafio com diálogo’, diz Wellington Dias sobre tratativas com a oposição",
-      "url": "https://noticias.r7.com/brasilia/vamos-vencer-cada-desafio-com-dialogo-diz-wellington-dias-sobre-tratativas-com-a-oposicao-26122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-26T22:20:42.779Z"
-    },
-    {
-      "title": "Brasil registra temperaturas mais altas do que as do deserto do Saara",
-      "url": "https://noticias.r7.com/cidades/na-vespera-do-natal-brasil-registra-temperaturas-mais-altas-do-que-as-do-deserto-do-saara-27122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-27T00:44:53.913Z"
     },
     {
       "title": "Projeto de lei quer garantir acesso de mulheres a cadastro de condenados por violência",
