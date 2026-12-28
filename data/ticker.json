@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:30:48.172Z",
+  "updatedAt": "2026-12-28T09:30:55.832Z",
   "validityHours": 24,
   "items": [
     {
@@ -10,25 +10,18 @@
       "publishedAt": "2026-12-27T14:25:57.421Z"
     },
     {
+      "title": "Posse de Lula: Justiça rejeita tentativa de barrar festival de R$ 45 milhões",
+      "url": "https://noticias.r7.com/brasilia/justica-rejeita-tentativa-de-barrar-festival-de-r-45-milhoes-na-posse-de-lula-27122026/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-27T21:59:49.827Z"
+    },
+    {
       "title": "Doze por Oito apresenta o Réveillon 31 do Doze na Arena Elo, com 3 horas de pagode direto, funk, piseiro e mais participações",
       "url": "https://www.visitebrasilia.com.br/noticias/doze-por-oito-apresenta-o-reveillon-31-do-doze-na-arena-elo-com-3-horas-de-pagode-direto-funk-piseiro-e-mais-participacoes",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-27T22:14:56.000Z"
-    },
-    {
-      "title": "Big techs: o que muda com novos impostos, regulamentação e mais regras de fiscalização",
-      "url": "https://noticias.r7.com/brasilia/big-techs-o-que-muda-com-novas-regras-de-fiscalizacao-impostos-e-inteligencia-artificial-no-brasil-27122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-27T05:00:01.000Z"
-    },
-    {
-      "title": "Acordo histórico, facções e crise nas relações: o que foi notícia na diplomacia brasileira em 2026",
-      "url": "https://noticias.r7.com/brasilia/acordo-historico-faccoes-e-crise-nas-relacoes-o-que-foi-noticia-na-diplomacia-brasileira-em-2026-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-27T05:00:00.000Z"
     },
     {
       "title": "Atleta Letícia Villar e mais cinco brasileiros presos na Rússia voltam ao Brasil",
@@ -45,11 +38,18 @@
       "publishedAt": "2026-12-27T21:18:54.641Z"
     },
     {
-      "title": "CBMDF lamenta morte dos dois bombeiros no RJ durante combate a incêndio",
-      "url": "https://www.metropoles.com/distrito-federal/cbmdf-lamenta-morte-dos-dois-bombeiros-no-rj-durante-combate-a-incendio",
+      "title": "Do Marco Civil à Lei da Dosimetria: confira os principais julgamentos do STF em 2026",
+      "url": "https://noticias.r7.com/brasilia/do-marco-civil-a-lei-da-dosimetria-confira-os-principais-julgamentos-do-stf-em-2026-28122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-28T01:27:00.000Z"
+      "publishedAt": "2026-12-28T05:00:01.000Z"
+    },
+    {
+      "title": "Retrospectiva: caso Banco Master gera disputas no STF e expõe racha entre ministros",
+      "url": "https://noticias.r7.com/brasilia/retrospectiva-caso-banco-master-gera-disputas-no-stf-e-expoe-racha-entre-ministros-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T05:00:01.000Z"
     },
     {
       "title": "Entenda o caso de Lelê Villar, atleta brasileira que ficou presa na Rússia",
@@ -66,11 +66,11 @@
       "publishedAt": "2026-12-27T18:00:00.000Z"
     },
     {
-      "title": "Ministério diz que alta nas denúncias não comprova aumento da violência contra a mulher",
-      "url": "https://noticias.r7.com/prisma/r7-planalto/ministerio-diz-que-alta-nas-denuncias-nao-comprova-aumento-da-violencia-contra-a-mulher-27122026/",
+      "title": "Lula 3 titulou mais da metade dos territórios de quilombolas de toda a série histórica",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/lula-3-titulou-mais-da-metade-dos-territorios-de-quilombolas-de-toda-a-serie-historica-28122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-27T03:41:34.638Z"
+      "publishedAt": "2026-12-28T05:00:00.000Z"
     }
   ]
 }
