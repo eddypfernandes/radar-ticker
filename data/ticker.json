@@ -1,20 +1,139 @@
 {
-  "updatedAt": "2026-12-28T09:30:55.832Z",
+  "updatedAt": "2026-12-28T20:17:19.599Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Justiça manda EBC esclarecer transmissão do show de Roger Waters",
-      "url": "https://noticias.r7.com/brasilia/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula-27122026/",
+      "title": "Sucesso de público, exposição de Es Devlin amplia horário de visitação no Teatro Nacional",
+      "url": "https://www.visitebrasilia.com.br/noticias/sucesso-de-publico-exposicao-de-es-devlin-amplia-horario-de-visitacao-no-teatro-nacional",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-27T14:25:57.421Z"
+      "publishedAt": "2026-12-28T18:24:43.000Z"
     },
     {
-      "title": "Posse de Lula: Justiça rejeita tentativa de barrar festival de R$ 45 milhões",
-      "url": "https://noticias.r7.com/brasilia/justica-rejeita-tentativa-de-barrar-festival-de-r-45-milhoes-na-posse-de-lula-27122026/",
+      "title": "Hop Capital Beer encerra 2026 com programação especial: Noite do Coração Beer e Hop New Year",
+      "url": "https://www.visitebrasilia.com.br/noticias/hop-capital-beer-encerra-2026-com-programacao-especial-noite-do-coracao-beer-e-hop-new-year",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-27T21:59:49.827Z"
+      "publishedAt": "2026-12-28T17:20:26.000Z"
+    },
+    {
+      "title": "Bala perdida atravessa telhado e cai perto de morador que dormia em Santa Maria (DF)",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/bala-perdida-atravessa-telhado-e-cai-perto-de-morador-que-dormia-em-santa-maria-df-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T14:29:21.000Z"
+    },
+    {
+      "title": "MPF é contra suspender regra que reduz fatia da arrecadação para prêmios das loterias",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/mpf-e-contra-suspender-regra-que-reduz-fatia-da-arrecadacao-para-premios-das-loterias-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T14:17:25.000Z"
+    },
+    {
+      "title": "Compras, viagens e reencontros marcam os preparativos para o Réveillon no DF",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/compras-viagens-e-reencontros-marcam-os-preparativos-para-o-reveillon-no-df-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T14:11:24.000Z"
+    },
+    {
+      "title": "Eleito presidente do TCDF, Renato Rainha quer priorizar fiscalização da saúde",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/eleito-presidente-do-tcdf-renato-rainha-quer-priorizar-fiscalizacao-da-saude-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T14:00:51.000Z"
+    },
+    {
+      "title": "Troca de presentes de Natal: veja quando a loja é obrigada a aceitar",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/troca-de-presentes-de-natal-veja-quando-a-loja-e-obrigada-a-aceitar-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T13:56:08.000Z"
+    },
+    {
+      "title": "Vem aí o Festival Eixo Multicultural",
+      "url": "https://www.visitebrasilia.com.br/noticias/vem-ai-o-festival-eixo-multicultural",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-28T19:43:53.000Z"
+    },
+    {
+      "title": "Réveillon no Lago reúne música, open bar premium e experiências à beira do Lago Paranoá na chegada de 2027",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-no-lago-reune-musica-open-bar-premium-e-experiencias-a-beira-do-lago-paranoa-na-chegada-de-2027",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T20:06:18.000Z"
+    },
+    {
+      "title": "Sertões Petrobras lança \"Travessia (no ritmo do coração do Brasil)\", filme da edição 2026",
+      "url": "https://www.visitebrasilia.com.br/noticias/sertoes-petrobras-lanca-travessia-no-ritmo-do-coracao-do-brasil-filme-da-edicao-2026",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T17:36:17.000Z"
+    },
+    {
+      "title": "Lobo-guará morre de raiva após ser resgatado nas imediações da Papuda, em Brasília",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/lobo-guara-morre-de-raiva-apos-ser-resgatado-nas-imediacoes-da-papuda-em-brasilia-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T13:38:07.000Z"
+    },
+    {
+      "title": "Calor no DF: veja como se hidratar e proteger a pele no verão",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/calor-no-df-veja-como-se-hidratar-e-proteger-a-pele-no-verao-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T13:29:32.000Z"
+    },
+    {
+      "title": "Crescimento do mercado de bem-estar no Brasil impulsiona economia",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/crescimento-do-mercado-de-bem-estar-no-brasil-impulsiona-economia-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T13:21:38.000Z"
+    },
+    {
+      "title": "Motociclista é preso após atropelar criança de 2 anos em Novo Gama (GO)",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/motociclista-e-preso-apos-atropelar-crianca-de-2-anos-em-novo-gama-go-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T13:11:51.000Z"
+    },
+    {
+      "title": "Moradores da Ponte Alta Norte, no Gama (DF), relatam apagões e cobram melhorias na rede elétrica",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/moradores-da-ponte-alta-norte-no-gama-df-relatam-apagoes-e-cobram-melhorias-na-rede-eletrica-28122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T12:51:16.000Z"
+    },
+    {
+      "title": "Réveillon 2027 em Brasília terá shows gratuitos de Léo Santana, Gabriela Rocha e Ju Marques na Esplanada dos Ministérios",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-2027-em-brasilia-tera-shows-gratuitos-de-leo-santana-gabriela-rocha-e-ju-marques-na-esplanada-dos-ministerios",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T16:43:32.000Z"
+    },
+    {
+      "title": "Calor intenso em Brasília: médicos alertam para riscos à saúde e reforçam cuidados",
+      "url": "https://www.visitebrasilia.com.br/noticias/calor-intenso-em-brasilia-medicos-alertam-para-riscos-a-saude-e-reforcam-cuidados",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T16:42:58.000Z"
+    },
+    {
+      "title": "L'Occitane au Brésil inaugura loja com conceito Borogodó no Boulevard Shopping",
+      "url": "https://www.visitebrasilia.com.br/noticias/l-occitane-au-bresil-inaugura-loja-com-conceito-borogodo-no-boulevard-shopping",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T16:01:59.000Z"
+    },
+    {
+      "title": "Réveillon na Chapada dos Veadeiros: Baile da Virada celebra a chegada de 2027 com três noites de música e gastronomia",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-na-chapada-dos-veadeiros-baile-da-virada-celebra-a-chegada-de-2027-com-tres-noites-de-musica-e-gastronomia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-28T15:55:30.000Z"
     },
     {
       "title": "Doze por Oito apresenta o Réveillon 31 do Doze na Arena Elo, com 3 horas de pagode direto, funk, piseiro e mais participações",
@@ -22,55 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-27T22:14:56.000Z"
-    },
-    {
-      "title": "Atleta Letícia Villar e mais cinco brasileiros presos na Rússia voltam ao Brasil",
-      "url": "https://noticias.r7.com/brasilia/atleta-leticia-villar-e-mais-cinco-brasileiros-presos-na-russia-voltam-ao-brasil-27122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-27T17:44:16.077Z"
-    },
-    {
-      "title": "Nikolas Ferreira e Jair Renan trocam indiretas nas redes; entenda",
-      "url": "https://noticias.r7.com/brasilia/nikolas-e-jair-renan-trocam-indiretas-nas-redes-entenda-27122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-27T21:18:54.641Z"
-    },
-    {
-      "title": "Do Marco Civil à Lei da Dosimetria: confira os principais julgamentos do STF em 2026",
-      "url": "https://noticias.r7.com/brasilia/do-marco-civil-a-lei-da-dosimetria-confira-os-principais-julgamentos-do-stf-em-2026-28122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-28T05:00:01.000Z"
-    },
-    {
-      "title": "Retrospectiva: caso Banco Master gera disputas no STF e expõe racha entre ministros",
-      "url": "https://noticias.r7.com/brasilia/retrospectiva-caso-banco-master-gera-disputas-no-stf-e-expoe-racha-entre-ministros-28122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-28T05:00:01.000Z"
-    },
-    {
-      "title": "Entenda o caso de Lelê Villar, atleta brasileira que ficou presa na Rússia",
-      "url": "https://noticias.r7.com/brasilia/entenda-o-caso-de-lele-villar-atleta-brasileira-que-ficou-presa-na-russia-27122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-27T19:29:30.283Z"
-    },
-    {
-      "title": "Projeto de lei quer garantir acesso de mulheres a cadastro de condenados por violência",
-      "url": "https://noticias.r7.com/prisma/r7-planalto/projeto-de-lei-quer-garantir-acesso-de-mulheres-a-cadastro-de-condenados-por-violencia-24122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-27T18:00:00.000Z"
-    },
-    {
-      "title": "Lula 3 titulou mais da metade dos territórios de quilombolas de toda a série histórica",
-      "url": "https://noticias.r7.com/prisma/r7-planalto/lula-3-titulou-mais-da-metade-dos-territorios-de-quilombolas-de-toda-a-serie-historica-28122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-28T05:00:00.000Z"
     }
   ]
 }
