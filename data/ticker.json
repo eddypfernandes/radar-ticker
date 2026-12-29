@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-29T11:30:18.424Z",
+  "updatedAt": "2026-12-29T19:03:17.996Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "CAIXA Cultural Brasília promove palestra on-line sobre os bastidores da exposição de Frans Krajcberg",
+      "url": "https://www.visitebrasilia.com.br/noticias/caixa-cultural-brasilia-promove-palestra-on-line-sobre-os-bastidores-da-exposicao-de-frans-krajcberg",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-29T16:05:11.000Z"
+    },
     {
       "title": "Festival Eixo Multicultural ocupa o Setor Comercial Sul com mais de 12 horas de programação gratuita",
       "url": "https://www.visitebrasilia.com.br/noticias/festival-eixo-multicultural-ocupa-o-setor-comercial-sul-com-mais-de-12-horas-de-programacao-gratuita",
@@ -10,53 +17,60 @@
       "publishedAt": "2026-12-28T19:43:53.000Z"
     },
     {
-      "title": "Sucesso de público, exposição de Es Devlin amplia horário de visitação no Teatro Nacional",
-      "url": "https://www.visitebrasilia.com.br/noticias/sucesso-de-publico-exposicao-de-es-devlin-amplia-horario-de-visitacao-no-teatro-nacional",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-28T18:24:43.000Z"
-    },
-    {
-      "title": "Hop Capital Beer encerra 2026 com programação especial: Noite do Coração Beer e Hop New Year",
-      "url": "https://www.visitebrasilia.com.br/noticias/hop-capital-beer-encerra-2026-com-programacao-especial-noite-do-coracao-beer-e-hop-new-year",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-28T17:20:26.000Z"
-    },
-    {
-      "title": "Bala perdida atravessa telhado e cai perto de morador que dormia em Santa Maria (DF)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/bala-perdida-atravessa-telhado-e-cai-perto-de-morador-que-dormia-em-santa-maria-df-28122026/",
+      "title": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
+      "url": "https://noticias.r7.com/brasilia/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-28T14:29:21.000Z"
+      "publishedAt": "2026-12-29T17:32:53.886Z"
     },
     {
-      "title": "MPF é contra suspender regra que reduz fatia da arrecadação para prêmios das loterias",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/mpf-e-contra-suspender-regra-que-reduz-fatia-da-arrecadacao-para-premios-das-loterias-28122026/",
+      "title": "Mato alto encobre túmulos no cemitério Campo da Esperança, na Asa Sul (DF)",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/mato-alto-encobre-tumulos-no-cemiterio-campo-da-esperanca-na-asa-sul-df-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-28T14:17:25.000Z"
+      "publishedAt": "2026-12-29T14:54:13.000Z"
     },
     {
-      "title": "Compras, viagens e reencontros marcam os preparativos para o Réveillon no DF",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/compras-viagens-e-reencontros-marcam-os-preparativos-para-o-reveillon-no-df-28122026/",
+      "title": "Esplanada dos Ministérios será interditada das 23h do dia 30 até 6 de janeiro",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/esplanada-dos-ministerios-sera-interditada-das-23h-do-dia-30-ate-6-de-janeiro-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-28T14:11:24.000Z"
+      "publishedAt": "2026-12-29T14:48:29.000Z"
     },
     {
-      "title": "Eleito presidente do TCDF, Renato Rainha quer priorizar fiscalização da saúde",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/eleito-presidente-do-tcdf-renato-rainha-quer-priorizar-fiscalizacao-da-saude-28122026/",
+      "title": "DF reduz viagens de ônibus durante adaptação à escala 5x2",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/df-reduz-viagens-de-onibus-durante-adaptacao-a-escala-5x2-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-28T14:00:51.000Z"
+      "publishedAt": "2026-12-29T14:38:28.000Z"
     },
     {
-      "title": "Troca de presentes de Natal: veja quando a loja é obrigada a aceitar",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/troca-de-presentes-de-natal-veja-quando-a-loja-e-obrigada-a-aceitar-28122026/",
+      "title": "DF segue sob aviso de onda de calor até 31 de dezembro",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/df-segue-sob-aviso-de-onda-de-calor-ate-31-de-dezembro-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-28T13:56:08.000Z"
+      "publishedAt": "2026-12-29T14:32:37.000Z"
+    },
+    {
+      "title": "Réveillon na Chapada dos Veadeiros tem retiro de ioga, ceia à beira do rio e música ao pôr do sol",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-na-chapada-dos-veadeiros-tem-retiro-de-ioga-ceia-a-beira-do-rio-e-musica-ao-por-do-sol",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-29T15:16:07.000Z"
+    },
+    {
+      "title": "Entre palcos e encontros, Teatro Brasília Shopping movimenta a cena cultural de Brasília em 2026",
+      "url": "https://www.visitebrasilia.com.br/noticias/entre-palcos-e-encontros-teatro-brasilia-shopping-movimenta-a-cena-cultural-de-brasilia-em-2026",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-29T15:13:50.000Z"
+    },
+    {
+      "title": "Calor extremo: como bares e restaurantes podem se preparar e aproveitar novas oportunidades",
+      "url": "https://www.visitebrasilia.com.br/noticias/calor-extremo-como-bares-e-restaurantes-podem-se-preparar-e-aproveitar-novas-oportunidades",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-29T14:32:09.000Z"
     },
     {
       "title": "Radionovela do Hierofante Cia. de Teatro lança quarto episódio no Spotify",
@@ -71,41 +85,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-29T11:07:45.000Z"
-    },
-    {
-      "title": "Lobo-guará morre de raiva após ser resgatado nas imediações da Papuda, em Brasília",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/lobo-guara-morre-de-raiva-apos-ser-resgatado-nas-imediacoes-da-papuda-em-brasilia-28122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-28T13:38:07.000Z"
-    },
-    {
-      "title": "Calor no DF: veja como se hidratar e proteger a pele no verão",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/calor-no-df-veja-como-se-hidratar-e-proteger-a-pele-no-verao-28122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-28T13:29:32.000Z"
-    },
-    {
-      "title": "Crescimento do mercado de bem-estar no Brasil impulsiona economia",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/crescimento-do-mercado-de-bem-estar-no-brasil-impulsiona-economia-28122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-28T13:21:38.000Z"
-    },
-    {
-      "title": "Motociclista é preso após atropelar criança de 2 anos em Novo Gama (GO)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/motociclista-e-preso-apos-atropelar-crianca-de-2-anos-em-novo-gama-go-28122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-28T13:11:51.000Z"
-    },
-    {
-      "title": "Moradores da Ponte Alta Norte, no Gama (DF), relatam apagões e cobram melhorias na rede elétrica",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/moradores-da-ponte-alta-norte-no-gama-df-relatam-apagoes-e-cobram-melhorias-na-rede-eletrica-28122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-28T12:51:16.000Z"
     },
     {
       "title": "Corrida da Virada Brasília celebra a chegada de um novo ano com esporte, saúde e diversão",
@@ -136,11 +115,32 @@
       "publishedAt": "2026-12-28T20:06:18.000Z"
     },
     {
-      "title": "Sertões Petrobras lança \"Travessia (no ritmo do coração do Brasil)\", filme da edição 2026",
-      "url": "https://www.visitebrasilia.com.br/noticias/sertoes-petrobras-lanca-travessia-no-ritmo-do-coracao-do-brasil-filme-da-edicao-2026",
+      "title": "Camilo Santana anuncia número 2 e chefe de gabinete da Casa Civil de Lula",
+      "url": "https://noticias.r7.com/brasilia/camilo-santana-anuncia-numero-2-e-chefe-de-gabinete-da-casa-civil-de-lula-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-28T17:36:17.000Z"
+      "publishedAt": "2026-12-29T17:35:19.338Z"
+    },
+    {
+      "title": "Ministério reforça combate em áreas que levam fumaça a Santarém",
+      "url": "https://noticias.r7.com/brasilia/ministerio-reforca-combate-em-areas-que-levam-fumaca-a-santarem-29122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-29T16:57:41.259Z"
+    },
+    {
+      "title": "Alcolumbre autoriza aumento e auxílio-moradia de senadores deve chegar a R$ 10,4 mil",
+      "url": "https://noticias.r7.com/brasilia/alcolumbre-autoriza-aumento-e-auxilio-moradia-de-senadores-deve-chegar-a-r-104-mil-29122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-29T16:50:29.896Z"
+    },
+    {
+      "title": "Anvisa determina recolhimento de lote de água mineral",
+      "url": "https://noticias.r7.com/brasilia/anvisa-determina-recolhimento-de-lote-de-agua-mineral-29122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-29T16:06:54.100Z"
     }
   ]
 }
