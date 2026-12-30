@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2026-12-30T00:56:35.004Z",
+  "updatedAt": "2026-12-30T07:45:09.526Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "Réveillon 2027: confira a programação de festas e eventos em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-2027-confira-a-programacao-de-festas-e-eventos-em-brasilia",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-30T00:13:22.000Z"
+    },
+    {
+      "title": "Réveillon 2027 em Brasília: confira a programação completa de shows gratuitos na Esplanada dos Ministérios",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-2027-em-brasilia-confira-a-programacao-completa-de-shows-gratuitos-na-esplanada-dos-ministerios",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-29T21:33:46.000Z"
+    },
+    {
+      "title": "CAIXA Cultural Brasília promove palestra on-line sobre os bastidores da exposição de Frans Krajcberg",
+      "url": "https://www.visitebrasilia.com.br/noticias/caixa-cultural-brasilia-promove-palestra-on-line-sobre-os-bastidores-da-exposicao-de-frans-krajcberg",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-29T16:05:11.000Z"
+    },
+    {
+      "title": "EBC diz que não organiza shows da posse de Lula e ainda avalia transmissão do evento",
+      "url": "https://noticias.r7.com/brasilia/ebc-diz-que-nao-organiza-shows-da-posse-de-lula-e-ainda-avalia-transmissao-do-evento-30122026/",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-30T00:03:00.722Z"
+    },
     {
       "title": "Calor aumenta venda de ventiladores e aparelhos de ar-condicionado no DF",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/calor-aumenta-venda-de-ventiladores-e-aparelhos-de-ar-condicionado-no-df-29122026/",
@@ -31,6 +59,20 @@
       "publishedAt": "2026-12-29T13:33:13.000Z"
     },
     {
+      "title": "Réveillon do Iate Clube de Brasília entra na contagem regressiva para a chegada de 2027",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-do-iate-clube-de-brasilia-entra-na-contagem-regressiva-para-a-chegada-de-2027",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-29T22:52:35.000Z"
+    },
+    {
+      "title": "Vinho de Brasília é eleito o melhor Syrah do Brasil pelo Guia Descorchados 2027",
+      "url": "https://www.visitebrasilia.com.br/noticias/vinho-de-brasilia-e-eleito-o-melhor-syrah-do-brasil-pelo-guia-descorchados-2027",
+      "tipo": "dica",
+      "urgente": false,
+      "publishedAt": "2026-12-29T22:47:47.000Z"
+    },
+    {
       "title": "Esplanada recebe estrutura para shows do Réveillon e da posse presidencial",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/esplanada-recebe-estrutura-para-shows-do-reveillon-e-da-posse-presidencial-29122026/",
       "tipo": "noticia",
@@ -52,95 +94,53 @@
       "publishedAt": "2026-12-29T14:48:29.000Z"
     },
     {
-      "title": "Na ONU, Brasil chama de ‘ficção’ justificativa dos EUA para ataque militar a Cuba",
-      "url": "https://noticias.r7.com/brasilia/na-onu-brasil-chama-de-ficcao-justificativa-dos-eua-para-ataque-militar-a-cuba-29122026/",
+      "title": "Férias e fim de ano: Geléia aposta em hambúrgueres especiais para reunir amigos e família",
+      "url": "https://www.visitebrasilia.com.br/noticias/ferias-e-fim-de-ano-geleia-aposta-em-hamburgueres-especiais-para-reunir-amigos-e-familia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T17:53:59.156Z"
+      "publishedAt": "2026-12-29T20:51:55.000Z"
     },
     {
-      "title": "Brasil pede acionamento da Lei de Reciprocidade contra União Europeia",
-      "url": "https://noticias.r7.com/brasilia/brasil-pede-acionamento-da-lei-de-reciprocidade-contra-uniao-europeia-29122026/",
+      "title": "Do Réveillon ao after da posse: Birosca e Ām.bar anunciam maratona de festas para celebrar 2027",
+      "url": "https://www.visitebrasilia.com.br/noticias/do-reveillon-ao-after-da-posse-birosca-e-am-bar-anunciam-maratona-de-festas-para-celebrar-a-chegada-de-2027",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T20:27:29.654Z"
+      "publishedAt": "2026-12-29T20:50:52.000Z"
     },
     {
-      "title": "Vorcaro passa por exames para investigar possível câncer no intestino",
-      "url": "https://noticias.r7.com/brasilia/vorcaro-passa-por-exames-para-investigar-possivel-cancer-no-intestino-29122026/",
+      "title": "Cápsula Bar e Alma Azul Academy promovem Réveillon com remada em canoa havaiana no Lago Paranoá",
+      "url": "https://www.visitebrasilia.com.br/noticias/capsula-bar-e-alma-azul-academy-promovem-reveillon-com-remada-em-canoa-havaiana-no-lago-paranoa",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T21:02:19.440Z"
+      "publishedAt": "2026-12-29T20:47:58.000Z"
     },
     {
-      "title": "Preso há 300 dias: entenda por que Vorcaro continua na prisão sem ter sido condenado",
-      "url": "https://noticias.r7.com/brasilia/preso-ha-300-dias-entenda-por-que-vorcaro-continua-na-prisao-sem-ter-sido-condenado-29122026/",
+      "title": "Réveillon na Chapada dos Veadeiros tem retiro de ioga, ceia à beira do rio e música ao pôr do sol",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-na-chapada-dos-veadeiros-tem-retiro-de-ioga-ceia-a-beira-do-rio-e-musica-ao-por-do-sol",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T21:58:04.837Z"
+      "publishedAt": "2026-12-29T15:16:07.000Z"
     },
     {
-      "title": "Lula indica Rossano Maranhão para assumir presidência do Banco do Brasil",
-      "url": "https://noticias.r7.com/brasilia/lula-indica-rossano-maranhao-para-assumir-presidencia-do-banco-do-brasil-29122026/",
+      "title": "Entre palcos e encontros, Teatro Brasília Shopping movimenta a cena cultural de Brasília em 2026",
+      "url": "https://www.visitebrasilia.com.br/noticias/entre-palcos-e-encontros-teatro-brasilia-shopping-movimenta-a-cena-cultural-de-brasilia-em-2026",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T19:16:57.261Z"
+      "publishedAt": "2026-12-29T15:13:50.000Z"
     },
     {
-      "title": "Camilo Santana anuncia número 2 e chefe de gabinete da Casa Civil",
-      "url": "https://noticias.r7.com/brasilia/camilo-santana-anuncia-numero-2-e-chefe-de-gabinete-da-casa-civil-de-lula-29122026/",
+      "title": "Calor extremo: como bares e restaurantes podem se preparar e aproveitar novas oportunidades",
+      "url": "https://www.visitebrasilia.com.br/noticias/calor-extremo-como-bares-e-restaurantes-podem-se-preparar-e-aproveitar-novas-oportunidades",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T17:35:19.338Z"
+      "publishedAt": "2026-12-29T14:32:09.000Z"
     },
     {
-      "title": "Alcolumbre autoriza aumento, e auxílio-moradia de senadores deve chegar a R$ 10,4 mil",
-      "url": "https://noticias.r7.com/brasilia/alcolumbre-autoriza-aumento-e-auxilio-moradia-de-senadores-deve-chegar-a-r-104-mil-29122026/",
+      "title": "Radionovela do Hierofante Cia. de Teatro lança quarto episódio no Spotify",
+      "url": "https://www.visitebrasilia.com.br/noticias/radionovela-do-hierofante-cia-de-teatro-lanca-quarto-episodio-no-spotify",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T16:50:29.896Z"
-    },
-    {
-      "title": "Lula liga para presidente de Cuba e expressa solidariedade por ataque dos EUA",
-      "url": "https://noticias.r7.com/brasilia/lula-liga-para-presidente-de-cuba-e-expressa-solidariedade-por-ataque-dos-eua-29122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T00:07:18.604Z"
-    },
-    {
-      "title": "Bráulio Borges recusa convite para integrar equipe de Trabuco na Fazenda",
-      "url": "https://noticias.r7.com/brasilia/braulio-borges-recusa-convite-para-integrar-equipe-do-ministerio-da-fazenda-29122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-29T23:46:48.759Z"
-    },
-    {
-      "title": "Deputados brasileiros enviam carta ao Congresso dos EUA contra ataque a Cuba",
-      "url": "https://noticias.r7.com/brasilia/deputados-brasileiros-enviam-carta-ao-congresso-dos-eua-contra-ataque-a-cuba-29122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-29T23:34:08.823Z"
-    },
-    {
-      "title": "Presidência do BB: indicado de Lula ainda passará por avaliações antes de tomar posse",
-      "url": "https://noticias.r7.com/brasilia/presidencia-do-bb-indicado-de-lula-ainda-passara-por-avaliacoes-antes-de-tomar-posse-29122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-29T22:31:59.621Z"
-    },
-    {
-      "title": "Cidade Alerta DF / 29/12/2026",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/mae-pede-ajuda-para-recuperar-manta-do-filho-furtada-de-carro-em-ceilandia-df-29122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-29T13:42:39.000Z"
-    },
-    {
-      "title": "Balanço Geral DF / 29/12/2026",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/pm-descarta-suspeita-de-bomba-apos-encontrar-mochila-na-esplanada-dos-ministerios-29122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-29T13:14:58.000Z"
+      "publishedAt": "2026-12-29T11:10:10.000Z"
     }
   ]
 }
