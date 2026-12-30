@@ -1,21 +1,7 @@
 {
-  "updatedAt": "2026-12-30T07:45:09.526Z",
+  "updatedAt": "2026-12-30T15:53:58.970Z",
   "validityHours": 24,
   "items": [
-    {
-      "title": "Réveillon 2027: confira a programação de festas e eventos em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-2027-confira-a-programacao-de-festas-e-eventos-em-brasilia",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-30T00:13:22.000Z"
-    },
-    {
-      "title": "Réveillon 2027 em Brasília: confira a programação completa de shows gratuitos na Esplanada dos Ministérios",
-      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-2027-em-brasilia-confira-a-programacao-completa-de-shows-gratuitos-na-esplanada-dos-ministerios",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-29T21:33:46.000Z"
-    },
     {
       "title": "CAIXA Cultural Brasília promove palestra on-line sobre os bastidores da exposição de Frans Krajcberg",
       "url": "https://www.visitebrasilia.com.br/noticias/caixa-cultural-brasilia-promove-palestra-on-line-sobre-os-bastidores-da-exposicao-de-frans-krajcberg",
@@ -24,74 +10,39 @@
       "publishedAt": "2026-12-29T16:05:11.000Z"
     },
     {
-      "title": "EBC diz que não organiza shows da posse de Lula e ainda avalia transmissão do evento",
-      "url": "https://noticias.r7.com/brasilia/ebc-diz-que-nao-organiza-shows-da-posse-de-lula-e-ainda-avalia-transmissao-do-evento-30122026/",
+      "title": "Exposição ao sol exige cuidados para evitar complicações; veja dicas",
+      "url": "https://noticias.r7.com/brasilia/exposicao-ao-sol-exige-cuidados-para-evitar-complicacoes-veja-dicas-30122026/",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-30T00:03:00.722Z"
+      "publishedAt": "2026-12-30T12:56:21.449Z"
     },
     {
-      "title": "Calor aumenta venda de ventiladores e aparelhos de ar-condicionado no DF",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/calor-aumenta-venda-de-ventiladores-e-aparelhos-de-ar-condicionado-no-df-29122026/",
+      "title": "Férias escolares no DF têm oficinas gratuitas, trilhas e passeios para crianças",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/ferias-escolares-no-df-tem-oficinas-gratuitas-trilhas-e-passeios-para-criancas-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T12:56:10.000Z"
+      "publishedAt": "2026-12-30T15:04:04.000Z"
     },
     {
-      "title": "DF segue sob aviso de onda de calor até 31 de dezembro",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/df-segue-sob-aviso-de-onda-de-calor-ate-31-de-dezembro-29122026/",
+      "title": "Detran-DF reajusta taxas de serviços a partir de 15 de janeiro",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/detran-df-reajusta-taxas-de-servicos-a-partir-de-15-de-janeiro-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T14:32:37.000Z"
+      "publishedAt": "2026-12-30T14:43:16.000Z"
     },
     {
-      "title": "DF reduz viagens de ônibus durante adaptação à escala 5x2",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/df-reduz-viagens-de-onibus-durante-adaptacao-a-escala-5x2-29122026/",
+      "title": "Anvisa proíbe venda e consumo de lote de água mineral Indaiá após detectar bactéria",
+      "url": "https://noticias.r7.com/brasilia/df-record/video/anvisa-proibe-venda-e-consumo-de-lote-de-agua-mineral-indaia-apos-detectar-bacteria-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T14:38:28.000Z"
+      "publishedAt": "2026-12-30T14:39:35.000Z"
     },
     {
-      "title": "Pix ajuda a identificar casal suspeito de furtar celular de R$ 6.000 na Asa Norte",
-      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/pix-ajuda-a-identificar-casal-suspeito-de-furtar-celular-de-r-6-mil-na-asa-norte-df-29122026/",
+      "title": "Bailarina de 17 anos do Entorno de Brasília é selecionada para se apresentar no palco da Disney em janeiro",
+      "url": "https://www.visitebrasilia.com.br/noticias/bailarina-de-17-anos-do-entorno-de-brasilia-e-selecionada-para-se-apresentar-no-palco-da-disney-em-janeiro",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T13:33:13.000Z"
-    },
-    {
-      "title": "Réveillon do Iate Clube de Brasília entra na contagem regressiva para a chegada de 2027",
-      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-do-iate-clube-de-brasilia-entra-na-contagem-regressiva-para-a-chegada-de-2027",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-29T22:52:35.000Z"
-    },
-    {
-      "title": "Vinho de Brasília é eleito o melhor Syrah do Brasil pelo Guia Descorchados 2027",
-      "url": "https://www.visitebrasilia.com.br/noticias/vinho-de-brasilia-e-eleito-o-melhor-syrah-do-brasil-pelo-guia-descorchados-2027",
-      "tipo": "dica",
-      "urgente": false,
-      "publishedAt": "2026-12-29T22:47:47.000Z"
-    },
-    {
-      "title": "Esplanada recebe estrutura para shows do Réveillon e da posse presidencial",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/esplanada-recebe-estrutura-para-shows-do-reveillon-e-da-posse-presidencial-29122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-29T12:22:55.000Z"
-    },
-    {
-      "title": "Mato alto encobre túmulos no cemitério Campo da Esperança, na Asa Sul (DF)",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/mato-alto-encobre-tumulos-no-cemiterio-campo-da-esperanca-na-asa-sul-df-29122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-29T14:54:13.000Z"
-    },
-    {
-      "title": "Esplanada dos Ministérios será interditada das 23h do dia 30 até 6 de janeiro",
-      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/esplanada-dos-ministerios-sera-interditada-das-23h-do-dia-30-ate-6-de-janeiro-29122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-29T14:48:29.000Z"
+      "publishedAt": "2026-12-30T11:51:32.000Z"
     },
     {
       "title": "Férias e fim de ano: Geléia aposta em hambúrgueres especiais para reunir amigos e família",
@@ -101,46 +52,95 @@
       "publishedAt": "2026-12-29T20:51:55.000Z"
     },
     {
-      "title": "Do Réveillon ao after da posse: Birosca e Ām.bar anunciam maratona de festas para celebrar 2027",
-      "url": "https://www.visitebrasilia.com.br/noticias/do-reveillon-ao-after-da-posse-birosca-e-am-bar-anunciam-maratona-de-festas-para-celebrar-a-chegada-de-2027",
+      "title": "Na ONU, Brasil chama de ‘ficção’ justificativa dos EUA para ataque militar a Cuba",
+      "url": "https://noticias.r7.com/brasilia/na-onu-brasil-chama-de-ficcao-justificativa-dos-eua-para-ataque-militar-a-cuba-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T20:50:52.000Z"
+      "publishedAt": "2026-12-29T17:53:59.156Z"
     },
     {
-      "title": "Cápsula Bar e Alma Azul Academy promovem Réveillon com remada em canoa havaiana no Lago Paranoá",
-      "url": "https://www.visitebrasilia.com.br/noticias/capsula-bar-e-alma-azul-academy-promovem-reveillon-com-remada-em-canoa-havaiana-no-lago-paranoa",
+      "title": "Conheça o trabalho desenvolvido no Centro de Medicina dos Idosos",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/conheca-o-trabalho-desenvolvido-no-centro-de-medicina-dos-idosos-15371677.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T20:47:58.000Z"
+      "publishedAt": "2026-12-30T11:42:15.000Z"
     },
     {
-      "title": "Réveillon na Chapada dos Veadeiros tem retiro de ioga, ceia à beira do rio e música ao pôr do sol",
-      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-na-chapada-dos-veadeiros-tem-retiro-de-ioga-ceia-a-beira-do-rio-e-musica-ao-por-do-sol",
+      "title": "Brasil pede acionamento da Lei de Reciprocidade contra União Europeia",
+      "url": "https://noticias.r7.com/brasilia/brasil-pede-acionamento-da-lei-de-reciprocidade-contra-uniao-europeia-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T15:16:07.000Z"
+      "publishedAt": "2026-12-29T20:27:29.654Z"
     },
     {
-      "title": "Entre palcos e encontros, Teatro Brasília Shopping movimenta a cena cultural de Brasília em 2026",
-      "url": "https://www.visitebrasilia.com.br/noticias/entre-palcos-e-encontros-teatro-brasilia-shopping-movimenta-a-cena-cultural-de-brasilia-em-2026",
+      "title": "Vorcaro passa por exames para investigar possível câncer no intestino",
+      "url": "https://noticias.r7.com/brasilia/vorcaro-passa-por-exames-para-investigar-possivel-cancer-no-intestino-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T15:13:50.000Z"
+      "publishedAt": "2026-12-29T21:02:19.440Z"
     },
     {
-      "title": "Calor extremo: como bares e restaurantes podem se preparar e aproveitar novas oportunidades",
-      "url": "https://www.visitebrasilia.com.br/noticias/calor-extremo-como-bares-e-restaurantes-podem-se-preparar-e-aproveitar-novas-oportunidades",
+      "title": "Preso há 300 dias: entenda por que Vorcaro continua na prisão sem ter sido condenado",
+      "url": "https://noticias.r7.com/brasilia/preso-ha-300-dias-entenda-por-que-vorcaro-continua-na-prisao-sem-ter-sido-condenado-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T14:32:09.000Z"
+      "publishedAt": "2026-12-29T21:58:04.837Z"
     },
     {
-      "title": "Radionovela do Hierofante Cia. de Teatro lança quarto episódio no Spotify",
-      "url": "https://www.visitebrasilia.com.br/noticias/radionovela-do-hierofante-cia-de-teatro-lanca-quarto-episodio-no-spotify",
+      "title": "Lula indica Rossano Maranhão para assumir presidência do Banco do Brasil",
+      "url": "https://noticias.r7.com/brasilia/lula-indica-rossano-maranhao-para-assumir-presidencia-do-banco-do-brasil-29122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T11:10:10.000Z"
+      "publishedAt": "2026-12-29T19:16:57.261Z"
+    },
+    {
+      "title": "Camilo Santana anuncia número 2 e chefe de gabinete da Casa Civil",
+      "url": "https://noticias.r7.com/brasilia/camilo-santana-anuncia-numero-2-e-chefe-de-gabinete-da-casa-civil-de-lula-29122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-29T17:35:19.338Z"
+    },
+    {
+      "title": "Alcolumbre autoriza aumento, e auxílio-moradia de senadores deve chegar a R$ 10,4 mil",
+      "url": "https://noticias.r7.com/brasilia/alcolumbre-autoriza-aumento-e-auxilio-moradia-de-senadores-deve-chegar-a-r-104-mil-29122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-29T16:50:29.896Z"
+    },
+    {
+      "title": "BNDES destina R$ 14,95 milhões a projetos de proteção de idosos no RJ e em Pernambuco",
+      "url": "https://noticias.r7.com/brasilia/bndes-destina-r-1495-milhoes-a-projetos-de-protecao-de-idosos-no-rj-e-em-pernambuco-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T15:15:36.621Z"
+    },
+    {
+      "title": "Lula se reúne com Camilo Santana na Granja do Torto",
+      "url": "https://noticias.r7.com/brasilia/lula-se-reune-com-camilo-santana-na-granja-do-torto-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T15:11:02.608Z"
+    },
+    {
+      "title": "Governo cassa aposentadoria de ex-diretor-geral da PRF condenado pelo 8/1",
+      "url": "https://noticias.r7.com/brasilia/governo-cassa-aposentadoria-de-ex-diretor-geral-da-prf-condenado-pelo-81-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T14:13:57.684Z"
+    },
+    {
+      "title": "Abono salarial: prazo para saque termina nesta quarta-feira",
+      "url": "https://noticias.r7.com/brasilia/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T12:59:45.311Z"
+    },
+    {
+      "title": "BRB nega confirmação de valores sobre reorganização patrimonial",
+      "url": "https://noticias.r7.com/brasilia/brb-nega-confirmacao-de-valores-sobre-reorganizacao-patrimonial-citada-na-imprensa-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T11:29:11.688Z"
     }
   ]
 }
