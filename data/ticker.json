@@ -1,20 +1,27 @@
 {
-  "updatedAt": "2026-12-30T15:53:58.970Z",
+  "updatedAt": "2026-12-30T21:54:36.844Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "CAIXA Cultural Brasília promove palestra on-line sobre os bastidores da exposição de Frans Krajcberg",
-      "url": "https://www.visitebrasilia.com.br/noticias/caixa-cultural-brasilia-promove-palestra-on-line-sobre-os-bastidores-da-exposicao-de-frans-krajcberg",
+      "title": "Réveillon 2027: confira a programação de festas e eventos em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-2027-confira-a-programacao-de-festas-e-eventos-em-brasilia",
       "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-29T16:05:11.000Z"
+      "publishedAt": "2026-12-30T00:13:22.000Z"
     },
     {
-      "title": "Exposição ao sol exige cuidados para evitar complicações; veja dicas",
-      "url": "https://noticias.r7.com/brasilia/exposicao-ao-sol-exige-cuidados-para-evitar-complicacoes-veja-dicas-30122026/",
-      "tipo": "evento",
+      "title": "GDF ativa pontos de hidratação emergenciais e prepara estrutura com 200 torneiras para a virada do ano na Esplanada",
+      "url": "https://www.visitebrasilia.com.br/noticias/gdf-ativa-pontos-de-hidratacao-emergenciais-e-prepara-estrutura-com-200-torneiras-para-a-virada-do-ano-na-esplanada",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T12:56:21.449Z"
+      "publishedAt": "2026-12-30T17:08:29.000Z"
+    },
+    {
+      "title": "Calor e baixa umidade no DF aumentam risco de desidratação na virada do ano",
+      "url": "https://www.visitebrasilia.com.br/noticias/calor-e-baixa-umidade-no-df-aumentam-risco-de-desidratacao-na-virada-do-ano",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T09:50:21.000Z"
     },
     {
       "title": "Férias escolares no DF têm oficinas gratuitas, trilhas e passeios para crianças",
@@ -38,6 +45,27 @@
       "publishedAt": "2026-12-30T14:39:35.000Z"
     },
     {
+      "title": "Férias sobre duas rodas: Yamaha orienta motociclistas antes de pegar a estrada",
+      "url": "https://www.visitebrasilia.com.br/noticias/ferias-sobre-duas-rodas-yamaha-orienta-motociclistas-antes-de-pegar-a-estrada",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T21:24:03.000Z"
+    },
+    {
+      "title": "Campeão da São Silvestre e ex-recordista mundial da maratona, Ronaldo da Costa corre o Circuito CAIXA em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/campeao-da-sao-silvestre-e-ex-recordista-mundial-da-maratona-ronaldo-da-costa-corre-o-circuito-caixa-em-brasilia",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T17:12:33.000Z"
+    },
+    {
+      "title": "Brasil registra saldo negativo de 12.751 vagas de emprego em novembro",
+      "url": "https://noticias.r7.com/economia/brasil-registra-saldo-negativo-de-12751-vagas-de-emprego-em-novembro-30122026/",
+      "tipo": "vaga",
+      "urgente": false,
+      "publishedAt": "2026-12-30T17:07:39.681Z"
+    },
+    {
       "title": "Bailarina de 17 anos do Entorno de Brasília é selecionada para se apresentar no palco da Disney em janeiro",
       "url": "https://www.visitebrasilia.com.br/noticias/bailarina-de-17-anos-do-entorno-de-brasilia-e-selecionada-para-se-apresentar-no-palco-da-disney-em-janeiro",
       "tipo": "noticia",
@@ -45,81 +73,60 @@
       "publishedAt": "2026-12-30T11:51:32.000Z"
     },
     {
-      "title": "Férias e fim de ano: Geléia aposta em hambúrgueres especiais para reunir amigos e família",
-      "url": "https://www.visitebrasilia.com.br/noticias/ferias-e-fim-de-ano-geleia-aposta-em-hamburgueres-especiais-para-reunir-amigos-e-familia",
+      "title": "Quando a saúde é o maior desejo de Ano Novo: Abrace prepara ceia especial em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/quando-a-saude-e-o-maior-desejo-de-ano-novo-abrace-prepara-ceia-especial-em-brasilia",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T20:51:55.000Z"
+      "publishedAt": "2026-12-30T10:05:18.000Z"
     },
     {
-      "title": "Na ONU, Brasil chama de ‘ficção’ justificativa dos EUA para ataque militar a Cuba",
-      "url": "https://noticias.r7.com/brasilia/na-onu-brasil-chama-de-ficcao-justificativa-dos-eua-para-ataque-militar-a-cuba-29122026/",
+      "title": "Réveillon do Iate Clube de Brasília entra na contagem regressiva para a chegada de 2027",
+      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-do-iate-clube-de-brasilia-entra-na-contagem-regressiva-para-a-chegada-de-2027",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T17:53:59.156Z"
+      "publishedAt": "2026-12-29T22:52:35.000Z"
     },
     {
-      "title": "Conheça o trabalho desenvolvido no Centro de Medicina dos Idosos",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/conheca-o-trabalho-desenvolvido-no-centro-de-medicina-dos-idosos-15371677.ghtml",
-      "tipo": "noticia",
+      "title": "Vinho de Brasília é eleito o melhor Syrah do Brasil pelo Guia Descorchados 2027",
+      "url": "https://www.visitebrasilia.com.br/noticias/vinho-de-brasilia-e-eleito-o-melhor-syrah-do-brasil-pelo-guia-descorchados-2027",
+      "tipo": "dica",
       "urgente": false,
-      "publishedAt": "2026-12-30T11:42:15.000Z"
+      "publishedAt": "2026-12-29T22:47:47.000Z"
     },
     {
-      "title": "Brasil pede acionamento da Lei de Reciprocidade contra União Europeia",
-      "url": "https://noticias.r7.com/brasilia/brasil-pede-acionamento-da-lei-de-reciprocidade-contra-uniao-europeia-29122026/",
+      "title": "Moraes nega redução da pena de Bolsonaro e determina revisão do prazo para progressão",
+      "url": "https://noticias.r7.com/brasilia/moraes-nega-reducao-da-pena-de-bolsonaro-e-determina-revisao-do-prazo-para-progressao-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T20:27:29.654Z"
+      "publishedAt": "2026-12-30T19:20:44.466Z"
     },
     {
-      "title": "Vorcaro passa por exames para investigar possível câncer no intestino",
-      "url": "https://noticias.r7.com/brasilia/vorcaro-passa-por-exames-para-investigar-possivel-cancer-no-intestino-29122026/",
+      "title": "Ministro mantém penas do núcleo crucial da trama golpista",
+      "url": "https://noticias.r7.com/brasilia/lei-da-dosimetria-moraes-mantem-penas-de-condenados-do-nucleo-crucial-da-trama-golpista-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T21:02:19.440Z"
+      "publishedAt": "2026-12-30T19:12:26.730Z"
     },
     {
-      "title": "Preso há 300 dias: entenda por que Vorcaro continua na prisão sem ter sido condenado",
-      "url": "https://noticias.r7.com/brasilia/preso-ha-300-dias-entenda-por-que-vorcaro-continua-na-prisao-sem-ter-sido-condenado-29122026/",
+      "title": "Defesa de Bolsonaro vai recorrer de decisão de Moraes",
+      "url": "https://noticias.r7.com/brasilia/defesa-de-bolsonaro-vai-recorrer-de-decisao-de-moraes-que-manteve-pena-de-27-anos-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T21:58:04.837Z"
+      "publishedAt": "2026-12-30T20:10:24.979Z"
     },
     {
-      "title": "Lula indica Rossano Maranhão para assumir presidência do Banco do Brasil",
-      "url": "https://noticias.r7.com/brasilia/lula-indica-rossano-maranhao-para-assumir-presidencia-do-banco-do-brasil-29122026/",
+      "title": "Vorcaro passa por biópsia e segue internado em Brasília",
+      "url": "https://noticias.r7.com/brasilia/vorcaro-passa-por-biopsia-e-segue-internado-em-brasilia-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T19:16:57.261Z"
+      "publishedAt": "2026-12-30T17:22:12.723Z"
     },
     {
-      "title": "Camilo Santana anuncia número 2 e chefe de gabinete da Casa Civil",
-      "url": "https://noticias.r7.com/brasilia/camilo-santana-anuncia-numero-2-e-chefe-de-gabinete-da-casa-civil-de-lula-29122026/",
+      "title": "Lula sanciona lei que cria alerta de celular sobre pessoas desaparecidas",
+      "url": "https://noticias.r7.com/brasilia/alerta-pri-lula-sanciona-lei-que-cria-alerta-de-celular-sobre-pessoas-desaparecidas-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T17:35:19.338Z"
-    },
-    {
-      "title": "Alcolumbre autoriza aumento, e auxílio-moradia de senadores deve chegar a R$ 10,4 mil",
-      "url": "https://noticias.r7.com/brasilia/alcolumbre-autoriza-aumento-e-auxilio-moradia-de-senadores-deve-chegar-a-r-104-mil-29122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-29T16:50:29.896Z"
-    },
-    {
-      "title": "BNDES destina R$ 14,95 milhões a projetos de proteção de idosos no RJ e em Pernambuco",
-      "url": "https://noticias.r7.com/brasilia/bndes-destina-r-1495-milhoes-a-projetos-de-protecao-de-idosos-no-rj-e-em-pernambuco-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T15:15:36.621Z"
-    },
-    {
-      "title": "Lula se reúne com Camilo Santana na Granja do Torto",
-      "url": "https://noticias.r7.com/brasilia/lula-se-reune-com-camilo-santana-na-granja-do-torto-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T15:11:02.608Z"
+      "publishedAt": "2026-12-30T16:06:22.606Z"
     },
     {
       "title": "Governo cassa aposentadoria de ex-diretor-geral da PRF condenado pelo 8/1",
@@ -129,18 +136,11 @@
       "publishedAt": "2026-12-30T14:13:57.684Z"
     },
     {
-      "title": "Abono salarial: prazo para saque termina nesta quarta-feira",
-      "url": "https://noticias.r7.com/brasilia/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira-30122026/",
+      "title": "Ligue 180 registra quase 3.000 atendimentos por dia em dezembro",
+      "url": "https://noticias.r7.com/brasilia/violencia-contra-a-mulher-ligue-180-registra-quase-3000-atendimentos-por-dia-em-dezembro-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T12:59:45.311Z"
-    },
-    {
-      "title": "BRB nega confirmação de valores sobre reorganização patrimonial",
-      "url": "https://noticias.r7.com/brasilia/brb-nega-confirmacao-de-valores-sobre-reorganizacao-patrimonial-citada-na-imprensa-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T11:29:11.688Z"
+      "publishedAt": "2026-12-30T05:00:01.000Z"
     }
   ]
 }
