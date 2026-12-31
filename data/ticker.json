@@ -1,34 +1,48 @@
 {
-  "updatedAt": "2026-12-31T09:45:49.860Z",
+  "updatedAt": "2026-12-31T17:45:43.789Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Justiça Federal dá 48h para que União informe quem vai gravar show de Roger Waters na posse",
-      "url": "https://noticias.r7.com/brasilia/justica-federal-da-48h-para-que-uniao-informe-quem-vai-gravar-show-de-roger-waters-na-posse-31122026/",
-      "tipo": "evento",
+      "title": "Governo prorroga desoneração da gasolina até janeiro, com desconto menor",
+      "url": "https://noticias.r7.com/brasilia/governo-prorroga-desoneracao-da-gasolina-ate-janeiro-com-desconto-menor-31122026/",
+      "tipo": "oferta",
       "urgente": false,
-      "publishedAt": "2026-12-31T01:31:40.848Z"
+      "publishedAt": "2026-12-31T11:42:52.339Z"
     },
     {
-      "title": "Férias escolares no DF têm oficinas gratuitas, trilhas e passeios para crianças",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/ferias-escolares-no-df-tem-oficinas-gratuitas-trilhas-e-passeios-para-criancas-30122026/",
+      "title": "Sesc Mesa Brasil encerra 2026 com mais de 2,1 milhões de quilos de alimentos arrecadados e 108 mil pessoas beneficiadas no DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/sesc-mesa-brasil-encerra-2026-com-mais-de-2-1-milhoes-de-quilos-de-alimentos-arrecadados-e-108-mil-pessoas-beneficiadas-no-df",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T15:04:04.000Z"
+      "publishedAt": "2026-12-30T22:52:37.000Z"
     },
     {
-      "title": "Detran-DF reajusta taxas de serviços a partir de 15 de janeiro",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/detran-df-reajusta-taxas-de-servicos-a-partir-de-15-de-janeiro-30122026/",
+      "title": "Clube do Choro promove nova edição do \"Sarau da Democracia\" em 4 de janeiro",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-promove-nova-edicao-do-sarau-da-democracia-em-4-de-janeiro",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T14:43:16.000Z"
+      "publishedAt": "2026-12-31T15:37:38.000Z"
     },
     {
-      "title": "Anvisa proíbe venda e consumo de lote de água mineral Indaiá após detectar bactéria",
-      "url": "https://noticias.r7.com/brasilia/df-record/video/anvisa-proibe-venda-e-consumo-de-lote-de-agua-mineral-indaia-apos-detectar-bacteria-30122026/",
+      "title": "ClickBus registra alta de 219% nas vendas de passagens para Brasília na semana da posse",
+      "url": "https://www.visitebrasilia.com.br/noticias/clickbus-registra-alta-de-219-nas-vendas-de-passagens-para-brasilia-na-semana-da-posse",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T14:39:35.000Z"
+      "publishedAt": "2026-12-31T15:11:27.000Z"
+    },
+    {
+      "title": "Turismo alcança 2,45 milhões de empregos formais e registra maior estoque desde 2023",
+      "url": "https://www.visitebrasilia.com.br/noticias/turismo-alcanca-2-45-milhoes-de-empregos-formais-e-registra-maior-estoque-desde-2023",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T10:28:05.000Z"
+    },
+    {
+      "title": "O Brasil em fatias: Domino's revela preferências e curiosidades do consumo de pizza em 2026",
+      "url": "https://www.visitebrasilia.com.br/noticias/o-brasil-em-fatias-domino-s-revela-preferencias-e-curiosidades-do-consumo-de-pizza-em-2026",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T08:34:19.000Z"
     },
     {
       "title": "Lula confirma nomes de 41 ministros para novo governo; confira a lista",
@@ -38,32 +52,39 @@
       "publishedAt": "2026-12-30T23:01:27.275Z"
     },
     {
-      "title": "Conheça o trabalho desenvolvido no Centro de Medicina dos Idosos",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/conheca-o-trabalho-desenvolvido-no-centro-de-medicina-dos-idosos-15371677.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T11:42:15.000Z"
-    },
-    {
-      "title": "Bom Dia DF - Edição de 29/12/2026",
-      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-29122026-15372301.ghtml",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T15:25:49.000Z"
-    },
-    {
-      "title": "Pagode, axé e sertanejo: veja a programação musical do Réveillon 2027 no DF",
-      "url": "https://www.metropoles.com/distrito-federal/pagode-axe-e-sertanejo-veja-a-programacao-musical-do-reveillon-2027-no-df",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-31T05:07:00.000Z"
-    },
-    {
       "title": "Petista se irrita após equipe divulgar lista de ministros antes de anúncio",
       "url": "https://noticias.r7.com/brasilia/lula-se-irrita-apos-equipe-divulgar-lista-de-ministros-antes-de-anuncio-em-live-30122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-30T22:56:17.707Z"
+    },
+    {
+      "title": "Capitais brasileiras devem reunir mais de 13,4 milhões de pessoas em festas de réveillon",
+      "url": "https://www.visitebrasilia.com.br/noticias/capitais-brasileiras-devem-reunir-mais-de-13-4-milhoes-de-pessoas-em-festas-de-reveillon",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T03:26:49.000Z"
+    },
+    {
+      "title": "Pagaleve estreia no transporte rodoviário e ClickBus passa a oferecer Parcelamento via Pix na venda de passagens",
+      "url": "https://www.visitebrasilia.com.br/noticias/pagaleve-estreia-no-transporte-rodoviario-e-clickbus-passa-a-oferecer-parcelamento-via-pix-na-venda-de-passagens",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T03:21:26.000Z"
+    },
+    {
+      "title": "Inteligência artificial muda a busca por viagens e hospedagens de férias",
+      "url": "https://www.visitebrasilia.com.br/noticias/inteligencia-artificial-muda-a-busca-por-viagens-e-hospedagens-de-ferias",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T02:18:59.000Z"
+    },
+    {
+      "title": "Férias sobre duas rodas: Yamaha orienta motociclistas antes de pegar a estrada",
+      "url": "https://www.visitebrasilia.com.br/noticias/ferias-sobre-duas-rodas-yamaha-orienta-motociclistas-antes-de-pegar-a-estrada",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T21:24:03.000Z"
     },
     {
       "title": "Lula condiciona espaço a novos ministros a apoio no Congresso",
@@ -80,20 +101,6 @@
       "publishedAt": "2026-12-31T01:12:47.764Z"
     },
     {
-      "title": "Lula sanciona lei que cria alerta de celular sobre pessoas desaparecidas",
-      "url": "https://noticias.r7.com/brasilia/alerta-pri-lula-sanciona-lei-que-cria-alerta-de-celular-sobre-pessoas-desaparecidas-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T16:06:22.606Z"
-    },
-    {
-      "title": "Governo cassa aposentadoria de ex-diretor-geral da PRF condenado pelo 8/1",
-      "url": "https://noticias.r7.com/brasilia/governo-cassa-aposentadoria-de-ex-diretor-geral-da-prf-condenado-pelo-81-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T14:13:57.684Z"
-    },
-    {
       "title": "RECORD Brasília alcança 1 milhão de seguidores no Instagram",
       "url": "https://noticias.r7.com/brasilia/record-brasilia-alcanca-1-milhao-de-seguidores-no-instagram-30122026/",
       "tipo": "noticia",
@@ -101,46 +108,39 @@
       "publishedAt": "2026-12-30T20:10:13.173Z"
     },
     {
-      "title": "BRB nega confirmação de valores sobre reorganização patrimonial",
-      "url": "https://noticias.r7.com/brasilia/brb-nega-confirmacao-de-valores-sobre-reorganizacao-patrimonial-citada-na-imprensa-30122026/",
+      "title": "Combate aos incêndios: governo federal anuncia R$ 100 milhões para Ibama e ICMbio no Pará",
+      "url": "https://noticias.r7.com/brasilia/combate-aos-incendios-governo-federal-anuncia-r-100-mi-para-ibama-e-icmbio-no-para-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T11:29:11.688Z"
+      "publishedAt": "2026-12-31T16:36:13.446Z"
     },
     {
-      "title": "Lula 3 termina com três PECs aprovadas em 60 dias e derrapada em maioridade penal",
-      "url": "https://noticias.r7.com/brasilia/lula-3-termina-com-tres-pecs-aprovadas-em-60-dias-e-derrapada-em-maioridade-penal-31122026/",
+      "title": "Alckmin escolhe ex-delegado da PF para Secretaria-Executiva do Ministério da Segurança Pública",
+      "url": "https://noticias.r7.com/brasilia/alckmin-escolhe-ex-delegado-da-pf-para-secretaria-executiva-do-ministerio-da-seguranca-publica-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T05:00:01.000Z"
+      "publishedAt": "2026-12-31T15:55:52.950Z"
     },
     {
-      "title": "Bolsonaro pode antecipar ida ao semiaberto mesmo com pena mantida",
-      "url": "https://noticias.r7.com/brasilia/bolsonaro-pode-antecipar-ida-ao-semiaberto-mesmo-com-pena-mantida-31122026/",
+      "title": "Grupo do STF conclui estudos e propõe modernização do sistema de Justiça",
+      "url": "https://noticias.r7.com/brasilia/grupo-do-stf-conclui-estudos-e-propoe-modernizacao-do-sistema-de-justica-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T05:00:01.000Z"
+      "publishedAt": "2026-12-31T15:04:40.299Z"
     },
     {
-      "title": "Bolsonaro pede ao STF para receber irmãos de Michelle no Ano-Novo",
-      "url": "https://noticias.r7.com/brasilia/bolsonaro-pede-ao-stf-para-receber-irmaos-de-michelle-no-ano-novo-31122026/",
+      "title": "Fachin encerra o ano com apelo por ‘choque republicano’ no país",
+      "url": "https://noticias.r7.com/brasilia/fachin-encerra-o-ano-com-apelo-por-choque-republicano-no-pais-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T01:16:55.363Z"
+      "publishedAt": "2026-12-31T14:55:46.362Z"
     },
     {
-      "title": "Olavo Noleto será o número 2 da secretaria de comunicação de Lula",
-      "url": "https://noticias.r7.com/brasilia/olavo-noleto-sera-o-numero-2-da-secretaria-de-comunicacao-de-lula-31122026/",
+      "title": "Anderson Torres tenta reverter decisão de Moraes sobre Lei da Dosimetria",
+      "url": "https://noticias.r7.com/brasilia/anderson-torres-tenta-reverter-decisao-de-moraes-sobre-lei-da-dosimetria-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T00:04:15.671Z"
-    },
-    {
-      "title": "Lula diz que quer dar cargo internacional a Marina Silva no próximo mandato",
-      "url": "https://noticias.r7.com/brasilia/lula-diz-que-quer-dar-cargo-internacional-a-marina-silva-no-proximo-mandato-31122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-31T00:07:48.874Z"
+      "publishedAt": "2026-12-31T14:12:43.886Z"
     }
   ]
 }
