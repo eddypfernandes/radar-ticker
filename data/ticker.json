@@ -1,20 +1,41 @@
 {
-  "updatedAt": "2026-12-31T17:45:43.789Z",
+  "updatedAt": "2026-12-31T23:17:01.772Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Governo prorroga desoneração da gasolina até janeiro, com desconto menor",
-      "url": "https://noticias.r7.com/brasilia/governo-prorroga-desoneracao-da-gasolina-ate-janeiro-com-desconto-menor-31122026/",
-      "tipo": "oferta",
+      "title": "Cine Drive-In divulga programação de início de janeiro em Brasília",
+      "url": "https://www.visitebrasilia.com.br/noticias/cine-drive-in-divulga-programacao-de-inicio-de-janeiro-em-brasilia",
+      "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-31T11:42:52.339Z"
+      "publishedAt": "2026-12-31T21:00:08.000Z"
     },
     {
-      "title": "Sesc Mesa Brasil encerra 2026 com mais de 2,1 milhões de quilos de alimentos arrecadados e 108 mil pessoas beneficiadas no DF",
-      "url": "https://www.visitebrasilia.com.br/noticias/sesc-mesa-brasil-encerra-2026-com-mais-de-2-1-milhoes-de-quilos-de-alimentos-arrecadados-e-108-mil-pessoas-beneficiadas-no-df",
+      "title": "Uvas, pêssegos e ameixas estão entre as frutas mais procuradas na Ceasa-DF para a ceia",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/uvas-pessegos-e-ameixas-estao-entre-as-frutas-mais-procuradas-na-ceasa-df-para-a-ceia-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T22:52:37.000Z"
+      "publishedAt": "2026-12-31T19:16:51.000Z"
+    },
+    {
+      "title": "Léo Santana comanda a virada na Esplanada; veja os horários dos shows",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/leo-santana-comanda-a-virada-na-esplanada-veja-os-horarios-dos-shows-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T19:10:33.000Z"
+    },
+    {
+      "title": "Réveillon na Esplanada terá entrada única e 108 pontos de revista",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/reveillon-na-esplanada-tera-entrada-unica-e-108-pontos-de-revista-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T19:06:16.000Z"
+    },
+    {
+      "title": "Mega da Virada estima prêmio de R$ 1 bilhão: veja a chance de acertar as seis dezenas",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/mega-da-virada-estima-premio-de-r-1-bilhao-veja-a-chance-de-acertar-as-seis-dezenas-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T18:56:22.000Z"
     },
     {
       "title": "Clube do Choro promove nova edição do \"Sarau da Democracia\" em 4 de janeiro",
@@ -38,25 +59,18 @@
       "publishedAt": "2026-12-31T10:28:05.000Z"
     },
     {
+      "title": "TCDF revoga bloqueio de pagamento a Léo Santana por show no Réveillon do DF",
+      "url": "https://www.metropoles.com/colunas/grande-angular/tcdf-revoga-bloqueio-de-pagamento-a-leo-santana-por-show-no-reveillon-do-df",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-31T19:27:00.000Z"
+    },
+    {
       "title": "O Brasil em fatias: Domino's revela preferências e curiosidades do consumo de pizza em 2026",
       "url": "https://www.visitebrasilia.com.br/noticias/o-brasil-em-fatias-domino-s-revela-preferencias-e-curiosidades-do-consumo-de-pizza-em-2026",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-31T08:34:19.000Z"
-    },
-    {
-      "title": "Lula confirma nomes de 41 ministros para novo governo; confira a lista",
-      "url": "https://noticias.r7.com/brasilia/lula-confirma-nomes-de-41-ministros-para-novo-governo-confira-a-lista-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T23:01:27.275Z"
-    },
-    {
-      "title": "Petista se irrita após equipe divulgar lista de ministros antes de anúncio",
-      "url": "https://noticias.r7.com/brasilia/lula-se-irrita-apos-equipe-divulgar-lista-de-ministros-antes-de-anuncio-em-live-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T22:56:17.707Z"
     },
     {
       "title": "Capitais brasileiras devem reunir mais de 13,4 milhões de pessoas em festas de réveillon",
@@ -80,13 +94,6 @@
       "publishedAt": "2026-12-31T02:18:59.000Z"
     },
     {
-      "title": "Férias sobre duas rodas: Yamaha orienta motociclistas antes de pegar a estrada",
-      "url": "https://www.visitebrasilia.com.br/noticias/ferias-sobre-duas-rodas-yamaha-orienta-motociclistas-antes-de-pegar-a-estrada",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T21:24:03.000Z"
-    },
-    {
       "title": "Lula condiciona espaço a novos ministros a apoio no Congresso",
       "url": "https://noticias.r7.com/brasilia/quem-nao-votar-esta-rompido-lula-condiciona-permanencia-de-novos-ministros-a-apoio-no-congresso-30122026/",
       "tipo": "noticia",
@@ -101,46 +108,39 @@
       "publishedAt": "2026-12-31T01:12:47.764Z"
     },
     {
-      "title": "RECORD Brasília alcança 1 milhão de seguidores no Instagram",
-      "url": "https://noticias.r7.com/brasilia/record-brasilia-alcanca-1-milhao-de-seguidores-no-instagram-30122026/",
+      "title": "Jorge Viana diz que não haverá retrocessos na política ambiental de Marina Silva",
+      "url": "https://noticias.r7.com/brasilia/jorge-viana-diz-que-nao-havera-retrocessos-na-politica-ambiental-de-marina-silva-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T20:10:13.173Z"
+      "publishedAt": "2026-12-31T20:18:00.391Z"
     },
     {
-      "title": "Combate aos incêndios: governo federal anuncia R$ 100 milhões para Ibama e ICMbio no Pará",
-      "url": "https://noticias.r7.com/brasilia/combate-aos-incendios-governo-federal-anuncia-r-100-mi-para-ibama-e-icmbio-no-para-31122026/",
+      "title": "Vorcaro recebe alta de hospital após internação e Brasília e volta para a Papudinha",
+      "url": "https://noticias.r7.com/brasilia/vorcaro-recebe-alta-de-hospital-apos-internacao-e-brasilia-e-volta-para-a-papudinha-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T16:36:13.446Z"
+      "publishedAt": "2026-12-31T19:42:29.171Z"
     },
     {
-      "title": "Alckmin escolhe ex-delegado da PF para Secretaria-Executiva do Ministério da Segurança Pública",
-      "url": "https://noticias.r7.com/brasilia/alckmin-escolhe-ex-delegado-da-pf-para-secretaria-executiva-do-ministerio-da-seguranca-publica-31122026/",
+      "title": "Gleisi Hoffmann revela retirada de tumor em cirurgia de emergência",
+      "url": "https://noticias.r7.com/brasilia/gleisi-hoffmann-revela-retirada-de-tumor-em-cirurgia-de-emergencia-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T15:55:52.950Z"
+      "publishedAt": "2026-12-31T19:54:06.979Z"
     },
     {
-      "title": "Grupo do STF conclui estudos e propõe modernização do sistema de Justiça",
-      "url": "https://noticias.r7.com/brasilia/grupo-do-stf-conclui-estudos-e-propoe-modernizacao-do-sistema-de-justica-31122026/",
+      "title": "App e site da Caixa ficam fora do ar a horas do fim das apostas da Mega da Virada",
+      "url": "https://noticias.r7.com/brasilia/app-e-site-da-caixa-ficam-fora-do-ar-a-horas-do-fim-das-apostas-da-mega-da-virada-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T15:04:40.299Z"
+      "publishedAt": "2026-12-31T20:03:37.443Z"
     },
     {
-      "title": "Fachin encerra o ano com apelo por ‘choque republicano’ no país",
-      "url": "https://noticias.r7.com/brasilia/fachin-encerra-o-ano-com-apelo-por-choque-republicano-no-pais-31122026/",
+      "title": "Fonteles diz que recebeu ‘chamado’ de Lula para justificar troca do governo do Piauí pelo MEC",
+      "url": "https://noticias.r7.com/brasilia/fonteles-diz-que-recebeu-chamado-de-lula-para-justificar-troca-do-governo-do-piaui-pelo-mec-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T14:55:46.362Z"
-    },
-    {
-      "title": "Anderson Torres tenta reverter decisão de Moraes sobre Lei da Dosimetria",
-      "url": "https://noticias.r7.com/brasilia/anderson-torres-tenta-reverter-decisao-de-moraes-sobre-lei-da-dosimetria-31122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-31T14:12:43.886Z"
+      "publishedAt": "2026-12-31T18:28:25.594Z"
     }
   ]
 }
