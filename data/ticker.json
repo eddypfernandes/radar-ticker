@@ -1,27 +1,13 @@
 {
-  "updatedAt": "2026-12-30T21:54:36.844Z",
+  "updatedAt": "2026-12-31T02:19:09.567Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Réveillon 2027: confira a programação de festas e eventos em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-2027-confira-a-programacao-de-festas-e-eventos-em-brasilia",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-30T00:13:22.000Z"
-    },
-    {
-      "title": "GDF ativa pontos de hidratação emergenciais e prepara estrutura com 200 torneiras para a virada do ano na Esplanada",
-      "url": "https://www.visitebrasilia.com.br/noticias/gdf-ativa-pontos-de-hidratacao-emergenciais-e-prepara-estrutura-com-200-torneiras-para-a-virada-do-ano-na-esplanada",
+      "title": "Sesc Mesa Brasil encerra 2026 com mais de 2,1 milhões de quilos de alimentos arrecadados e 108 mil pessoas beneficiadas no DF",
+      "url": "https://www.visitebrasilia.com.br/noticias/sesc-mesa-brasil-encerra-2026-com-mais-de-2-1-milhoes-de-quilos-de-alimentos-arrecadados-e-108-mil-pessoas-beneficiadas-no-df",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T17:08:29.000Z"
-    },
-    {
-      "title": "Calor e baixa umidade no DF aumentam risco de desidratação na virada do ano",
-      "url": "https://www.visitebrasilia.com.br/noticias/calor-e-baixa-umidade-no-df-aumentam-risco-de-desidratacao-na-virada-do-ano",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T09:50:21.000Z"
+      "publishedAt": "2026-12-30T22:52:37.000Z"
     },
     {
       "title": "Férias escolares no DF têm oficinas gratuitas, trilhas e passeios para crianças",
@@ -45,81 +31,39 @@
       "publishedAt": "2026-12-30T14:39:35.000Z"
     },
     {
-      "title": "Férias sobre duas rodas: Yamaha orienta motociclistas antes de pegar a estrada",
-      "url": "https://www.visitebrasilia.com.br/noticias/ferias-sobre-duas-rodas-yamaha-orienta-motociclistas-antes-de-pegar-a-estrada",
+      "title": "Lula confirma nomes de 41 ministros para novo governo; confira a lista",
+      "url": "https://noticias.r7.com/brasilia/lula-confirma-nomes-de-41-ministros-para-novo-governo-confira-a-lista-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T21:24:03.000Z"
+      "publishedAt": "2026-12-30T23:01:27.275Z"
     },
     {
-      "title": "Campeão da São Silvestre e ex-recordista mundial da maratona, Ronaldo da Costa corre o Circuito CAIXA em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/campeao-da-sao-silvestre-e-ex-recordista-mundial-da-maratona-ronaldo-da-costa-corre-o-circuito-caixa-em-brasilia",
+      "title": "Petista se irrita após equipe divulgar lista de ministros antes de anúncio",
+      "url": "https://noticias.r7.com/brasilia/lula-se-irrita-apos-equipe-divulgar-lista-de-ministros-antes-de-anuncio-em-live-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T17:12:33.000Z"
+      "publishedAt": "2026-12-30T22:56:17.707Z"
     },
     {
-      "title": "Brasil registra saldo negativo de 12.751 vagas de emprego em novembro",
-      "url": "https://noticias.r7.com/economia/brasil-registra-saldo-negativo-de-12751-vagas-de-emprego-em-novembro-30122026/",
-      "tipo": "vaga",
-      "urgente": false,
-      "publishedAt": "2026-12-30T17:07:39.681Z"
-    },
-    {
-      "title": "Bailarina de 17 anos do Entorno de Brasília é selecionada para se apresentar no palco da Disney em janeiro",
-      "url": "https://www.visitebrasilia.com.br/noticias/bailarina-de-17-anos-do-entorno-de-brasilia-e-selecionada-para-se-apresentar-no-palco-da-disney-em-janeiro",
+      "title": "Conheça o trabalho desenvolvido no Centro de Medicina dos Idosos",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/conheca-o-trabalho-desenvolvido-no-centro-de-medicina-dos-idosos-15371677.ghtml",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T11:51:32.000Z"
+      "publishedAt": "2026-12-30T11:42:15.000Z"
     },
     {
-      "title": "Quando a saúde é o maior desejo de Ano Novo: Abrace prepara ceia especial em Brasília",
-      "url": "https://www.visitebrasilia.com.br/noticias/quando-a-saude-e-o-maior-desejo-de-ano-novo-abrace-prepara-ceia-especial-em-brasilia",
+      "title": "Lula condiciona espaço a novos ministros a apoio no Congresso",
+      "url": "https://noticias.r7.com/brasilia/quem-nao-votar-esta-rompido-lula-condiciona-permanencia-de-novos-ministros-a-apoio-no-congresso-30122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-30T10:05:18.000Z"
+      "publishedAt": "2026-12-30T23:22:30.412Z"
     },
     {
-      "title": "Réveillon do Iate Clube de Brasília entra na contagem regressiva para a chegada de 2027",
-      "url": "https://www.visitebrasilia.com.br/noticias/reveillon-do-iate-clube-de-brasilia-entra-na-contagem-regressiva-para-a-chegada-de-2027",
+      "title": "Lei da Dosimetria reduz penas de 389 condenados; Bolsonaro fica de fora",
+      "url": "https://noticias.r7.com/brasilia/lei-da-dosimetria-reduz-penas-de-389-condenados-bolsonaro-fica-de-fora-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-29T22:52:35.000Z"
-    },
-    {
-      "title": "Vinho de Brasília é eleito o melhor Syrah do Brasil pelo Guia Descorchados 2027",
-      "url": "https://www.visitebrasilia.com.br/noticias/vinho-de-brasilia-e-eleito-o-melhor-syrah-do-brasil-pelo-guia-descorchados-2027",
-      "tipo": "dica",
-      "urgente": false,
-      "publishedAt": "2026-12-29T22:47:47.000Z"
-    },
-    {
-      "title": "Moraes nega redução da pena de Bolsonaro e determina revisão do prazo para progressão",
-      "url": "https://noticias.r7.com/brasilia/moraes-nega-reducao-da-pena-de-bolsonaro-e-determina-revisao-do-prazo-para-progressao-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T19:20:44.466Z"
-    },
-    {
-      "title": "Ministro mantém penas do núcleo crucial da trama golpista",
-      "url": "https://noticias.r7.com/brasilia/lei-da-dosimetria-moraes-mantem-penas-de-condenados-do-nucleo-crucial-da-trama-golpista-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T19:12:26.730Z"
-    },
-    {
-      "title": "Defesa de Bolsonaro vai recorrer de decisão de Moraes",
-      "url": "https://noticias.r7.com/brasilia/defesa-de-bolsonaro-vai-recorrer-de-decisao-de-moraes-que-manteve-pena-de-27-anos-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T20:10:24.979Z"
-    },
-    {
-      "title": "Vorcaro passa por biópsia e segue internado em Brasília",
-      "url": "https://noticias.r7.com/brasilia/vorcaro-passa-por-biopsia-e-segue-internado-em-brasilia-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T17:22:12.723Z"
+      "publishedAt": "2026-12-31T01:12:47.764Z"
     },
     {
       "title": "Lula sanciona lei que cria alerta de celular sobre pessoas desaparecidas",
@@ -141,6 +85,62 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-30T05:00:01.000Z"
+    },
+    {
+      "title": "Lula 4 deve ter 20 pastas ligadas ao PT e 11 a partidos de centro",
+      "url": "https://noticias.r7.com/brasilia/lula-4-deve-ter-20-pastas-ligadas-ao-pt-e-11-a-partidos-de-centro-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T05:00:01.000Z"
+    },
+    {
+      "title": "RECORD Brasília alcança 1 milhão de seguidores no Instagram",
+      "url": "https://noticias.r7.com/brasilia/record-brasilia-alcanca-1-milhao-de-seguidores-no-instagram-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T20:10:13.173Z"
+    },
+    {
+      "title": "BRB nega confirmação de valores sobre reorganização patrimonial",
+      "url": "https://noticias.r7.com/brasilia/brb-nega-confirmacao-de-valores-sobre-reorganizacao-patrimonial-citada-na-imprensa-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T11:29:11.688Z"
+    },
+    {
+      "title": "Bolsonaro pede ao STF para receber irmãos de Michelle no Ano-Novo",
+      "url": "https://noticias.r7.com/brasilia/bolsonaro-pede-ao-stf-para-receber-irmaos-de-michelle-no-ano-novo-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T01:16:55.363Z"
+    },
+    {
+      "title": "Olavo Noleto será o número 2 da secretaria de comunicação de Lula",
+      "url": "https://noticias.r7.com/brasilia/olavo-noleto-sera-o-numero-2-da-secretaria-de-comunicacao-de-lula-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T00:04:15.671Z"
+    },
+    {
+      "title": "Lula diz que quer dar cargo internacional a Marina Silva no próximo mandato",
+      "url": "https://noticias.r7.com/brasilia/lula-diz-que-quer-dar-cargo-internacional-a-marina-silva-no-proximo-mandato-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T00:07:48.874Z"
+    },
+    {
+      "title": "Saiba quem é Anderson Pomini, novo ministro de Portos e Aeroportos de Lula",
+      "url": "https://noticias.r7.com/brasilia/saiba-quem-e-anderson-pomini-novo-ministro-de-portos-e-aeroportos-de-lula-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T23:48:06.359Z"
+    },
+    {
+      "title": "PF mobiliza agentes em todo o país para evitar ameaças e atos violentos na posse de Lula",
+      "url": "https://noticias.r7.com/brasilia/pf-mobiliza-agentes-em-todo-o-pais-para-evitar-ameacas-e-atos-violentos-na-posse-de-lula-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T01:34:38.028Z"
     }
   ]
 }
