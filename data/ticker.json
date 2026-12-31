@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T02:19:09.567Z",
+  "updatedAt": "2026-12-31T09:45:49.860Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Sesc Mesa Brasil encerra 2026 com mais de 2,1 milhões de quilos de alimentos arrecadados e 108 mil pessoas beneficiadas no DF",
-      "url": "https://www.visitebrasilia.com.br/noticias/sesc-mesa-brasil-encerra-2026-com-mais-de-2-1-milhoes-de-quilos-de-alimentos-arrecadados-e-108-mil-pessoas-beneficiadas-no-df",
-      "tipo": "noticia",
+      "title": "Justiça Federal dá 48h para que União informe quem vai gravar show de Roger Waters na posse",
+      "url": "https://noticias.r7.com/brasilia/justica-federal-da-48h-para-que-uniao-informe-quem-vai-gravar-show-de-roger-waters-na-posse-31122026/",
+      "tipo": "evento",
       "urgente": false,
-      "publishedAt": "2026-12-30T22:52:37.000Z"
+      "publishedAt": "2026-12-31T01:31:40.848Z"
     },
     {
       "title": "Férias escolares no DF têm oficinas gratuitas, trilhas e passeios para crianças",
@@ -38,18 +38,32 @@
       "publishedAt": "2026-12-30T23:01:27.275Z"
     },
     {
-      "title": "Petista se irrita após equipe divulgar lista de ministros antes de anúncio",
-      "url": "https://noticias.r7.com/brasilia/lula-se-irrita-apos-equipe-divulgar-lista-de-ministros-antes-de-anuncio-em-live-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T22:56:17.707Z"
-    },
-    {
       "title": "Conheça o trabalho desenvolvido no Centro de Medicina dos Idosos",
       "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/conheca-o-trabalho-desenvolvido-no-centro-de-medicina-dos-idosos-15371677.ghtml",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-30T11:42:15.000Z"
+    },
+    {
+      "title": "Bom Dia DF - Edição de 29/12/2026",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-29122026-15372301.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T15:25:49.000Z"
+    },
+    {
+      "title": "Pagode, axé e sertanejo: veja a programação musical do Réveillon 2027 no DF",
+      "url": "https://www.metropoles.com/distrito-federal/pagode-axe-e-sertanejo-veja-a-programacao-musical-do-reveillon-2027-no-df",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2026-12-31T05:07:00.000Z"
+    },
+    {
+      "title": "Petista se irrita após equipe divulgar lista de ministros antes de anúncio",
+      "url": "https://noticias.r7.com/brasilia/lula-se-irrita-apos-equipe-divulgar-lista-de-ministros-antes-de-anuncio-em-live-30122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-30T22:56:17.707Z"
     },
     {
       "title": "Lula condiciona espaço a novos ministros a apoio no Congresso",
@@ -80,20 +94,6 @@
       "publishedAt": "2026-12-30T14:13:57.684Z"
     },
     {
-      "title": "Ligue 180 registra quase 3.000 atendimentos por dia em dezembro",
-      "url": "https://noticias.r7.com/brasilia/violencia-contra-a-mulher-ligue-180-registra-quase-3000-atendimentos-por-dia-em-dezembro-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T05:00:01.000Z"
-    },
-    {
-      "title": "Lula 4 deve ter 20 pastas ligadas ao PT e 11 a partidos de centro",
-      "url": "https://noticias.r7.com/brasilia/lula-4-deve-ter-20-pastas-ligadas-ao-pt-e-11-a-partidos-de-centro-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T05:00:01.000Z"
-    },
-    {
       "title": "RECORD Brasília alcança 1 milhão de seguidores no Instagram",
       "url": "https://noticias.r7.com/brasilia/record-brasilia-alcanca-1-milhao-de-seguidores-no-instagram-30122026/",
       "tipo": "noticia",
@@ -106,6 +106,20 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-30T11:29:11.688Z"
+    },
+    {
+      "title": "Lula 3 termina com três PECs aprovadas em 60 dias e derrapada em maioridade penal",
+      "url": "https://noticias.r7.com/brasilia/lula-3-termina-com-tres-pecs-aprovadas-em-60-dias-e-derrapada-em-maioridade-penal-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T05:00:01.000Z"
+    },
+    {
+      "title": "Bolsonaro pode antecipar ida ao semiaberto mesmo com pena mantida",
+      "url": "https://noticias.r7.com/brasilia/bolsonaro-pode-antecipar-ida-ao-semiaberto-mesmo-com-pena-mantida-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T05:00:01.000Z"
     },
     {
       "title": "Bolsonaro pede ao STF para receber irmãos de Michelle no Ano-Novo",
@@ -127,20 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-31T00:07:48.874Z"
-    },
-    {
-      "title": "Saiba quem é Anderson Pomini, novo ministro de Portos e Aeroportos de Lula",
-      "url": "https://noticias.r7.com/brasilia/saiba-quem-e-anderson-pomini-novo-ministro-de-portos-e-aeroportos-de-lula-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T23:48:06.359Z"
-    },
-    {
-      "title": "PF mobiliza agentes em todo o país para evitar ameaças e atos violentos na posse de Lula",
-      "url": "https://noticias.r7.com/brasilia/pf-mobiliza-agentes-em-todo-o-pais-para-evitar-ameacas-e-atos-violentos-na-posse-de-lula-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-31T01:34:38.028Z"
     }
   ]
 }
