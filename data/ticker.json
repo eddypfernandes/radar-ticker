@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:17:01.772Z",
+  "updatedAt": "2027-01-01T03:57:08.519Z",
   "validityHours": 24,
   "items": [
     {
@@ -38,6 +38,13 @@
       "publishedAt": "2026-12-31T18:56:22.000Z"
     },
     {
+      "title": "\"Humano\": Entenda a palavra do ano selecionada pelo Dicionário Cambridge",
+      "url": "https://www.visitebrasilia.com.br/noticias/humano-entenda-a-palavra-do-ano-selecionada-pelo-dicionario-cambridge",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T03:35:49.000Z"
+    },
+    {
       "title": "Clube do Choro promove nova edição do \"Sarau da Democracia\" em 4 de janeiro",
       "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-promove-nova-edicao-do-sarau-da-democracia-em-4-de-janeiro",
       "tipo": "noticia",
@@ -59,13 +66,6 @@
       "publishedAt": "2026-12-31T10:28:05.000Z"
     },
     {
-      "title": "TCDF revoga bloqueio de pagamento a Léo Santana por show no Réveillon do DF",
-      "url": "https://www.metropoles.com/colunas/grande-angular/tcdf-revoga-bloqueio-de-pagamento-a-leo-santana-por-show-no-reveillon-do-df",
-      "tipo": "evento",
-      "urgente": false,
-      "publishedAt": "2026-12-31T19:27:00.000Z"
-    },
-    {
       "title": "O Brasil em fatias: Domino's revela preferências e curiosidades do consumo de pizza em 2026",
       "url": "https://www.visitebrasilia.com.br/noticias/o-brasil-em-fatias-domino-s-revela-preferencias-e-curiosidades-do-consumo-de-pizza-em-2026",
       "tipo": "noticia",
@@ -73,39 +73,18 @@
       "publishedAt": "2026-12-31T08:34:19.000Z"
     },
     {
-      "title": "Capitais brasileiras devem reunir mais de 13,4 milhões de pessoas em festas de réveillon",
-      "url": "https://www.visitebrasilia.com.br/noticias/capitais-brasileiras-devem-reunir-mais-de-13-4-milhoes-de-pessoas-em-festas-de-reveillon",
+      "title": "Compra de móveis e celular está nos planos de 6 entre 10 brasileiros em 2027, diz pesquisa",
+      "url": "https://noticias.r7.com/brasilia/compra-de-moveis-e-celular-esta-nos-planos-de-6-entre-10-brasileiros-em-2027-diz-pesquisa-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T03:26:49.000Z"
+      "publishedAt": "2026-12-31T23:57:09.175Z"
     },
     {
-      "title": "Pagaleve estreia no transporte rodoviário e ClickBus passa a oferecer Parcelamento via Pix na venda de passagens",
-      "url": "https://www.visitebrasilia.com.br/noticias/pagaleve-estreia-no-transporte-rodoviario-e-clickbus-passa-a-oferecer-parcelamento-via-pix-na-venda-de-passagens",
+      "title": "Ex-presidente José Sarney tem alta da UTI do Sírio-Libanês",
+      "url": "https://noticias.r7.com/brasilia/ex-presidente-jose-sarney-tem-alta-da-uti-do-sirio-libanes-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T03:21:26.000Z"
-    },
-    {
-      "title": "Inteligência artificial muda a busca por viagens e hospedagens de férias",
-      "url": "https://www.visitebrasilia.com.br/noticias/inteligencia-artificial-muda-a-busca-por-viagens-e-hospedagens-de-ferias",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-31T02:18:59.000Z"
-    },
-    {
-      "title": "Lula condiciona espaço a novos ministros a apoio no Congresso",
-      "url": "https://noticias.r7.com/brasilia/quem-nao-votar-esta-rompido-lula-condiciona-permanencia-de-novos-ministros-a-apoio-no-congresso-30122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-30T23:22:30.412Z"
-    },
-    {
-      "title": "Lei da Dosimetria reduz penas de 389 condenados; Bolsonaro fica de fora",
-      "url": "https://noticias.r7.com/brasilia/lei-da-dosimetria-reduz-penas-de-389-condenados-bolsonaro-fica-de-fora-31122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-31T01:12:47.764Z"
+      "publishedAt": "2026-12-31T20:45:33.630Z"
     },
     {
       "title": "Jorge Viana diz que não haverá retrocessos na política ambiental de Marina Silva",
@@ -119,7 +98,7 @@
       "url": "https://noticias.r7.com/brasilia/vorcaro-recebe-alta-de-hospital-apos-internacao-e-brasilia-e-volta-para-a-papudinha-31122026/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T19:42:29.171Z"
+      "publishedAt": "2027-01-01T00:56:47.755Z"
     },
     {
       "title": "Gleisi Hoffmann revela retirada de tumor em cirurgia de emergência",
@@ -141,6 +120,27 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-31T18:28:25.594Z"
+    },
+    {
+      "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+      "url": "https://noticias.r7.com/brasilia/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T18:47:01.419Z"
+    },
+    {
+      "title": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
+      "url": "https://noticias.r7.com/brasilia/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T16:47:57.809Z"
+    },
+    {
+      "title": "Cidade Alerta DF / 31/12/2026",
+      "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/moradores-relatam-ter-visto-jane-kelly-entrar-em-carro-antes-de-desaparecer-no-df-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T18:33:39.000Z"
     }
   ]
 }
