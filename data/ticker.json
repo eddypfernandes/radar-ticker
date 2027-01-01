@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:57:08.519Z",
+  "updatedAt": "2027-01-01T12:29:13.082Z",
   "validityHours": 24,
   "items": [
     {
@@ -8,6 +8,13 @@
       "tipo": "evento",
       "urgente": false,
       "publishedAt": "2026-12-31T21:00:08.000Z"
+    },
+    {
+      "title": "Pagode, rock e sertanejo: confira shows para o fim de semana pós-virada do ano no DF",
+      "url": "https://noticias.r7.com/brasilia/shows-e-atividades-ao-ar-livre-confira-eventos-para-o-fim-de-semana-pos-virada-do-ano-no-df-01012027/",
+      "tipo": "atualidade",
+      "urgente": false,
+      "publishedAt": "2027-01-01T05:00:00.000Z"
     },
     {
       "title": "Uvas, pêssegos e ameixas estão entre as frutas mais procuradas na Ceasa-DF para a ceia",
@@ -38,6 +45,13 @@
       "publishedAt": "2026-12-31T18:56:22.000Z"
     },
     {
+      "title": "Entre palcos e encontros, Teatro Brasília Shopping movimenta a cena cultural de Brasília em 2026",
+      "url": "https://www.visitebrasilia.com.br/noticias/entre-palcos-e-encontros-teatro-brasilia-shopping-movimenta-a-cena-cultural-de-brasilia-em-2027",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T11:02:48.000Z"
+    },
+    {
       "title": "\"Humano\": Entenda a palavra do ano selecionada pelo Dicionário Cambridge",
       "url": "https://www.visitebrasilia.com.br/noticias/humano-entenda-a-palavra-do-ano-selecionada-pelo-dicionario-cambridge",
       "tipo": "noticia",
@@ -59,18 +73,32 @@
       "publishedAt": "2026-12-31T15:11:27.000Z"
     },
     {
-      "title": "Turismo alcança 2,45 milhões de empregos formais e registra maior estoque desde 2023",
-      "url": "https://www.visitebrasilia.com.br/noticias/turismo-alcanca-2-45-milhoes-de-empregos-formais-e-registra-maior-estoque-desde-2023",
-      "tipo": "noticia",
+      "title": "Motoristas recebem avisos de multa pelo celular a partir desta sexta; veja o que muda",
+      "url": "https://noticias.r7.com/brasilia/motoristas-recebem-avisos-de-multa-pelo-celular-a-partir-de-hoje-veja-o-que-muda-01012027/",
+      "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2026-12-31T10:28:05.000Z"
+      "publishedAt": "2027-01-01T05:00:00.000Z"
     },
     {
-      "title": "O Brasil em fatias: Domino's revela preferências e curiosidades do consumo de pizza em 2026",
-      "url": "https://www.visitebrasilia.com.br/noticias/o-brasil-em-fatias-domino-s-revela-preferencias-e-curiosidades-do-consumo-de-pizza-em-2026",
+      "title": "Bolsa Família, Pé-de-Meia e Gás do Povo: veja o que muda nos benefícios em 2027",
+      "url": "https://noticias.r7.com/brasilia/bolsa-familia-pe-de-meia-e-gas-do-povo-veja-o-que-muda-nos-beneficios-em-2027-01012027/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2026-12-31T08:34:19.000Z"
+      "publishedAt": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "title": "Valor da hora do salário mínimo terá dois aumentos em 2027",
+      "url": "https://noticias.r7.com/brasilia/valor-da-hora-do-salario-minimo-tera-dois-aumentos-em-2027-01012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "title": "PIB fraco em 2027 é consenso, mas mercado diverge se freio é estrutural ou cíclico",
+      "url": "https://noticias.r7.com/brasilia/pib-fraco-em-2027-e-consenso-mas-mercado-diverge-se-freio-e-estrutural-ou-ciclico-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T23:57:20.040Z"
     },
     {
       "title": "Compra de móveis e celular está nos planos de 6 entre 10 brasileiros em 2027, diz pesquisa",
@@ -94,53 +122,25 @@
       "publishedAt": "2026-12-31T20:18:00.391Z"
     },
     {
-      "title": "Vorcaro recebe alta de hospital após internação e Brasília e volta para a Papudinha",
-      "url": "https://noticias.r7.com/brasilia/vorcaro-recebe-alta-de-hospital-apos-internacao-e-brasilia-e-volta-para-a-papudinha-31122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T00:56:47.755Z"
-    },
-    {
-      "title": "Gleisi Hoffmann revela retirada de tumor em cirurgia de emergência",
-      "url": "https://noticias.r7.com/brasilia/gleisi-hoffmann-revela-retirada-de-tumor-em-cirurgia-de-emergencia-31122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-31T19:54:06.979Z"
-    },
-    {
-      "title": "App e site da Caixa ficam fora do ar a horas do fim das apostas da Mega da Virada",
-      "url": "https://noticias.r7.com/brasilia/app-e-site-da-caixa-ficam-fora-do-ar-a-horas-do-fim-das-apostas-da-mega-da-virada-31122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-31T20:03:37.443Z"
-    },
-    {
-      "title": "Fonteles diz que recebeu ‘chamado’ de Lula para justificar troca do governo do Piauí pelo MEC",
-      "url": "https://noticias.r7.com/brasilia/fonteles-diz-que-recebeu-chamado-de-lula-para-justificar-troca-do-governo-do-piaui-pelo-mec-31122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-31T18:28:25.594Z"
-    },
-    {
-      "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
-      "url": "https://noticias.r7.com/brasilia/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta-31122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-31T18:47:01.419Z"
-    },
-    {
-      "title": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
-      "url": "https://noticias.r7.com/brasilia/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025-31122026/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2026-12-31T16:47:57.809Z"
-    },
-    {
       "title": "Cidade Alerta DF / 31/12/2026",
       "url": "https://noticias.r7.com/brasilia/cidade-alerta-df/video/moradores-relatam-ter-visto-jane-kelly-entrar-em-carro-antes-de-desaparecer-no-df-31122026/",
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2026-12-31T18:33:39.000Z"
+    },
+    {
+      "title": "Balanço Geral DF / 31/12/2026",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/record-brasilia-alcanca-1-milhao-de-seguidores-no-instagram-conheca-quem-esta-por-tras-dessa-marca-31122026/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2026-12-31T17:58:32.000Z"
+    },
+    {
+      "title": "Mega da Virada: Caixa sorteia prêmio bilionário nesta sexta-feira às 11h",
+      "url": "https://noticias.r7.com/loterias/mega-da-virada-caixa-sorteia-premio-bilionario-nesta-sexta-feira-as-11h-01012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T05:00:01.000Z"
     }
   ]
 }
