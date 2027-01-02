@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-01T20:23:04.674Z",
+  "updatedAt": "2027-01-02T01:29:36.260Z",
   "validityHours": 24,
   "items": [
     {
-      "title": "Balanço Geral DF / HÁ 1 HORA",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/gdf-manteve-show-de-leo-santana-no-reveillon-apos-questionamento-do-tcdf-01012027/",
-      "tipo": "evento",
+      "title": "Celina Leão define equipe de secretários para novo mandato no DF",
+      "url": "https://noticias.r7.com/brasilia/celina-leao-define-equipe-de-secretarios-para-novo-mandato-no-df-01012027/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T18:48:06.000Z"
+      "publishedAt": "2027-01-01T19:30:34.384Z"
     },
     {
       "title": "Pagode, rock e sertanejo: confira shows para o fim de semana pós-virada do ano no DF",
@@ -15,6 +15,41 @@
       "tipo": "atualidade",
       "urgente": false,
       "publishedAt": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "title": "Réveillon com Léo Santana reúne mais de 100 mil pessoas na Esplanada",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/reveillon-com-leo-santana-reune-mais-de-100-mil-pessoas-na-esplanada-01012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T22:09:00.000Z"
+    },
+    {
+      "title": "Esplanada recebe segundo dia de shows de Ano Novo nesta sexta-feira",
+      "url": "https://noticias.r7.com/brasilia/df-no-ar/video/esplanada-recebe-segundo-dia-de-shows-de-ano-novo-nesta-sexta-feira-01012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T22:05:47.000Z"
+    },
+    {
+      "title": "Clube do Choro de Brasília apresenta Grupo Accordi em \"Cortejo dos Encantamentos\"",
+      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-apresenta-grupo-accordi-em-cortejo-dos-encantamentos",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T15:24:53.000Z"
+    },
+    {
+      "title": "Entre palcos e encontros, Teatro Brasília Shopping movimenta a cena cultural de Brasília em 2026",
+      "url": "https://www.visitebrasilia.com.br/noticias/entre-palcos-e-encontros-teatro-brasilia-shopping-movimenta-a-cena-cultural-de-brasilia-em-2027",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T11:02:48.000Z"
+    },
+    {
+      "title": "\"Humano\": Entenda a palavra do ano selecionada pelo Dicionário Cambridge",
+      "url": "https://www.visitebrasilia.com.br/noticias/humano-entenda-a-palavra-do-ano-selecionada-pelo-dicionario-cambridge",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T03:35:49.000Z"
     },
     {
       "title": "Valor da hora do salário mínimo terá dois aumentos em 2027",
@@ -36,27 +71,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2027-01-01T15:16:03.320Z"
-    },
-    {
-      "title": "Com 3,4 kg e 49 cm, Ravi é o primeiro bebê nascido no DF em 2027",
-      "url": "https://www.metropoles.com/distrito-federal/com-34-kg-e-49-cm-ravi-e-o-primeiro-bebe-nascido-no-df-em-2027",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T20:19:00.000Z"
-    },
-    {
-      "title": "Giselle Ferreira é mantida na Secretaria de Desenvolvimento Social do DF",
-      "url": "https://www.metropoles.com/distrito-federal/giselle-ferreira-e-mantida-na-secretaria-de-desenvolvimento-social-do-df",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T19:08:00.000Z"
-    },
-    {
-      "title": "Thales Mendes é mantido no comando da Secretaria de Trabalho do DF",
-      "url": "https://www.metropoles.com/distrito-federal/thales-mendes-e-mantido-no-comando-da-secretaria-de-trabalho-do-df",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T19:01:00.000Z"
     },
     {
       "title": "Bolsa Família, Pé-de-Meia e Gás do Povo: veja o que muda nos benefícios em 2027",
@@ -84,14 +98,21 @@
       "url": "https://noticias.r7.com/brasilia/trabalhador-e-internado-apos-acidente-em-montagem-de-palco-da-posse-de-lula-01012027/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T17:23:58.230Z"
+      "publishedAt": "2027-01-01T21:44:08.585Z"
     },
     {
-      "title": "Balanço Geral DF / HÁ 56 MINUTOS",
-      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/torneio-arimateia-chega-as-decisoes-com-transmissao-ao-vivo-na-record-01012027/",
+      "title": "Balanço Geral DF / 01/01/2027",
+      "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/anvisa-alerta-para-riscos-de-dormir-com-mascara-de-led-ligada-01012027/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T19:24:27.000Z"
+      "publishedAt": "2027-01-01T23:29:17.000Z"
+    },
+    {
+      "title": "A Mundial chega ao Venâncio Shopping",
+      "url": "https://www.visitebrasilia.com.br/noticias/a-mundial-chega-ao-venancio-shopping",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T12:59:51.000Z"
     },
     {
       "title": "Mega-Sena da Virada, com prêmio de R$ 905 milhões, sai para sete apostas",
@@ -120,27 +141,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2027-01-01T05:00:01.000Z"
-    },
-    {
-      "title": "INSS tem novas regras para aposentadoria; veja o que começa a valer",
-      "url": "https://noticias.r7.com/prisma/conta-em-dia/inss-tem-novas-regras-para-aposentadoria-a-partir-de-agora-veja-o-que-comeca-a-valer-01012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T05:00:00.000Z"
-    },
-    {
-      "title": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje",
-      "url": "https://noticias.r7.com/economia/petrobras-reduz-em-209-preco-medio-do-querosene-de-aviacao-a-partir-de-hoje-01012027/",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2027-01-01T13:58:44.283Z"
-    },
-    {
-      "title": "Prazo para exigência de biometria em benefícios sociais é ampliado",
-      "url": "https://noticias.r7.com/economia/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado-01012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T12:59:05.510Z"
     }
   ]
 }
