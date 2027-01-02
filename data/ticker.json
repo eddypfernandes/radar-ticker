@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:41:05.979Z",
+  "updatedAt": "2027-01-02T20:36:16.725Z",
   "validityHours": 24,
   "items": [
     {
@@ -8,13 +8,6 @@
       "tipo": "evento",
       "urgente": false,
       "publishedAt": "2027-01-02T12:31:19.000Z"
-    },
-    {
-      "title": "Celina Leão define equipe de secretários para novo mandato no DF",
-      "url": "https://noticias.r7.com/brasilia/celina-leao-define-equipe-de-secretarios-para-novo-mandato-no-df-01012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T19:30:34.384Z"
     },
     {
       "title": "Réveillon com Léo Santana reúne mais de 100 mil pessoas na Esplanada",
@@ -31,6 +24,48 @@
       "publishedAt": "2027-01-01T22:05:47.000Z"
     },
     {
+      "title": "Posse de Lula vai contar com presença de 174 delegações estrangeiras, de 136 países",
+      "url": "https://noticias.r7.com/brasilia/posse-de-lula-vai-contar-com-presenca-de-174-delegacoes-estrangeiras-de-136-paises-02012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-02T18:23:53.925Z"
+    },
+    {
+      "title": "Fachin envia proposta de Fux sobre mudanças no regimento do STF à comissão responsável",
+      "url": "https://noticias.r7.com/brasilia/fachin-envia-proposta-de-fux-sobre-mudancas-no-regimento-do-stf-a-comissao-responsavel-02012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-02T16:23:01.604Z"
+    },
+    {
+      "title": "Representantes brasileiros veem ataques ao Irã como risco de escalada para guerra mundial",
+      "url": "https://noticias.r7.com/brasilia/representantes-brasileiros-veem-ataques-ao-ira-como-risco-de-escalada-da-guerra-a-nivel-mundial-02012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-02T16:40:55.833Z"
+    },
+    {
+      "title": "Veio a Brasília para a posse presidencial? Confira dicas para conhecer a capital federal",
+      "url": "https://www.visitebrasilia.com.br/noticias/veio-a-brasilia-para-a-posse-presidencial-confira-dicas-para-conhecer-a-capital-federal",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-02T13:55:02.000Z"
+    },
+    {
+      "title": "Bom Dia DF - Edição de 31/12/2026",
+      "url": "https://g1.globo.com/df/distrito-federal/bom-dia-df/video/bom-dia-df-edicao-de-31122026-15378494.ghtml",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-02T16:40:40.000Z"
+    },
+    {
+      "title": "Itamaraty orienta brasileiros a evitar viagens ao Oriente Médio em meio à escalada militar",
+      "url": "https://noticias.r7.com/brasilia/itamaraty-orienta-brasileiros-a-evitar-viagens-ao-oriente-medio-em-meio-a-escalada-militar-02012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-02T17:48:47.176Z"
+    },
+    {
       "title": "Brasil condena ataques de EUA e Israel ao Irã e pede suspensão imediata das ações militares",
       "url": "https://noticias.r7.com/brasilia/brasil-condena-ataques-de-eua-e-israel-ao-ira-e-pede-suspensao-imediata-das-acoes-militares-02012027/",
       "tipo": "noticia",
@@ -45,53 +80,11 @@
       "publishedAt": "2027-01-02T12:27:29.509Z"
     },
     {
-      "title": "Veio a Brasília para a posse presidencial? Confira dicas para conhecer a capital federal",
-      "url": "https://www.visitebrasilia.com.br/noticias/veio-a-brasilia-para-a-posse-presidencial-confira-dicas-para-conhecer-a-capital-federal",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-02T13:55:02.000Z"
-    },
-    {
-      "title": "Corpo é encontrado às margens da BR-251, próximo à Marinha, no DF",
-      "url": "https://www.metropoles.com/distrito-federal/na-mira/corpo-e-encontrado-as-margens-da-br-251-proximo-a-marinha-no-df",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-02T15:07:00.000Z"
-    },
-    {
       "title": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
       "url": "https://noticias.r7.com/brasilia/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados-02012027/",
       "tipo": "atualidade",
       "urgente": false,
       "publishedAt": "2027-01-02T10:57:17.897Z"
-    },
-    {
-      "title": "Lula 4 inicia 2027 priorizando discussão sobre supersalários e reforma do Judiciário",
-      "url": "https://noticias.r7.com/brasilia/lula-4-inicia-2027-priorizando-discussao-sobre-supersalarios-e-reforma-do-judiciario-02012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-02T05:00:01.000Z"
-    },
-    {
-      "title": "Governo cobrará votos no Congresso de partidos que ocuparem ministérios no Lula 4",
-      "url": "https://noticias.r7.com/brasilia/governo-cobrara-votos-no-congresso-de-partidos-que-ocuparem-ministerios-no-lula-4-02012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-02T05:00:01.000Z"
-    },
-    {
-      "title": "Flávio Bolsonaro: fim do mandato parlamentar e distância do Brasil ameaçam liderança na oposição",
-      "url": "https://noticias.r7.com/brasilia/flavio-bolsonaro-fim-do-mandato-parlamentar-e-distancia-do-brasil-ameacam-lideranca-na-oposicao-02012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-02T05:00:01.000Z"
-    },
-    {
-      "title": "Lula veta regra que permitia a ex-parlamentares manter controle sobre emendas",
-      "url": "https://noticias.r7.com/brasilia/lula-veta-regra-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas-01012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T21:24:38.797Z"
     },
     {
       "title": "Balanço Geral DF / 01/01/2027",
@@ -101,11 +94,18 @@
       "publishedAt": "2027-01-01T23:29:17.000Z"
     },
     {
-      "title": "Mega-Sena da Virada, com prêmio de R$ 905 milhões, sai para sete apostas",
-      "url": "https://noticias.r7.com/loterias/mega-sena-da-virada-com-premio-de-mais-de-r-900-milhoes-e-sorteada-veja-os-numeros-01012027/",
+      "title": "Lula escolhe ex-líder do governo na CPMI do INSS para chefiar a Previdência",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/lula-escolhe-ex-lider-do-governo-na-cpmi-do-inss-para-chefiar-a-previdencia-02012027/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T15:51:10.415Z"
+      "publishedAt": "2027-01-02T18:00:00.000Z"
+    },
+    {
+      "title": "Irã condena EUA por novos ataques e promete resistir à ofensiva militar",
+      "url": "https://noticias.r7.com/internacional/ira-condena-eua-por-novos-ataques-e-promete-resistir-a-ofensiva-militar-02012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-02T14:56:27.489Z"
     },
     {
       "title": "Cartões de crédito terão novas regras a partir de janeiro",
@@ -115,18 +115,11 @@
       "publishedAt": "2027-01-02T11:24:49.907Z"
     },
     {
-      "title": "Passadas indicações para ministérios, Lula volta ao desafio de nova escolha ao STF",
-      "url": "https://noticias.r7.com/prisma/r7-planalto/passadas-indicacoes-para-ministerios-lula-volta-ao-desafio-de-nova-escolha-ao-stf-02012027/",
+      "title": "ANM recomenda limitar extração de terras raras em projeto no Amazonas",
+      "url": "https://www.metropoles.com/colunas/grande-angular/anm-recomenda-limitar-extracao-de-terras-raras-em-projeto-no-amazonas",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-02T05:00:00.000Z"
-    },
-    {
-      "title": "Quarta Instância / HÁ 10 HORAS",
-      "url": "https://noticias.r7.com/prisma/quarta-instancia/perfil-tecnico-deve-pesar-mais-que-genero-na-escolha-de-novo-ministro-do-stf-02012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-02T05:00:01.000Z"
+      "publishedAt": "2027-01-02T19:40:00.000Z"
     }
   ]
 }
