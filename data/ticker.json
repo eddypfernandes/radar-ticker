@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:29:36.260Z",
+  "updatedAt": "2027-01-02T08:23:14.434Z",
   "validityHours": 24,
   "items": [
     {
@@ -8,13 +8,6 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2027-01-01T19:30:34.384Z"
-    },
-    {
-      "title": "Pagode, rock e sertanejo: confira shows para o fim de semana pós-virada do ano no DF",
-      "url": "https://noticias.r7.com/brasilia/shows-e-atividades-ao-ar-livre-confira-eventos-para-o-fim-de-semana-pos-virada-do-ano-no-df-01012027/",
-      "tipo": "atualidade",
-      "urgente": false,
-      "publishedAt": "2027-01-01T05:00:00.000Z"
     },
     {
       "title": "Réveillon com Léo Santana reúne mais de 100 mil pessoas na Esplanada",
@@ -45,13 +38,6 @@
       "publishedAt": "2027-01-01T11:02:48.000Z"
     },
     {
-      "title": "\"Humano\": Entenda a palavra do ano selecionada pelo Dicionário Cambridge",
-      "url": "https://www.visitebrasilia.com.br/noticias/humano-entenda-a-palavra-do-ano-selecionada-pelo-dicionario-cambridge",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T03:35:49.000Z"
-    },
-    {
       "title": "Valor da hora do salário mínimo terá dois aumentos em 2027",
       "url": "https://noticias.r7.com/brasilia/valor-da-hora-do-salario-minimo-tera-dois-aumentos-em-2027-01012027/",
       "tipo": "noticia",
@@ -66,6 +52,13 @@
       "publishedAt": "2027-01-01T15:37:54.052Z"
     },
     {
+      "title": "A Mundial chega ao Venâncio Shopping",
+      "url": "https://www.visitebrasilia.com.br/noticias/a-mundial-chega-ao-venancio-shopping",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T12:59:51.000Z"
+    },
+    {
       "title": "Fux propõe acabar com Turmas do STF e limitar decisões individuais de ministros",
       "url": "https://noticias.r7.com/brasilia/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais-de-ministros-01012027/",
       "tipo": "noticia",
@@ -73,18 +66,32 @@
       "publishedAt": "2027-01-01T15:16:03.320Z"
     },
     {
-      "title": "Bolsa Família, Pé-de-Meia e Gás do Povo: veja o que muda nos benefícios em 2027",
-      "url": "https://noticias.r7.com/brasilia/bolsa-familia-pe-de-meia-e-gas-do-povo-veja-o-que-muda-nos-beneficios-em-2027-01012027/",
+      "title": "Lula 4 inicia 2027 priorizando discussão sobre supersalários e reforma do Judiciário",
+      "url": "https://noticias.r7.com/brasilia/lula-4-inicia-2027-priorizando-discussao-sobre-supersalarios-e-reforma-do-judiciario-02012027/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T05:00:00.000Z"
+      "publishedAt": "2027-01-02T05:00:01.000Z"
     },
     {
-      "title": "Motoristas recebem avisos de multa pelo celular a partir desta sexta",
-      "url": "https://noticias.r7.com/brasilia/motoristas-recebem-avisos-de-multa-pelo-celular-a-partir-de-hoje-veja-o-que-muda-01012027/",
-      "tipo": "atualidade",
+      "title": "Governo cobrará votos no Congresso de partidos que ocuparem ministérios no Lula 4",
+      "url": "https://noticias.r7.com/brasilia/governo-cobrara-votos-no-congresso-de-partidos-que-ocuparem-ministerios-no-lula-4-02012027/",
+      "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T05:00:00.000Z"
+      "publishedAt": "2027-01-02T05:00:01.000Z"
+    },
+    {
+      "title": "Flávio Bolsonaro: fim do mandato parlamentar e distância do Brasil ameaçam liderança na oposição",
+      "url": "https://noticias.r7.com/brasilia/flavio-bolsonaro-fim-do-mandato-parlamentar-e-distancia-do-brasil-ameacam-lideranca-na-oposicao-02012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-02T05:00:01.000Z"
+    },
+    {
+      "title": "Lula veta regra que permitia a ex-parlamentares manter controle sobre emendas",
+      "url": "https://noticias.r7.com/brasilia/lula-veta-regra-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas-01012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-01T21:24:38.797Z"
     },
     {
       "title": "Lula sanciona LDO e veta regra que deixava STF e Congresso fora de cortes no Orçamento",
@@ -108,13 +115,6 @@
       "publishedAt": "2027-01-01T23:29:17.000Z"
     },
     {
-      "title": "A Mundial chega ao Venâncio Shopping",
-      "url": "https://www.visitebrasilia.com.br/noticias/a-mundial-chega-ao-venancio-shopping",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T12:59:51.000Z"
-    },
-    {
       "title": "Mega-Sena da Virada, com prêmio de R$ 905 milhões, sai para sete apostas",
       "url": "https://noticias.r7.com/loterias/mega-sena-da-virada-com-premio-de-mais-de-r-900-milhoes-e-sorteada-veja-os-numeros-01012027/",
       "tipo": "noticia",
@@ -136,11 +136,11 @@
       "publishedAt": "2027-01-01T15:20:02.592Z"
     },
     {
-      "title": "Perdão de dívidas do MEI entra em vigor; veja quem tem direito e as regras",
-      "url": "https://noticias.r7.com/economia/perdao-de-dividas-do-mei-entra-em-vigor-nesta-sexta-veja-quem-tem-direito-e-as-regras-01012027/",
+      "title": "Passadas indicações para ministérios, Lula volta ao desafio de nova escolha ao STF",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/passadas-indicacoes-para-ministerios-lula-volta-ao-desafio-de-nova-escolha-ao-stf-02012027/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T05:00:01.000Z"
+      "publishedAt": "2027-01-02T05:00:00.000Z"
     }
   ]
 }
