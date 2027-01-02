@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2027-01-02T08:23:14.434Z",
+  "updatedAt": "2027-01-02T15:41:05.979Z",
   "validityHours": 24,
   "items": [
+    {
+      "title": "\"Angry Birds 3\" chega aos cinemas do Cine Araújo na programação de fim de ano",
+      "url": "https://www.visitebrasilia.com.br/noticias/angry-birds-3-chega-aos-cinemas-do-cine-araujo-na-programacao-de-fim-de-ano",
+      "tipo": "evento",
+      "urgente": false,
+      "publishedAt": "2027-01-02T12:31:19.000Z"
+    },
     {
       "title": "Celina Leão define equipe de secretários para novo mandato no DF",
       "url": "https://noticias.r7.com/brasilia/celina-leao-define-equipe-de-secretarios-para-novo-mandato-no-df-01012027/",
@@ -24,46 +31,39 @@
       "publishedAt": "2027-01-01T22:05:47.000Z"
     },
     {
-      "title": "Clube do Choro de Brasília apresenta Grupo Accordi em \"Cortejo dos Encantamentos\"",
-      "url": "https://www.visitebrasilia.com.br/noticias/clube-do-choro-de-brasilia-apresenta-grupo-accordi-em-cortejo-dos-encantamentos",
+      "title": "Brasil condena ataques de EUA e Israel ao Irã e pede suspensão imediata das ações militares",
+      "url": "https://noticias.r7.com/brasilia/brasil-condena-ataques-de-eua-e-israel-ao-ira-e-pede-suspensao-imediata-das-acoes-militares-02012027/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T15:24:53.000Z"
+      "publishedAt": "2027-01-02T14:55:17.003Z"
     },
     {
-      "title": "Entre palcos e encontros, Teatro Brasília Shopping movimenta a cena cultural de Brasília em 2026",
-      "url": "https://www.visitebrasilia.com.br/noticias/entre-palcos-e-encontros-teatro-brasilia-shopping-movimenta-a-cena-cultural-de-brasilia-em-2027",
+      "title": "Fachin propõe reunião para buscar consenso sobre mudanças no regimento do STF",
+      "url": "https://noticias.r7.com/brasilia/fachin-propoe-reuniao-para-buscar-consenso-sobre-mudancas-no-regimento-do-stf-02012027/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T11:02:48.000Z"
+      "publishedAt": "2027-01-02T12:27:29.509Z"
     },
     {
-      "title": "Valor da hora do salário mínimo terá dois aumentos em 2027",
-      "url": "https://noticias.r7.com/brasilia/valor-da-hora-do-salario-minimo-tera-dois-aumentos-em-2027-01012027/",
+      "title": "Veio a Brasília para a posse presidencial? Confira dicas para conhecer a capital federal",
+      "url": "https://www.visitebrasilia.com.br/noticias/veio-a-brasilia-para-a-posse-presidencial-confira-dicas-para-conhecer-a-capital-federal",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T13:50:38.418Z"
+      "publishedAt": "2027-01-02T13:55:02.000Z"
     },
     {
-      "title": "Novo embaixador dos Estados Unidos desembarca em Brasília",
-      "url": "https://noticias.r7.com/prisma/diplomacia-e-embaixadas/novo-embaixador-dos-estados-unidos-desembarca-em-brasilia-neste-sabado-01012027/",
+      "title": "Corpo é encontrado às margens da BR-251, próximo à Marinha, no DF",
+      "url": "https://www.metropoles.com/distrito-federal/na-mira/corpo-e-encontrado-as-margens-da-br-251-proximo-a-marinha-no-df",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-02T15:07:00.000Z"
+    },
+    {
+      "title": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
+      "url": "https://noticias.r7.com/brasilia/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados-02012027/",
       "tipo": "atualidade",
       "urgente": false,
-      "publishedAt": "2027-01-01T15:37:54.052Z"
-    },
-    {
-      "title": "A Mundial chega ao Venâncio Shopping",
-      "url": "https://www.visitebrasilia.com.br/noticias/a-mundial-chega-ao-venancio-shopping",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T12:59:51.000Z"
-    },
-    {
-      "title": "Fux propõe acabar com Turmas do STF e limitar decisões individuais de ministros",
-      "url": "https://noticias.r7.com/brasilia/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais-de-ministros-01012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T15:16:03.320Z"
+      "publishedAt": "2027-01-02T10:57:17.897Z"
     },
     {
       "title": "Lula 4 inicia 2027 priorizando discussão sobre supersalários e reforma do Judiciário",
@@ -94,20 +94,6 @@
       "publishedAt": "2027-01-01T21:24:38.797Z"
     },
     {
-      "title": "Lula sanciona LDO e veta regra que deixava STF e Congresso fora de cortes no Orçamento",
-      "url": "https://noticias.r7.com/brasilia/lula-sanciona-ldo-com-veto-a-regra-que-deixava-outros-poderes-livres-de-cortes-no-orcamento-01012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T18:26:48.625Z"
-    },
-    {
-      "title": "Trabalhador é internado após acidente em montagem de palco da posse de Lula",
-      "url": "https://noticias.r7.com/brasilia/trabalhador-e-internado-apos-acidente-em-montagem-de-palco-da-posse-de-lula-01012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T21:44:08.585Z"
-    },
-    {
       "title": "Balanço Geral DF / 01/01/2027",
       "url": "https://noticias.r7.com/brasilia/balanco-geral-df/video/anvisa-alerta-para-riscos-de-dormir-com-mascara-de-led-ligada-01012027/",
       "tipo": "noticia",
@@ -122,18 +108,11 @@
       "publishedAt": "2027-01-01T15:51:10.415Z"
     },
     {
-      "title": "Prêmio não chega a R$ 1 bilhão e surpreende apostadores",
-      "url": "https://noticias.r7.com/loterias/mega-da-virada-2026-premio-nao-chega-a-r-1-bilhao-e-surpreende-apostadores-01012027/",
+      "title": "Cartões de crédito terão novas regras a partir de janeiro",
+      "url": "https://noticias.r7.com/economia/cartoes-de-credito-terao-novas-regras-a-partir-de-janeiro-02012027/",
       "tipo": "noticia",
       "urgente": false,
-      "publishedAt": "2027-01-01T14:25:24.052Z"
-    },
-    {
-      "title": "7 cidades têm apostas ganhadoras; saiba quais",
-      "url": "https://noticias.r7.com/loterias/7-cidades-tem-apostas-ganhadoras-da-mega-sena-da-virada-saiba-quais-01012027/",
-      "tipo": "noticia",
-      "urgente": false,
-      "publishedAt": "2027-01-01T15:20:02.592Z"
+      "publishedAt": "2027-01-02T11:24:49.907Z"
     },
     {
       "title": "Passadas indicações para ministérios, Lula volta ao desafio de nova escolha ao STF",
@@ -141,6 +120,13 @@
       "tipo": "noticia",
       "urgente": false,
       "publishedAt": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "Quarta Instância / HÁ 10 HORAS",
+      "url": "https://noticias.r7.com/prisma/quarta-instancia/perfil-tecnico-deve-pesar-mais-que-genero-na-escolha-de-novo-ministro-do-stf-02012027/",
+      "tipo": "noticia",
+      "urgente": false,
+      "publishedAt": "2027-01-02T05:00:01.000Z"
     }
   ]
 }
